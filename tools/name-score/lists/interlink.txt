@@ -1,0 +1,12 @@
+# InterLink names: public names of its products, tokens and entities, and the words they are made of. The points are a
+# fixed level per group (WEIGHTS.interlink in build.mjs): `core` is above every other name, so these names lead their
+# lengths; the other groups sit in the top region of theirs. Nothing here is taken from non-public material.
+@group core
+itl itlg itlx vitlg interlink
+@group product
+interlinkid interlinkchain interlinkfoundation interlinklabs interlinknetwork humannetwork humannode humannodes
+humanhashpower hhp aitl itlxdex itlchain itlid
+@group word
+link human humans node nodes vault labs chain foundation network ins
+@group related
+links linked linker inter hn id connect connector

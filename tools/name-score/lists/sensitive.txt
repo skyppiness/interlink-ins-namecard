@@ -1,0 +1,11 @@
+# Offensive, hateful or adult words. Flag "sensitive", no theme bonus, popularity capped like weak words.
+# INS should keep them out of packs.
+fuck fucking fucker fucked shit shitty porn porno sex sexy nude nudes xxx dick cock pussy cunt bitch slut
+whore nazi nazis hitler isis rape raped rapist suicide terror terrorist jihad nigga nigger fag faggot
+retard cum anal anus penis vagina boob boobs tits milf hentai onlyfans cocaine heroin meth kkk twat
+wank wanker bastard asshole dildo orgasm fetish bdsm incest pedo pedophile dcm vcl dmm clgt cmm
+pornhub xvideos xnxx xhamster redtube youporn brazzers chaturbate stripchat
+spankbang bongacams livejasmin fansly eporner tnaflix motherless beeg erome nhentai hanime rule34 camsoda cam4 youjizz xtube tube8 porntube
+bokephot arabhotx javgirl viexx topcams hotmovies zzztube viptube tubev vidtube mrgay kinky cums
+# 1.4.0: codes that lead to a page about an extremist group (Order of Nine Angles, Revolutionary Organization 17 November)
+o9a 17n

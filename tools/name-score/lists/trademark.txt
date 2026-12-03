@@ -1,0 +1,15 @@
+# Registered brands where the brand is the main meaning. Flag "trademark", no theme bonus.
+# Words whose everyday or mythic meaning is as strong as the brand (apple, amazon, hermes, kraken, ledger...)
+# are NOT listed here, so they keep their points; INS can still add them.
+google alphabet facebook instagram whatsapp youtube tiktok twitter microsoft openai chatgpt nvidia intel
+amd tesla spacex samsung sony huawei xiaomi oppo vivo nokia ibm cisco dell lenovo asus acer adobe netflix
+disney marvel pixar nike adidas gucci prada chanel dior louisvuitton rolex cartier tiffany versace
+balenciaga zara uniqlo ikea cocacola coke pepsi mcdonalds kfc starbucks redbull heineken toyota honda bmw
+mercedes benz audi porsche ferrari lamborghini bugatti chevrolet hyundai kia mazda nissan lexus vinfast
+vingroup viettel vnpt vietcombank techcombank momo zalo shopee lazada tiki gojek uber lyft airbnb expedia
+paypal visa mastercard amex stripe revolut robinhood binance coinbase bybit okx kucoin bitget huobi htx
+gateio bitfinex bitmex ftx metamask trustwallet trezor opensea uniswap pancakeswap sushiswap chainlink
+tether arbitrum pokemon nintendo playstation xbox roblox minecraft fortnite valorant garena tencent
+alibaba baidu bytedance weibo wechat kakao naver telegram discord reddit snapchat pinterest linkedin
+spotify twitch github gitlab iphone ipad macbook gopro dji lego barbie hellokitty batman superman
+spiderman ironman avengers starwars harrypotter fifa nba nfl uefa

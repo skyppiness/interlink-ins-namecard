@@ -1,0 +1,23 @@
+# AI and technology.
+@bonus 30
+ai agi gpt llm
+@bonus 20
+bot bots robot robots agent agents neural model models prompt data cloud cyber quantum vision mind brain
+smart logic algo matrix deep learn learning machine tech code coder dev digital virtual pixel chip chips
+gpu cpu tpu silicon byte bytes bit bits giga tera nano cyborg android droid asi llms
+@bonus 14
+robotics neuron tensor vector compute computer computing hack hacker hackers server servers database
+cache script python java rust swift kernel linux unix api apis sdk app apps web net network internet
+online wifi iot vr xr laser sonic rocket orbit satellite signal techno cloudai autopilot automation auto
+analytics insight insights predict sense sensor sensors drone drones coding software hardware startup
+startups innovation innovate future smartai deeplearning chatbot chatbots copilot assistant genai
+@bonus 8
+cyberspace hologram holo meta metadata mobile phone phones laptop tablet screen display console
+# 1.3.0: the labs, models and apps everybody knows (leader), then the other notable ones (major). WEIGHTS.ai in build.mjs.
+@group leader
+chatgpt openai claude anthropic gemini copilot grok deepseek midjourney mistral llama perplexity sora
+stablediffusion dalle whisper xai
+@group major
+huggingface qwen kimi ernie gpt4 gpt5 bard cursor devin runway elevenlabs suno udio pika leonardo ideogram firefly
+langchain pinecone replicate groq cohere llamaindex ollama vllm pytorch tensorflow keras jupyter cuda openrouter
+manus lovable bolt replit windsurf codex

@@ -1,0 +1,57 @@
+# Brands, products, apps, sites and games that people know in many countries, in three groups (WEIGHTS.brands in build.mjs):
+#   global    the top of the world: the best-known brands of the yearly "most valuable brands" rankings (Interbrand, Kantar BrandZ) and the
+#             biggest apps, sites, platforms and games
+#   major     other brands that are known in most countries
+#   regional  Vietnam and South-East Asia (where most INS players are), and the big Chinese, Korean and Japanese consumer brands
+# Only names that are mainly the brand (coined words, surnames, product names) are listed; a word that is mostly something else
+# (shell, target, line, bamboo...) is left to the Tranco list (source/web.tsv) and the Wikipedia reading statistics, which score
+# brands too. A name that every other use shares (an everyday word, one of the commonest first names or surnames) is still worth less
+# (WEIGHTS.shared). The points of a name are the largest of all the lists that have it, never their sum.
+@group global
+apple google microsoft amazon facebook meta instagram whatsapp youtube netflix tiktok twitter openai chatgpt nvidia
+samsung sony tesla spacex intel cisco oracle ibm adobe salesforce paypal visa mastercard spotify uber airbnb zoom aws
+disney pixar marvel nintendo playstation xbox steam roblox minecraft fortnite pokemon pikachu mario zelda
+nike adidas puma gucci prada chanel dior hermes louisvuitton rolex cartier tiffany
+cocacola pepsi mcdonalds starbucks kfc redbull
+toyota honda bmw mercedes audi porsche ferrari lamborghini volkswagen ford
+wechat tencent alibaba huawei xiaomi baidu bytedance
+android iphone windows linkedin telegram discord snapchat pinterest reddit twitch wikipedia
+@group major
+amd qualcomm dell lenovo asus acer nokia motorola oppo vivo realme oneplus panasonic philips siemens bosch
+github gitlab docker figma canva notion slack dropbox shopify stripe revolut robinhood zalando ebay etsy
+macbook ipad airpods imac macos xcode kotlin
+skype onedrive azure bing
+yahoo quora substack patreon kickstarter
+hulu hbo paramount crunchyroll disneyplus primevideo
+ubisoft activision blizzard bethesda capcom konami sega bandai nexon garena supercell
+valorant overwatch warcraft starcraft pubg cyberpunk witcher skyrim
+luigi yoshi pokeball charizard mewtwo eevee snorlax doraemon naruto goku dragonball onepiece
+batman superman spiderman ironman hulk joker barbie mickey minnie shrek
+lego hotwheels playmobil
+nikon canon fujifilm gopro dji garmin fitbit
+levis reebok asics converse vans fila lacoste underarmour newbalance skechers
+zara uniqlo ikea shein temu
+burberry versace balenciaga fendi givenchy valentino bulgari omega patek tissot casio seiko swatch
+armani hugoboss calvinklein ralphlauren
+lexus mazda subaru suzuki mitsubishi nissan hyundai kia volvo bentley maserati bugatti mclaren rollsroyce
+chevrolet chevy dodge cadillac harley ducati yamaha kawasaki
+exxon totalenergies
+walmart costco kroger tesco carrefour aldi lidl
+nestle unilever loreal danone heineken budweiser guinness carlsberg
+fanta sprite nescafe oreo snickers kitkat doritos pringles cheetos
+dominos pizzahut burgerking wendys dunkin tacobell chipotle
+fedex dhl maersk
+jpmorgan goldmansachs citibank hsbc barclays amex americanexpress unionpay alipay
+vodafone verizon tmobile
+boeing airbus lockheed
+capcut
+@group regional
+zalo shopee lazada tiki sendo grab gojek tokopedia bukalapak traveloka momo zalopay vnpay shopeepay
+viettel vinaphone mobifone vnpt fpt vingroup vinfast vinhomes vinmec vinpearl vincom vinid vinuni vinschool vinai
+vietjet vietnamairlines vietcombank vietinbank techcombank mbbank bidv vpbank tpbank sacombank agribank hdbank
+masan vinamilk thegioididong dienmayxanh bachhoaxanh phuclong trungnguyen pnj biti bitis
+coolmate yame
+baemin foody nowfood grabfood
+shopback carousell
+weibo taobao tmall douyin kuaishou meituan didi pinduoduo aliexpress wechatpay xiaohongshu bilibili
+naver kakao rakuten mercari paypay coupang

@@ -1,0 +1,9 @@
+# Lucky numbers, the number that a famous word is paired with (pay999, 168vip, a888). 2 to 4 digits. Vietnamese and Chinese luck: 8 (phat,
+# fortune), 9 (long-lasting), 6 (smooth), 168 ("easy road to fortune"), 688, 868... and the 7 of the jackpot. The points of a group are
+# WEIGHTS.lucky in build.mjs (how much the number adds to the strength of the word, see WEIGHTS.pair).
+@group top
+888 999 666 8888 9999
+@group high
+777 168 6868 1688
+@group good
+188 686 688 868 988

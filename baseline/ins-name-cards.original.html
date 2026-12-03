@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INS Name Cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F1FF; --bg2:#FFFFFF; --card:#FFFFFF; --ink:#1E1B3A; --muted:#7D7A9C; --line:#E7E3F8;
+  --brand:#6F5BEA; --brand-soft:#EDE9FF; --ok:#1F9D6B; --bad:#D64545;
+  --t3:#E9A800; --t4:#E5484D; --t5:#8E4EC6; --t6:#3E63DD; --t7:#14B8A6;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#15122B; --bg2:#1B1736; --card:#221D42; --ink:#F1EEFF; --muted:#A39FC6; --line:#332C5C; --brand:#9C8CFF; --brand-soft:#2C2556;}}
+:root[data-theme="dark"]{--bg:#15122B; --bg2:#1B1736; --card:#221D42; --ink:#F1EEFF; --muted:#A39FC6; --line:#332C5C; --brand:#9C8CFF; --brand-soft:#2C2556;}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);
+  background:radial-gradient(120% 60% at 50% -10%, var(--brand-soft), transparent 60%), linear-gradient(180deg,var(--bg),var(--bg2));
+  background-color:var(--bg);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.app{max-width:440px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(110px + env(safe-area-inset-bottom,0px))}
+.top{display:flex;align-items:center;gap:8px}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;font-weight:800;color:var(--brand)}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:6px}
+.coin{width:14px;height:14px;border-radius:50%;background:conic-gradient(var(--brand),#B9AEFF,var(--brand))}
+.sp{flex:1}
+.view{display:none}.view.on{display:block}
+h1{font-size:22px;margin:22px 0 4px;letter-spacing:-.01em}
+.h3{font-size:15px;margin:20px 0 10px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px;line-height:1.45}
+.mut{color:var(--muted);font-weight:500}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.btn{border-radius:14px;padding:13px 10px;font-weight:700;font-size:15px;background:var(--brand);color:#fff;transition:transform .08s}
+.btn:active{transform:scale(.98)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:var(--brand-soft);color:var(--brand)}
+.btn.line{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.glass{background:rgba(255,255,255,.14);color:#fff}
+.btn small{display:block;font-weight:600;font-size:12px;opacity:.85}
+.link{color:var(--brand);font-weight:700;font-size:14px;margin-top:12px;display:block;width:100%;text-align:center}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px}
+.ph{display:flex;justify-content:space-between;margin-bottom:10px;font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.chip{padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:700}
+.chip span{opacity:.6;margin-left:3px}.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chiplabel{font-size:12px;color:var(--muted);font-weight:700;align-self:center;margin-right:2px}
+.empty{text-align:center;color:var(--muted);padding:30px 10px;line-height:1.5}
+.dot{display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--tc)}
+.t3{--tc:var(--t3)}.t4{--tc:var(--t4)}.t5{--tc:var(--t5)}.t6{--tc:var(--t6)}.t7{--tc:var(--t7)}
+.legend2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 0}
+.legend2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:12px;color:var(--muted);line-height:1.45}
+.legend2 b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+
+/* ---------- player-style card ---------- */
+.fc{position:relative;container-type:inline-size;aspect-ratio:5/7;width:100%;filter:drop-shadow(0 6px 12px rgba(20,10,60,.28));cursor:pointer;text-align:left}
+.fc .sh,.fc .in{clip-path:polygon(0 7%,14% 3%,50% 0,86% 3%,100% 7%,100% 86%,50% 100%,0 86%)}
+.fc .sh{position:absolute;inset:0;background:var(--edge)}
+.fc .in{position:absolute;inset:2.4cqw;
+  background:radial-gradient(120% 70% at 15% 0%,rgba(255,255,255,.38),transparent 55%),
+    radial-gradient(80% 50% at 100% 100%,rgba(0,0,0,.28),transparent 70%),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.055) 0 1.2cqw,transparent 1.2cqw 3.6cqw),var(--g);padding:10cqw 8cqw 0;display:flex;flex-direction:column;color:#fff;overflow:hidden}
+.g3{--g:linear-gradient(155deg,#1a1203 0%,#5c3d00 35%,#c99a2e 68%,#fbe7a1 100%);--edge:linear-gradient(155deg,#fff4c2,#b8860b)}
+.g4{--g:linear-gradient(155deg,#2a0612,#8a1430 40%,#e5484d 75%,#ffb4a2);--edge:linear-gradient(155deg,#ffd0c4,#9b1c2e)}
+.g5{--g:linear-gradient(155deg,#1a0a33,#4b2386 40%,#8e4ec6 75%,#e2c8ff);--edge:linear-gradient(155deg,#efe0ff,#5b2c99)}
+.g6{--g:linear-gradient(155deg,#0a1640,#1f3a9e 40%,#3e63dd 75%,#b6caff);--edge:linear-gradient(155deg,#dce6ff,#2a46b0)}
+.g7{--g:linear-gradient(155deg,#04302c,#0b6b62 40%,#1fb5a3 75%,#b9f5ea);--edge:linear-gradient(155deg,#dffcf6,#0f7f73)}
+.fc .wm{position:absolute;right:-20cqw;top:14cqw;width:96cqw;height:96cqw;pointer-events:none;color:#fff;opacity:.2;transform:rotate(-12deg);
+  filter:drop-shadow(0 1.5cqw 3cqw rgba(0,0,0,.25))}
+.fc .wm svg{width:100%;height:100%;display:block}
+.fc .wm2{position:absolute;left:-10cqw;bottom:2cqw;width:34cqw;height:34cqw;color:#fff;opacity:.1;transform:rotate(14deg);pointer-events:none}
+.fc .wm2 svg{width:100%;height:100%;display:block}
+.fc .ring{position:absolute;left:50%;top:44%;width:120cqw;height:120cqw;margin:-60cqw 0 0 -60cqw;border-radius:50%;pointer-events:none;
+  background:repeating-radial-gradient(circle,transparent 0 6cqw,rgba(255,255,255,.06) 6cqw 6.6cqw);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 70%);mask-image:radial-gradient(circle,#000 30%,transparent 70%)}
+.fc.back .wm{right:auto;left:50%;top:50%;width:80cqw;height:80cqw;margin:-40cqw 0 0 -40cqw;opacity:.22}
+.fc .hd{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
+.fc .sc{font-size:21cqw;font-weight:800;line-height:.85;letter-spacing:-.03em;text-shadow:0 1px 6px rgba(0,0,0,.3)}
+.fc .rl{font-size:5.6cqw;font-weight:800;letter-spacing:.08em;margin-top:2.5cqw;opacity:.92;display:flex;align-items:center;gap:1.5cqw}
+.fc .gl{display:inline-grid;place-items:center;min-width:8cqw;height:8cqw;padding:0 1.5cqw;border-radius:2cqw;background:rgba(255,255,255,.92);color:#1E1B3A;font-size:6.5cqw;letter-spacing:0}
+.fc .gl.S{background:linear-gradient(135deg,#fff3b0,#ffc531);box-shadow:0 0 3cqw #ffd54a}
+.fc .tb{text-align:right}
+.fc .plus{display:inline-flex;flex-direction:column;align-items:center;min-width:15cqw;font-size:11cqw;font-weight:800;line-height:1;background:rgba(0,0,0,.38);border-radius:3cqw;padding:1.4cqw 2.4cqw 1.2cqw;box-shadow:inset 0 0 0 .5cqw rgba(255,255,255,.25)}
+.fc .plus small{font-size:3.8cqw;letter-spacing:.14em;opacity:.85;margin-top:.6cqw}
+.fc .tn{font-size:5.6cqw;font-weight:800;letter-spacing:.08em;margin-top:2cqw;opacity:.92}
+.fc .len{font-size:5.6cqw;font-weight:700;opacity:.8;margin-top:.5cqw}
+.fc .nm{margin-top:auto;text-align:center;font-weight:800;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;white-space:nowrap;position:relative;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.fc .dom{text-align:center;font-size:6.5cqw;opacity:.8;margin-top:1cqw;position:relative}
+.fc .bdg{display:flex;gap:1.5cqw;justify-content:center;flex-wrap:wrap;margin-top:3cqw;position:relative;min-height:7cqw}
+.fc .bdg span{font-size:5.4cqw;font-weight:800;background:rgba(0,0,0,.32);border-radius:99px;padding:.6cqw 2.4cqw;white-space:nowrap}
+.fc .st{display:grid;grid-template-columns:repeat(4,1fr);gap:1cqw;margin-top:3cqw;padding:2.5cqw 0 15cqw;border-top:1px solid rgba(255,255,255,.3);position:relative;text-align:center}
+.fc .st span{display:flex;flex-direction:column;font-size:4.8cqw;font-weight:700;opacity:.85;letter-spacing:.04em}.fc .st b{font-size:7.5cqw;font-weight:800;opacity:1;letter-spacing:0}
+.fc.s .st,.fc.s .bdg,.fc.s .dom,.fc.s .tn,.fc.s .len,.fc.s .rl span.w{display:none}.fc.s .nm{margin-bottom:24cqw}.fc.s .in{padding:10cqw 7cqw 0}
+.fc.s .rl{font-size:7cqw}.fc.s .gl{min-width:11cqw;height:11cqw;font-size:8cqw}
+.fc.back .in{align-items:center;justify-content:center}.fc.back .bq,.fc.back .bp{position:relative}
+.fc .bq{font-size:48cqw;font-weight:800;opacity:.85;line-height:1}.fc .bp{font-size:12cqw;font-weight:800;margin-top:2cqw}
+.fc.sheen .in:after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.35) 50%,transparent 58%);animation:sheen 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{from{transform:translateX(-55%)}to{transform:translateX(55%)}}
+.fc .tag{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);background:#fff;color:#1E1B3A;font-size:7cqw;font-weight:800;padding:1cqw 3.5cqw;border-radius:99px;letter-spacing:.06em;white-space:nowrap}
+.fc.selc{filter:drop-shadow(0 0 3px var(--brand)) drop-shadow(0 0 6px var(--brand))}
+.fc.selc:before{content:"✓";position:absolute;z-index:2;right:-4%;top:-3%;width:26cqw;height:26cqw;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:14cqw;font-weight:800}
+.fc.dim{opacity:.3}
+.fc.win{filter:drop-shadow(0 0 4px #4ade80) drop-shadow(0 0 12px #4ade80)}
+.fc.lose{opacity:.4;filter:grayscale(.6)}
+.fc.best{animation:glow 1.2s ease-in-out infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 2px var(--tc))}to{filter:drop-shadow(0 0 14px var(--tc)) drop-shadow(0 0 4px #fff)}}
+.flipin{animation:flip .45s both}@keyframes flip{from{transform:rotateY(90deg)}to{transform:none}}
+.pop{animation:pop .55s cubic-bezier(.2,1.4,.4,1) both}@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 10px}
+.cgrid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 8px}
+
+/* ---------- packs ---------- */
+.pack{display:flex;width:180px;aspect-ratio:3/4;margin:6px auto 4px;border-radius:20px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#9b88ff,#5b45e0 45%,#24186e);color:#fff;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:0 18px 40px rgba(80,60,200,.35), inset 0 0 0 2px rgba(255,255,255,.25)}
+.pack:before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.3) 50%,transparent 58%);animation:sheen 2.6s ease-in-out infinite}
+.pack:after{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 7px,transparent 7px 14px)}
+.pks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 6px}
+.pkb{border-radius:16px;padding:10px 4px 9px;color:#fff;text-align:center;position:relative;overflow:hidden;opacity:.62;transition:opacity .2s,transform .2s;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.pkb.on{opacity:1;transform:translateY(-2px);box-shadow:inset 0 0 0 2px #fff,0 8px 18px rgba(60,40,160,.3)}
+.pkb b{display:block;font-size:13px;font-weight:800}.pkb small{display:block;font-size:11px;font-weight:700;opacity:.9;margin-top:2px}
+.pkb em{display:block;font-style:normal;font-size:10px;font-weight:700;opacity:.85;margin-top:3px}
+.supply{display:flex;gap:8px;margin-top:8px}
+.supply div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:12px;color:var(--muted)}
+.supply b{color:var(--ink)}.supply .bar{margin-top:6px;height:6px;border-radius:3px;background:var(--line);overflow:hidden;border:0;padding:0}.supply .bar i{display:block;height:100%;border-radius:3px}.supply .so{color:var(--bad);font-weight:700}
+.pack .pk{font-size:11px;letter-spacing:.2em;font-weight:700;opacity:.85}
+.pack .pl{font-size:40px;font-weight:800;line-height:1;letter-spacing:-.02em;margin-top:6px}
+.pack .ps{font-size:11px;letter-spacing:.16em;font-weight:700;opacity:.85;margin-top:10px}
+.shake{animation:shake .75s}
+@keyframes shake{0%,100%{transform:none}15%{transform:rotate(-4deg) scale(1.03)}30%{transform:rotate(4deg) scale(1.05)}45%{transform:rotate(-5deg) scale(1.07)}60%{transform:rotate(5deg) scale(1.09)}80%{transform:scale(1.15);filter:brightness(1.6)}}
+.odds{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:14px;text-align:center;font-size:11px;color:var(--muted)}
+.odds b{display:block;color:var(--ink);font-size:13px}.odds div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 2px;border-bottom:3px solid var(--tc)}
+
+/* ---------- upgrade ---------- */
+.upg{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:6px;align-items:center}
+.upg .op{font-size:20px;font-weight:800;color:var(--muted)}
+.slot{aspect-ratio:5/7;width:100%;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;color:var(--muted);font-size:22px;font-weight:700;background:transparent}
+.fusing>div:nth-child(1){animation:fl .9s ease-in forwards}.fusing>div:nth-child(3){animation:fr .9s ease-in forwards}
+@keyframes fl{to{transform:translateX(120%) scale(.5);opacity:0}}@keyframes fr{to{transform:translateX(-120%) scale(.5);opacity:0}}
+
+.rcps{display:flex;flex-direction:column;gap:8px}
+.rcp{display:grid;grid-template-columns:1fr auto 1fr auto;gap:8px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.rcp.on{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-soft)}
+.rcp b{display:block;font-size:13px}.rcp small{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:2px}
+.rcp .ar{color:var(--muted);font-weight:800}.rcp .pc{text-align:right;font-weight:800;font-size:18px;color:var(--brand)}
+.cgrid5{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.burn>*{animation:burn .9s ease-in forwards}@keyframes burn{to{transform:translateY(-10px) scale(.7);opacity:0;filter:brightness(2)}}
+/* ---------- battle ---------- */
+.rec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 14px;text-align:center;font-size:12px;color:var(--muted)}
+.rec div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 4px}.rec b{display:block;color:var(--ink);font-size:17px}
+.sq{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.rules{margin-top:14px;font-size:13px;color:var(--muted);line-height:1.5;background:var(--brand-soft);border-radius:14px;padding:12px}
+.rules b{color:var(--ink)}
+
+/* ---------- reel ---------- */
+.reelbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:18px 0 16px;margin-top:10px}
+.reel{position:relative;height:112px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.strip{display:flex;gap:10px;position:absolute;left:0;top:12px;will-change:transform}
+.nt{flex:0 0 96px;height:88px;border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;color:#fff;text-align:left;
+  background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.16);transition:transform .3s}
+.nt:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--tc)}
+.nt b{font-size:15px;font-weight:800;white-space:nowrap;letter-spacing:.01em}
+.nt small{font-size:12px;opacity:.6;margin-top:3px}
+.nt.vip{background:linear-gradient(160deg,color-mix(in srgb,var(--tc) 55%,transparent),color-mix(in srgb,var(--tc) 18%,transparent));border-color:color-mix(in srgb,var(--tc) 70%,#fff);
+  box-shadow:0 0 18px color-mix(in srgb,var(--tc) 55%,transparent), inset 0 0 0 1px rgba(255,255,255,.15)}
+.nt.vip:before{content:"VIP";position:absolute;top:8px;right:8px;font-size:9px;font-weight:800;letter-spacing:.1em;background:rgba(0,0,0,.35);border-radius:6px;padding:2px 5px}
+.nt.vip i{position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.4) 50%,transparent 58%);animation:sheen 2.2s ease-in-out infinite}
+.nt.land{transform:scale(1.1);border-color:#fff;box-shadow:0 0 0 2px #fff,0 0 28px var(--tc)}
+.mk{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#9C8CFF;z-index:3;border-radius:2px;box-shadow:0 0 12px #9C8CFF}
+.mk:before,.mk:after{content:"";position:absolute;left:-6.5px;border:8px solid transparent}
+.mk:before{top:-3px;border-top-color:#9C8CFF}.mk:after{bottom:-3px;border-bottom-color:#9C8CFF}
+.lg{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px;font-size:13px;color:rgba(255,255,255,.7)}
+.lg span{display:flex;align-items:center;gap:6px}.lg i{width:12px;height:12px;border-radius:4px;background:var(--tc)}
+/* ---------- stage ---------- */
+.stage{position:fixed;inset:0;z-index:15;display:none;flex-direction:column;overflow:auto;color:#fff;
+  padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));
+  background:radial-gradient(90% 60% at 50% 35%, color-mix(in srgb,var(--glow,#6F5BEA) 60%,#0b0820), #0b0820 78%)}
+.stage.on{display:flex}
+.stage .wrap{width:min(420px,100%);margin:auto;text-align:center;position:relative;z-index:1}
+.rays{position:fixed;left:50%;top:42%;width:700px;height:700px;margin:-350px 0 0 -350px;border-radius:50%;pointer-events:none;display:none;
+  background:repeating-conic-gradient(color-mix(in srgb,var(--glow) 45%,transparent) 0 6deg,transparent 6deg 18deg);
+  -webkit-mask-image:radial-gradient(circle,#000 15%,transparent 62%);mask-image:radial-gradient(circle,#000 15%,transparent 62%);animation:spinr 24s linear infinite}
+@keyframes spinr{to{transform:rotate(360deg)}}
+.stage .dim{color:rgba(255,255,255,.75);font-size:14px;margin:6px 0}
+.stage .col{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.walk .wk1{font-size:84px;font-weight:800;line-height:1;color:var(--tc);text-shadow:0 0 30px var(--tc)}
+.walk .wk2{font-size:34px;font-weight:800;letter-spacing:.12em;animation-delay:.25s}
+.walk .wk3{display:inline-block;margin-top:14px;font-size:18px;font-weight:800;color:#1E1B3A;background:linear-gradient(135deg,#fff3b0,#ffc531);border-radius:999px;padding:6px 16px;animation-delay:.5s}
+.big1{width:min(230px,62vw);margin:6px auto}
+.sn{font-size:26px;margin:14px 0 0;word-break:break-all}.sn span{opacity:.6;font-weight:600}
+.g10{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.mh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.mh b{display:block;font-size:15px}.mh small{opacity:.7;font-size:12px}
+.score{font-size:40px;font-weight:800;letter-spacing:.02em}
+.dots{display:flex;gap:8px;justify-content:center;margin:10px 0 16px}
+.dots i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.2)}
+.dots i.w{background:#22c55e}.dots i.l{background:#ef4444}.dots i.d{background:#eab308}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:6px}
+.vsm{font-weight:800;font-size:18px;opacity:.8}
+.why{min-height:22px;font-weight:700;margin:14px 0 0}
+.res{font-size:44px;font-weight:800;letter-spacing:.06em;margin:18px 0 4px}
+.sumt{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px;text-align:left}
+.sumt td{padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+
+/* ---------- sheet / misc ---------- */
+.scrim{position:fixed;inset:0;background:rgba(20,14,50,.5);display:none;align-items:flex-end;justify-content:center;z-index:12}
+.scrim.on{display:flex}
+.sheet{background:var(--bg2);width:min(440px,100%);border-radius:24px 24px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom,0px));max-height:88vh;overflow:auto}
+.sheet h2{margin:0 0 6px;font-size:19px}
+.sec{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:12px}
+.sec h4{margin:0 0 8px;font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}
+.col{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600}
+.tbl{overflow-x:auto}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 10px;font-size:13px}.kv span{color:var(--muted)}.kv b{text-align:right}
+.test{margin-top:22px;border:1px dashed var(--line);border-radius:18px;padding:14px}
+.test h3{margin:0 0 10px;font-size:14px}
+.trow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.trow .btn{flex:1;font-size:13px;padding:10px}
+.toast{position:fixed;left:50%;top:calc(16px + env(safe-area-inset-top,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg2);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;z-index:30;display:none;max-width:90%}
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--card);border:1px solid var(--line);
+  border-radius:24px;padding:6px;display:flex;gap:2px;box-shadow:0 8px 30px rgba(80,60,180,.15);z-index:6}
+.nav button{border-radius:18px;padding:8px 13px;font-size:12px;font-weight:700;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
+.nav button.on{background:var(--brand-soft);color:var(--brand)}
+.nav svg{width:22px;height:22px}
+.badge{position:absolute;top:2px;right:6px;background:var(--t4);color:#fff;font-size:10px;border-radius:999px;padding:1px 5px}
+@media (prefers-reduced-motion:reduce){.nt.vip i,.burn>*,.flipin,.pop,.fusing>div,.shake,.fc.sheen .in:after,.pack:before,.rays,.fc.best{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="logo">i</div><div class="sp"></div>
+    <div class="pill">🏆 <span id="tro">0</span></div>
+    <div class="pill"><span class="coin"></span><span id="bal">0</span> ITL</div>
+    <div class="pill">0xf2…9713</div>
+  </div>
+
+  <section class="view" id="v-open">
+    <h1>Name Packs</h1>
+    <p class="sub">Every pack holds one .itl card. Each card has two separate ratings:</p>
+    <div class="legend2" style="margin:0 0 6px">
+      <div><b>Tier · by length</b>Fewer characters, rarer card: 3 chars is the top tier (ICON), 7+ chars is the entry tier (JADE). Sets card color, drop rate, upgrades and sell-back.</div>
+      <div><b>Rarity score · 1–99</b>How scarce the name itself is: real word, popularity, theme and pattern. Shown as the big number and a grade S–D.</div>
+    </div>
+    <div class="pks" id="pks"></div>
+    <button class="pack" id="pack" onclick="openPack(1)" aria-label="Open 1 pack"><span class="pk">INS · .ITL</span><span class="pl" id="pkname">STARTER<br>PACK</span><span class="ps" id="pkg">1 CARD INSIDE</span></button>
+    <div class="odds" id="odds"></div>
+    <div class="supply" id="supply"></div>
+    <div class="btns">
+      <button class="btn" id="b1" onclick="openPack(1)">Open 1<small id="p1">0.25 ITL</small></button>
+      <button class="btn ghost" id="b10" onclick="openPack(10)">Open 10<small id="p10">2.5 ITL</small></button>
+    </div>
+    <button class="link" onclick="showOdds()">What's in the pack</button>
+    <div class="test">
+      <h3>Internal test panel</h3>
+      <div class="kv" id="kv"></div>
+      <div class="trow">
+        <button class="btn line" onclick="topup()">+10 test ITL</button><button class="btn line" onclick="topup(500)">+500 test ITL</button>
+        <button class="btn line" onclick="sim()">Simulate 10,000 packs</button>
+        <button class="btn line" onclick="nextDay()">Next day (reset supply)</button><button class="btn line" onclick="resetAll()">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-cards">
+    <h1>My Cards</h1>
+    <p class="sub">Tap a card to see its tier and rarity breakdown, add it to your squad, upgrade it or sell it back to INS.</p>
+    <div id="cardsBody"></div>
+  </section>
+
+  <section class="view" id="v-upgrade">
+    <h1>Upgrade</h1>
+    <p class="sub">Spend a set number of cards from one tier for a chance at one card from the tier above. The higher you go, the lower the chance but the bigger the return. If it fails, you lose all the cards you put in.</p>
+    <div id="upBody"></div>
+  </section>
+
+  <section class="view" id="v-battle">
+    <h1>Battle</h1>
+    <p class="sub">Put your best 5 cards on the pitch and take on another squad.</p>
+    <div id="battleBody"></div>
+  </section>
+</div>
+
+<nav class="nav">
+  <button id="n-open" onclick="go('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M5 7h14M9 12h6"/></svg>Packs</button>
+  <button id="n-cards" onclick="go('cards')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="11" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/></svg>Cards<span class="badge" id="badge" style="display:none"></span></button>
+  <button id="n-upgrade" onclick="go('upgrade')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20V5M6 11l6-6 6 6M5 21h14"/></svg>Upgrade</button>
+  <button id="n-battle" onclick="go('battle')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l9 9M4 4v4M4 4h4M20 4l-9 9M20 4v4M20 4h-4M7 15l-3 3 2 2 3-3M17 15l3 3-2 2-3-3"/></svg>Battle</button>
+</nav>
+
+<div class="scrim" id="scrim" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
+<div class="stage" id="stage"><div class="rays" id="rays"></div><div class="wrap" id="stagewrap"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const NAMES = {"3": ["cry", "tea", "tyr", "tap", "abc", "can", "nft", "era", "bad", "tip", "red", "box", "dry", "lay", "old", "pin", "dog", "sir", "lot", "lie", "bob", "fox", "guy", "fed", "cat", "bid", "men", "sat", "lee", "bow", "fun", "far", "fly", "nyx", "won", "row", "egg", "mum", "boy", "gap", "ace", "hit", "set", "tag", "min", "sam", "let", "pet", "inc", "bag", "rip", "bit", "bus", "two", "art", "hop", "sub", "job", "age", "pro", "win", "gen", "mvp", "sky", "bed", "now", "web", "way", "mac", "ten", "dna", "jet", "try", "pen", "air", "ben", "ice", "aid", "kit", "dex", "spy", "bat", "con", "pat", "due", "cup", "joy", "led", "car", "ton", "kid", "sin", "sea", "end", "van", "ult", "fan", "rio", "mix", "dad", "yea", "saw", "pit", "map", "tie", "bye", "gem", "rep", "bay", "ban", "lab", "law", "pan", "jay", "sun", "ted", "six", "yes", "eve", "cap", "bar", "lag", "few", "elo", "act", "pop", "mrs", "log", "key", "top", "one", "aim", "day", "oil", "who", "hat", "jan", "may", "dao", "son", "cop", "are", "ray", "man", "toy", "get", "gas", "don", "run", "net"], "4": ["push", "army", "loot", "pull", "site", "four", "snow", "rose", "draw", "mind", "meta", "hera", "true", "last", "well", "lady", "boss", "over", "real", "hang", "blue", "list", "fall", "born", "wood", "look", "city", "fish", "dear", "gank", "west", "lead", "deal", "okay", "goal", "rush", "then", "seek", "call", "save", "bowl", "move", "heat", "odin", "card", "base", "rock", "kiss", "hill", "sent", "high", "fire", "game", "form", "deep", "know", "bank", "side", "kick", "poor", "pool", "rate", "node", "evil", "defi", "nice", "care", "ways", "girl", "tank", "cell", "stop", "fill", "song", "raid", "wish", "star", "hodl", "wine", "mary", "hero", "rain", "band", "fake", "size", "turn", "park", "type", "sort", "buff", "wake", "find", "ping", "step", "fast", "lake", "crew", "cent", "user", "wing", "must", "bird", "rank", "team", "baby", "miss", "data", "felt", "text", "wait", "solo", "male", "mark", "safe", "half", "club", "nerf", "duty", "cook", "left", "pack", "soul", "case", "hole", "door", "acts", "role", "film", "mail", "cool", "down", "beat", "vote", "gwei", "salt", "pass", "thor", "ring", "safu", "will", "anti", "blow", "seat", "roll", "have", "vice", "coin", "good", "like", "pick", "ship", "nick", "idea", "bali", "area", "plan", "make", "zero", "boat", "john", "bull", "host", "paul", "cast", "meat", "task", "code", "farm", "gain", "five", "even", "join", "rule", "copy", "flow", "frag", "fell", "news", "meet", "fuel", "flat", "mike", "mass", "tree", "road", "play", "tour", "eros", "sale", "nine", "shot", "camp", "beer", "home", "till", "past", "help", "much", "jack", "lord", "hall", "pair", "open", "june", "glad", "july", "hour", "love", "thus", "post", "time", "port", "rise", "show", "wall", "lima", "walk", "zone", "joke", "none", "bond", "king", "mine", "dapp", "talk", "view", "suit", "loki", "hold", "more", "note", "ride", "file", "feel", "iran", "kind", "plus", "jump", "path", "rome", "mean", "wife", "term", "mile", "date", "arms", "pump", "wave", "town", "bell", "page", "hope", "edge", "mode", "race", "full", "unit", "feed", "seed", "noob", "drop", "here", "flag", "zeus", "work", "swap", "ball", "best", "line", "dude", "stay", "fomo", "room", "bear", "shop", "iron", "year", "laws", "holy", "spot", "trip", "firm", "mint", "moon", "give", "sign", "sell", "milk", "wind", "week", "ares", "bill", "test", "fact", "core", "gaia", "main", "self", "read", "book"], "5": ["funny", "crown", "labor", "irish", "adult", "hours", "laugh", "wrong", "visit", "japan", "match", "queen", "trial", "score", "fight", "round", "shape", "paris", "grade", "range", "green", "frank", "youth", "panel", "point", "movie", "extra", "trade", "dubai", "track", "noise", "reach", "equal", "blame", "style", "delhi", "hotel", "alpha", "entry", "cover", "place", "asian", "actor", "error", "china", "kyoto", "frame", "speed", "worse", "agent", "focus", "stand", "claim", "front", "crowd", "worth", "voice", "prior", "glass", "great", "paper", "cable", "final", "issue", "combo", "empty", "brown", "dying", "shirt", "child", "novel", "begin", "guard", "whale", "lunch", "eight", "black", "serve", "radio", "smith", "field", "touch", "wagmi", "block", "photo", "hello", "broad", "party", "board", "store", "catch", "super", "above", "links", "horse", "waste", "coach", "brand", "favor", "chain", "chief", "dream", "break", "horus", "north", "carry", "jesus", "sight", "hands", "henry", "count", "click", "watch", "seoul", "piece", "worry", "river", "aside", "theme", "owner", "stage", "train", "color", "album", "proof", "shift", "guess", "sport", "throw", "sound", "doubt", "bunch", "texas", "there", "crash", "short", "price", "think", "honor", "clean", "order", "human", "fruit", "guest", "birth", "spawn", "april", "ether", "storm", "enemy", "cairo", "freya", "faith", "story", "lying", "limit", "south", "treat", "chair", "solid", "heart", "motor", "route", "march", "magic", "drama", "giant", "plant", "teach", "truth", "third", "cycle", "squad", "hades", "guide", "given", "right", "three", "print", "grind", "close", "sweet", "raise", "cross", "large", "trump", "stone", "force", "dance", "vegas", "tokyo", "going", "dress", "local", "coast", "sugar", "osaka", "phase", "miner", "arena", "upper", "sense", "yield", "heavy", "award", "drink", "might", "major", "white", "music", "grand", "email", "shoot", "total", "korea", "plate", "title", "stick", "value", "judge", "weird", "image", "degen", "ocean", "smile", "james", "union", "house", "build", "staff", "peter", "plane", "hydra", "guild", "least", "titan", "metal", "phone", "level", "cream", "worst", "seven", "drive", "class", "start", "royal", "truck", "woman", "scene", "leave", "steel", "night", "state", "lobby", "court", "light", "power", "lower", "milan", "depth", "mayor", "fifth", "beach", "atlas", "taste", "whole", "bible", "stake", "stuff", "still", "daily", "folks", "quest", "earth", "lambo", "apple", "month", "vault", "india", "while", "floor", "smoke", "fault", "minor", "cause", "prime", "crazy", "tough", "young", "offer", "study", "miami", "table", "parts", "world", "today", "model", "water", "token", "split"], "6": ["boston", "figure", "horror", "sydney", "artist", "little", "centre", "demand", "deputy", "garden", "campus", "survey", "scheme", "coming", "family", "labour", "leader", "bottom", "asking", "russia", "secret", "simple", "silver", "berlin", "jordan", "strike", "andrew", "answer", "crying", "member", "beauty", "temple", "voting", "lawyer", "talent", "corner", "boring", "saving", "winner", "orange", "inside", "branch", "senior", "dragon", "screen", "weight", "dinner", "height", "flying", "prague", "lovely", "record", "custom", "avalon", "papers", "course", "speech", "miller", "camera", "engine", "apollo", "belief", "relief", "august", "shower", "worker", "winter", "daniel", "return", "driver", "policy", "clutch", "ground", "server", "notice", "marine", "access", "origin", "stream", "rising", "sector", "riding", "handle", "combat", "second", "formal", "doctor", "taking", "escape", "social", "volume", "retail", "entire", "anubis", "ending", "spring", "single", "series", "racing", "geneva", "debate", "mobile", "update", "degree", "chosen", "memory", "rescue", "stress", "kraken", "square", "giving", "choice", "guitar", "baldur", "martin", "reform", "bottle", "period", "street", "havana", "friday", "region", "longer", "system", "annual", "comedy", "living", "pocket", "hermes", "palace", "acting", "affect", "charge", "editor", "writer", "circle", "heaven", "empire", "zurich", "canada", "supply", "mother", "turkey", "weekly", "asgard", "muslim", "market", "detail", "fellow", "merlin", "nation", "vienna", "german", "target", "sunday", "number", "mirror", "report", "manila", "buying", "plenty", "letter", "lesson", "cheese", "madrid", "output", "active", "robert", "sister", "travel", "medusa", "valley", "singer", "design", "nature", "search", "monday", "double", "colors", "moment", "native", "twenty", "future", "facing", "indian", "dollar", "length", "people", "career", "google", "county", "switch", "london", "forest", "league", "common", "george", "sample", "finish", "castle", "appeal", "seeing", "credit", "defeat", "osiris", "matter", "coffee", "excuse", "modern", "button", "church", "vision", "parent", "manner", "season", "venice", "action", "office", "ticket", "school", "minute", "medium", "launch", "source", "author", "police", "stable", "colour", "jersey", "effort", "saying", "lisbon", "joseph", "method", "enough", "monaco", "thread", "spirit", "theory", "battle", "result", "avenue", "mining", "island", "summer", "window", "amazon", "museum", "client", "junior", "couple", "review", "female", "nobody", "making", "energy", "decade", "carbon", "repeat", "center", "motion", "studio", "moscow", "change", "normal", "factor", "legend", "format", "border", "recent", "spread", "breath", "desire", "damage", "wonder", "middle", "flight", "mumbai", "friend", "agency", "athens", "advice", "signal", "closer", "public", "yellow", "planet", "better", "remove", "impact", "eating", "sphinx", "effect", "assist", "device", "bridge", "senate", "athena", "christ", "father"], "7": ["testing", "process", "agreement", "accident", "article", "produce", "initial", "association", "december", "altcoin", "independent", "amsterdam", "medical", "college", "september", "alternative", "confidence", "multiple", "support", "section", "showing", "quality", "italian", "internet", "tonight", "concept", "moonshot", "variety", "western", "teacher", "husband", "criminal", "account", "product", "achilles", "addition", "division", "department", "purchase", "statement", "average", "japanese", "apartment", "kitchen", "decision", "opinion", "character", "headshot", "liberal", "passing", "channel", "electric", "aircraft", "influence", "thursday", "numbers", "collection", "species", "weekend", "outside", "schedule", "starting", "natural", "conference", "promise", "walking", "american", "project", "beijing", "singapore", "hearing", "language", "society", "vancouver", "respawn", "trading", "material", "comment", "following", "respect", "hercules", "meaning", "director", "executive", "keeping", "details", "appearance", "festival", "chronos", "advantage", "talking", "knowing", "release", "beginning", "manager", "yesterday", "service", "activity", "interview", "russian", "journal", "special", "january", "question", "episode", "direction", "strength", "exercise", "quarter", "community", "afternoon", "spending", "artemis", "protection", "friendly", "helping", "building", "possible", "attempt", "interest", "serving", "profile", "audience", "running", "argument", "discussion", "finding", "professor", "technology", "solution", "jakarta", "governor", "holiday", "medicine", "teaching", "development", "happening", "virginia", "speaking", "thousand", "combination", "district", "science", "valhalla", "university", "surprise", "country", "daughter", "despite", "fashion", "playing", "listening", "movement", "institute", "subject", "industry", "application", "olympus", "selection", "platform", "telling", "birthday", "management", "istanbul", "turning", "stadium", "authority", "regular", "holding", "performance", "thought", "willing", "success", "official", "content", "student", "twitter", "canadian", "attorney", "capacity", "temperature", "machine", "village", "vehicle", "killing", "council", "analysis", "tomorrow", "request", "purpose", "shanghai", "october", "minimum", "patient", "distribution", "housing", "attention", "contract", "central", "working", "particular", "concern", "commercial", "candidate", "necessary", "overall", "chairman", "network", "engineering", "sitting", "unicorn", "transfer", "technical", "computer", "wedding", "weather", "program", "ability", "mission", "nothing", "billion", "toronto", "married", "girlfriend", "government", "investment", "winning", "ancient", "clothes", "negative", "exchange", "pentakill", "hospital", "specific", "magazine", "commission", "minotaur", "traffic", "feature", "personal", "campaign", "general", "breaking", "literature", "surface", "present", "driving", "shooting", "intelligence", "background", "complex", "hundred", "majority", "pressure", "valkyrie", "somewhere", "brother", "ministry", "thinking", "justice", "opening", "champion", "november", "calling", "conflict", "griffin", "religion", "marketing", "meeting", "domestic", "strategy", "getting", "struggle", "federal", "barcelona", "million", "failure", "mention", "conservative", "australian", "saturday", "leadership", "finance", "phoenix", "control", "speedrun", "assembly", "information", "election", "edition", "african", "violence", "advance", "christmas", "command", "restaurant", "reading", "conversation", "limited", "military", "classic", "version", "production", "republican", "economy", "behavior", "minister", "waiting", "approach", "officer", "setting", "century", "mountain", "committee", "morning", "trouble", "authorities", "express", "captain", "example", "journey", "original", "operations", "separate", "reality", "president", "football", "national", "emergency", "february", "company", "history", "equipment", "british", "contact", "impossible", "progress", "northern", "breakfast", "drinking", "measure", "congress", "writing", "private", "address", "forward", "generation", "looking", "reference", "tuesday", "evening", "message", "positive", "increase", "opposite", "position", "mistake", "station", "pegasus", "evidence", "structure", "current", "partner", "primary", "practice", "fighting", "putting", "chicken", "distance", "research", "european", "excalibur", "bitcoin", "session", "parliament", "identity", "poseidon", "difference", "standard", "leading", "transport", "chapter", "culture", "chicago", "assistant", "construction", "response", "secretary", "favorite", "description", "alcohol", "display", "picture", "professional", "airdrop", "satoshi", "library", "victory", "defense", "bangkok"]};
+/* dictionary = the curated word list; extras below are numbers / invented strings to show the rarity range */
+const DICT=new Set(Object.values(NAMES).flat());
+const EXTRA={
+  3:['000','111','777','888','999','123','420','808','xyz','zzz','qxj','kvb','zor','vex'],
+  4:['0000','8888','2026','1234','6969','1001','abba','xqzt','kvbn','zoxy','luma','vexo','nova'],
+  5:['88888','12345','10101','kayak','zyxwv','qwert','zorvi','plixa','xkcdq','lumio'],
+  6:['888888','123456','zentro','qwzxvb','lumora','vexari'],
+  7:['1234567','7777777','nexoria','qzxvbnm','vexalon','zentrix']
+};
+for(const k in EXTRA)for(const n of EXTRA[k])if(!NAMES[k].includes(n))NAMES[k].push(n);
+
+const TIERS=[3,4,5,6,7];
+const CFG={
+  price:0.25,
+  base:{3:300,4:50,5:2,6:0.5,7:0.1},   // INS registration price, ITL / year
+  buyback:0.9,                          // sell-back = 90% of price
+  upEdge:0.9,                           // upgrade counts 90% of the value you put in (same edge as selling)
+  payout:0.824,                         // target sell-back payout per pack
+  pool:{3:3,4:5,5:20,6:20,7:100}
+};
+/* Drop odds derived from price: for +2…+5 the chance is inversely proportional to price,
+   so every one of those tiers is worth the same per pack. 7+ fills the rest.
+   c is solved so that expected sell-back / pack price = CFG.payout. */
+(function(){const inv=[3,4,5,6].reduce((a,t)=>a+1/CFG.base[t],0);
+  const target=CFG.price*CFG.payout/CFG.buyback;          // expected card value per pack
+  const c=(target-CFG.base[7])/(4-CFG.base[7]*inv);
+  CFG.odds={};for(const t of [3,4,5,6])CFG.odds[t]=c/CFG.base[t];CFG.odds[7]=1-c*inv;})();
+/* Pack types. Each has a floor tier (guaranteed that length or shorter).
+   Same rule as the Starter pack: tiers above the floor drop inversely to price, the floor fills the rest,
+   and every pack returns the same expected sell-back (CFG.payout) of its price. */
+const PACKS=[
+  {id:'starter',name:'Starter',price:0.25,floor:7,g:'linear-gradient(160deg,#9b88ff,#5b45e0 45%,#24186e)'},
+  // Pro: no guarantee, so the value spreads across 7+, 6 and 5 chars instead of 92% on one tier
+  {id:'pro',name:'Pro',price:1,floor:7,g:'linear-gradient(160deg,#a9cbff,#2f63d6 45%,#0d2263)'},
+  // Elite: guaranteed 6 chars or shorter; odds set by hand so no tier is above ~57%. Expected value still = price × payout ÷ buyback
+  {id:'elite',name:'Elite',price:5,floor:6,odds:{3:.005,4:.035,5:.565,6:.395,7:0},g:'linear-gradient(160deg,#ffb8c6,#d4285a 45%,#4e0a1e)'}
+];
+function packOdds(pk){const rarer=TIERS.filter(t=>t<pk.floor),inv=rarer.reduce((a,t)=>a+1/CFG.base[t],0);
+  const V=pk.price*CFG.payout/CFG.buyback,c=(V-CFG.base[pk.floor])/(rarer.length-CFG.base[pk.floor]*inv);
+  const o={3:0,4:0,5:0,6:0,7:0};rarer.forEach(t=>o[t]=c/CFG.base[t]);o[pk.floor]=1-c*inv;return o}
+PACKS.forEach(p=>{if(!p.odds)p.odds=packOdds(p)});
+let curPack=0;const PK=()=>PACKS[curPack];
+const TIERNAME={3:'ICON',4:'ELITE',5:'PRO',6:'GOLD',7:'JADE'};
+const GLOW={3:'#E9A800',4:'#E5484D',5:'#8E4EC6',6:'#3E63DD',7:'#14B8A6'};
+const PLUS=t=>t===7?'7+ chars':t+' chars';   // tier label = character count
+const LABEL=t=>t===7?'7+ chars':t+' chars';
+const TIERTXT=t=>`${PLUS(t)} ${TIERNAME[t]}`;
+
+/* ---------- rarity score (independent of length) ---------- */
+const HOT=new Set(['nft','dao','dex','gem','mvp','ace','win','pro','key','web','sky','elo','gen','meta','defi','hodl','gwei','safu','dapp','mint','moon','swap','pump','fomo','coin','node','bull','bear','king','hero','star','loot','gank','buff','nerf','noob','wagmi','degen','token','chain','block','whale','ether','lambo','vault','stake','yield','miner','alpha','quest','combo','spawn','kraken','mining','market','legend','dragon','bitcoin','satoshi','airdrop','altcoin','moonshot','unicorn','exchange','trading','network','platform','headshot','pentakill','respawn','speedrun']);
+const MYTH=new Set(['tyr','nyx','hera','odin','thor','zeus','loki','ares','eros','gaia','horus','freya','hades','hydra','titan','atlas','anubis','apollo','hermes','medusa','sphinx','osiris','merlin','baldur','asgard','avalon','athena','artemis','olympus','phoenix','pegasus','valhalla','valkyrie','poseidon','achilles','hercules','minotaur','griffin','chronos','excalibur']);
+const PLACE=new Set(['rio','rome','bali','lima','iran','paris','japan','dubai','delhi','china','kyoto','seoul','texas','cairo','vegas','tokyo','osaka','korea','milan','miami','india','boston','sydney','russia','berlin','prague','geneva','havana','zurich','canada','turkey','vienna','manila','madrid','london','venice','lisbon','monaco','moscow','mumbai','athens','amsterdam','singapore','vancouver','beijing','jakarta','istanbul','toronto','shanghai','barcelona','chicago','bangkok','virginia']);
+const TOP=new Set(['one','two','six','ten','day','man','sun','sky','car','cat','dog','win','top','key','box','art','web','air','ice','joy','red','boy','job','map','pro','love','time','home','game','king','star','moon','fire','city','blue','team','play','work','life','book','life','gold','hero','best','free','music','money','world','power','light','house','water','heart','dream','magic','story','super','house','party','token','alpha','queen','crown','dragon','legend','future','energy','market','school','summer','winter','bitcoin','victory','freedom','champion','universe']);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function hsh(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+const pronounceable=n=>/[aeiouy]/.test(n)&&!/[^aeiouy]{3,}/.test(n);
+const RC={};
+function rar(n){
+  if(RC[n])return RC[n];
+  const isNum=/^\d+$/.test(n),b=[];let word=0,pop=0,cat=0,pat=0;
+  if(isNum){word=30;if(n.length===3){cat=25;b.push('999 Club')}else if(n.length===4){cat=20;b.push('10K Club')}else cat=8}
+  else if(DICT.has(n)){word=35;b.push('Word');pop=TOP.has(n)?22:6+hsh(n)%9;if(TOP.has(n))b.push('Top word')}
+  else if(pronounceable(n)){word=18;b.push('Brandable')}
+  else{word=6;b.push('Random')}
+  if(HOT.has(n)){cat=Math.max(cat,25);b.push('Crypto/Game')}
+  else if(MYTH.has(n)){cat=Math.max(cat,18);b.push('Myth')}
+  else if(PLACE.has(n)){cat=Math.max(cat,14);b.push('Place')}
+  const rev=[...n].reverse().join('');
+  if(/^(.)\1+$/.test(n)){pat=15;b.push('Repeat')}
+  else if(n.length>=3&&[...n].every((c,i)=>!i||Math.abs(c.charCodeAt(0)-n.charCodeAt(i-1))===1&&(c.charCodeAt(0)-n.charCodeAt(i-1))===(n.charCodeAt(1)-n.charCodeAt(0)))){pat=12;b.push('Sequence')}
+  else if(n===rev){pat=10;b.push('Palindrome')}
+  const score=clamp(word+pop+cat+pat,1,99);
+  return RC[n]={score,word,pop,cat,pat,badges:b,grade:gradeOf(score)};
+}
+const gradeOf=s=>s>=80?'S':s>=65?'A':s>=50?'B':s>=40?'C':'D';
+const GRADE_TXT={S:'Mythic',A:'Very rare',B:'Rare',C:'Uncommon',D:'Common'};
+
+const bb=t=>+(CFG.base[t]*CFG.buyback).toFixed(4);
+const fmt=n=>(+n).toLocaleString('en-US',{maximumFractionDigits:4});
+const pct=p=>(p*100).toLocaleString('en-US',{maximumFractionDigits:3})+'%';
+const tierOf=n=>Math.min(n.length,7);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const power=n=>(8-tierOf(n))*1000+rar(n).score;
+const byPower=(a,b)=>power(b)-power(a);
+const byRarity=(a,b)=>rar(b).score-rar(a).score||byPower(a,b);
+const avgR=l=>Math.round(l.reduce((a,n)=>a+rar(n).score,0)/l.length);
+
+/* InterLink mark (approximation — swap in the official SVG path here) */
+const LOGO=`<svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M20 6h22l-9 20H11z"/><path fill-rule="evenodd" d="M30 32h26c18 0 32 14 32 31s-14 31-32 31H30zm16 16v30h10c8.5 0 15-6.7 15-15s-6.5-15-15-15z"/></svg>`;
+function card(n,o={}){
+  const t=tierOf(n),L=n.length,r=rar(n),click=o.on?` onclick="${o.on}"`:'';
+  const cls=`fc g${t} t${t} ${(t<=4||r.grade==='S')&&!o.back?'sheen':''} ${o.cls||''}`;
+  if(o.back)return `<div class="${cls} back"${click}><div class="sh"></div><div class="in"><div class="ring"></div><div class="wm">${LOGO}</div><div class="bq">?</div><div class="bp">${PLUS(t)}</div></div></div>`;
+  const fs=Math.min(17,80/L).toFixed(1);
+  return `<div class="${cls}"${click} role="button" aria-label="${n}.itl, tier ${TIERTXT(t)}, rarity ${r.score} grade ${r.grade}"><div class="sh"></div><div class="in"><div class="ring"></div><div class="wm">${LOGO}</div><div class="wm2">${LOGO}</div>
+  <div class="hd"><div><div class="sc">${r.score}</div><div class="rl"><span class="w">RARITY</span><span class="gl ${r.grade}">${r.grade}</span></div></div>
+  <div class="tb"><div class="plus">${t===7?'7+':t}<small>CHARS</small></div><div class="tn">${TIERNAME[t]}</div>${t===7?`<div class="len">${L} letters</div>`:''}</div></div>
+  <div class="nm" style="font-size:${fs}cqw">${n}</div><div class="dom">.itl</div>
+  <div class="bdg">${r.badges.slice(0,2).map(x=>`<span>${x}</span>`).join('')}</div>
+  <div class="st"><span>WORD<b>${r.word}</b></span><span>POP<b>${r.pop}</b></span><span>THEME<b>${r.cat}</b></span><span>PATT<b>${r.pat}</b></span></div></div>${o.tag?`<div class="tag">${o.tag}</div>`:''}</div>`;
+}
+
+/* ---------- state ---------- */
+let S,busy=false,upSel=[],filt=0,sortBy='tier',diff='normal',M=null;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fresh(){
+  const vault={},pool={};
+  for(const t of TIERS){vault[t]=shuffle([...NAMES[t]]);pool[t]=vault[t].splice(0,CFG.pool[t]);}
+  return {bal:20,vault,pool,inv:[],squad:[],tro:0,rec:{w:0,d:0,l:0},stats:{spins:0,spent:0,sold:0,fees:0,won:{3:0,4:0,5:0,6:0,7:0},upOk:0,upFail:0}};
+}
+function save(){try{localStorage.setItem('insfc12',JSON.stringify(S))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem('insfc12'));if(s&&s.pool&&s.squad)return s}catch(e){}return fresh()}
+S=load();
+
+/* ---------- daily supply cap (shared by every player, packs + upgrades) ---------- */
+const CAP={3:2,4:10};                                   // max new names per day for these lengths
+const today=()=>new Date().toISOString().slice(0,10);
+function capState(){if(!S.daily||S.daily.date!==today())S.daily={date:today(),used:{3:0,4:0}};return S.daily}
+const capLeft=t=>CAP[t]==null?Infinity:CAP[t]-capState().used[t];
+const capped=t=>capLeft(t)<=0;
+function capUse(t){if(CAP[t]!=null)capState().used[t]++}
+function pickTier(odds=CFG.odds){const r=Math.random();let a=0;for(const t of TIERS){a+=odds[t];if(r<a)return t}return 7}
+function liveOdds(pk=PK()){const o={...pk.odds};
+  // sold out today or no names left → that chance moves down to the next tier (keeps the pack's floor)
+  for(const t of [3,4,5,6]){if(t<pk.floor&&(capped(t)||!S.pool[t].length)){o[t+1]+=o[t];o[t]=0}}return o}
+function hasNames(t){return S.pool[t].length>0||S.vault[t].length>0}
+function nearestTier(t){for(const k of [t,t+1,t+2,t+3,t+4,t-1,t-2,t-3,t-4])if(k>=3&&k<=7&&hasNames(k))return k;return null}
+function drawName(t){if(!S.pool[t].length&&S.vault[t].length)S.pool[t].push(S.vault[t].shift());const p=S.pool[t];const i=Math.floor(Math.random()*p.length);const n=p.splice(i,1)[0];if(S.vault[t].length)p.push(S.vault[t].shift());return n}
+function returnToVault(n){S.vault[tierOf(n)].push(n)}
+function removeCard(n){const i=S.inv.indexOf(n);if(i<0)return false;S.inv.splice(i,1);S.squad=S.squad.filter(x=>x!==n);upSel=upSel.filter(x=>x!==n);returnToVault(n);return true}
+
+/* ---------- views ---------- */
+function go(v){for(const id of ['open','cards','upgrade','battle']){document.getElementById('v-'+id).classList.toggle('on',id===v);document.getElementById('n-'+id).classList.toggle('on',id===v)}
+  if(v!=='upgrade')upSel=[];renderAll();window.scrollTo(0,0)}
+function renderAll(){
+  document.getElementById('bal').textContent=fmt(S.bal);document.getElementById('tro').textContent=S.tro;
+  const b=document.getElementById('badge');b.style.display=S.inv.length?'block':'none';b.textContent=S.inv.length;
+  renderOpen();renderCards();renderUpgrade();renderBattle();save();
+}
+function toast(m){const e=document.getElementById('toast');e.textContent=m;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2200)}
+function openSheet(h){document.getElementById('sheet').innerHTML=h;document.getElementById('scrim').classList.add('on')}
+function closeSheet(){document.getElementById('scrim').classList.remove('on');renderAll()}
+function openStage(h,t){const st=document.getElementById('stage');st.style.setProperty('--glow',t?GLOW[t]:'#6F5BEA');
+  document.getElementById('rays').style.display=t&&t<=5?'block':'none';document.getElementById('stagewrap').innerHTML=h;st.classList.add('on');st.scrollTop=0}
+function closeStage(){document.getElementById('stage').classList.remove('on');M=null;renderAll()}
+const walkHTML=(t,g)=>`<div class="walk t${t}"><div class="wk1 pop">${t===7?'7+':t}<small style="font-size:26px;margin-left:8px;letter-spacing:.1em">CHARS</small></div><div class="wk2 pop">${TIERNAME[t]}</div><p class="dim">${LABEL(t)}</p>${g==='S'?`<div class="wk3 pop">S · MYTHIC RARITY</div>`:''}</div>`;
+const needsWalk=n=>tierOf(n)<=5||rar(n).grade==='S';
+
+/* ---------- packs ---------- */
+function renderOpen(){
+  const pk=PK();
+  document.getElementById('b1').disabled=busy||S.bal<pk.price;document.getElementById('b10').disabled=busy||S.bal<pk.price*10;
+  document.getElementById('p1').textContent=fmt(pk.price)+' ITL';document.getElementById('p10').textContent=fmt(pk.price*10)+' ITL';
+  document.getElementById('pack').style.background=pk.g;
+  document.getElementById('pkname').innerHTML=pk.name.toUpperCase()+'<br>PACK';
+  document.getElementById('pkg').textContent=pk.floor===7?'1 CARD INSIDE':`${PLUS(pk.floor).toUpperCase()} OR SHORTER`;
+  document.getElementById('pks').innerHTML=PACKS.map((p,i)=>`<button class="pkb ${i===curPack?'on':''}" style="background:${p.g}" onclick="curPack=${i};renderAll()"><b>${p.name}</b><small>${fmt(p.price)} ITL</small><em>${p.floor===7?'Any length':'≤ '+p.floor+' chars'}</em></button>`).join('');
+  const o=liveOdds();
+  document.getElementById('odds').innerHTML=TIERS.map(t=>`<div class="t${t}"><b>${PLUS(t)}</b>${TIERNAME[t]}<br>${capped(t)&&t<PK().floor?'<b style="color:var(--bad);font-size:11px">Sold out</b>':o[t]?pct(o[t]):'—'}</div>`).join('');
+  document.getElementById('supply').innerHTML=[3,4].map(t=>{const u=capState().used[t],L=CAP[t];return `<div class="t${t}">Today's ${PLUS(t)} supply<br>${u>=L?'<span class="so">Sold out · resets tomorrow</span>':`<b>${L-u}</b> of ${L} left`}<div class="bar"><i style="width:${Math.min(100,u/L*100)}%;background:var(--tc)"></i></div></div>`}).join('');
+  const st=S.stats,payout=st.spent?((st.sold/st.spent)*100).toFixed(1)+'%':'—';
+  document.getElementById('kv').innerHTML=`
+   <span>Packs opened</span><b>${fmt(st.spins)}</b>
+   <span>ITL spent on packs</span><b>${fmt(st.spent)}</b>
+   <span>ITL from sell-backs</span><b>${fmt(st.sold)}</b>
+   <span>Actual payout (sell-back / packs)</span><b>${payout}</b>
+   <span>Card value burned in upgrades</span><b>${fmt(st.burned||0)} ITL</b>
+   <span>Upgrades won / failed</span><b>${st.upOk} / ${st.upFail}</b>
+   <span>Pulled 3 · 4 · 5 · 6 · 7+ chars</span><b>${TIERS.map(t=>st.won[t]).join(' · ')}</b>`;
+}
+function openPack(n){
+  if(busy)return;const cost=PK().price*n;if(S.bal<cost){toast('Not enough ITL. Add test ITL below.');return}
+  S.bal=+(S.bal-cost).toFixed(4);S.stats.spent=+(S.stats.spent+cost).toFixed(4);S.stats.spins+=n;
+  const wins=[];for(let i=0;i<n;i++){const t=nearestTier(pickTier(liveOdds()));if(t==null)break;capUse(t);wins.push(drawName(t));S.stats.won[t]++}
+  if(!wins.length){toast('No names left in the box');S.bal=+(S.bal+cost).toFixed(4);busy=false;renderAll();return}
+  S.inv.unshift(...wins);busy=true;renderAll();
+  const p=document.getElementById('pack');p.classList.remove('shake');void p.offsetWidth;p.classList.add('shake');
+  const best=[...wins].sort(byPower)[0];
+  setTimeout(()=>{busy=false;renderAll();if(reduce)reveal(wins);else runReel(best,n,()=>reveal(wins))},reduce?50:600);
+}
+
+/* ---------- reel (visual only — real odds are in "What's in the pack") ---------- */
+const REEL_W={3:.03,4:.06,5:.12,6:.25,7:.54};
+const maskN=n=>n.length>=7?n.slice(0,2)+'•••••+':n.slice(0,2)+'•'.repeat(n.length-2);
+function reelName(){const f=PK().floor,w={};for(const t of TIERS)w[t]=t<=f?REEL_W[t]:0;const sum=Object.values(w).reduce((a,b)=>a+b,0);for(const t of TIERS)w[t]/=sum;const t=pickTier(w),a=NAMES[t];return a[Math.floor(Math.random()*a.length)]}
+const tile=(n,id)=>{const t=tierOf(n);return `<div class="nt t${t} ${t<=5?'vip':''}"${id?` id="${id}"`:''}>${t<=5?'<i></i>':''}<b>${maskN(n)}</b><small>${LABEL(t)}</small></div>`};
+let reelDone=null;
+function runReel(win,count,done){
+  const W=46,CW=106;let h='';
+  // make sure a few VIP cards (+3 to 5 chars) roll past during the slow-down so players can see them
+  const vipAt=new Set();while(vipAt.size<3){const k=W-9+Math.floor(Math.random()*14);if(k!==W)vipAt.add(k)}
+  const vipName=()=>{const t=pickTier({3:.25,4:.35,5:.4,6:0,7:0}),a=NAMES[t];return a[Math.floor(Math.random()*a.length)]};
+  for(let i=0;i<W+6;i++)h+=i===W?tile(win,'rwin'):tile(vipAt.has(i)?vipName():reelName());
+  openStage(`<p class="dim">${count>1?'Opening '+count+' packs · landing on your best card':'Opening pack…'}</p>
+  <div class="reelbox"><div class="reel" id="reel"><div class="mk"></div><div class="strip" id="strip">${h}</div></div>
+  <div class="lg">${TIERS.map(t=>`<span class="t${t}"><i></i>${LABEL(t)}</span>`).join('')}</div></div>
+  <button class="btn glass" style="margin-top:16px;width:100%" onclick="skipReel()">Skip</button>`,null);
+  const st=document.getElementById('strip'),rw=document.getElementById('reel').clientWidth||360;
+  const x=-(W*CW+48)+rw/2+(Math.random()-.5)*60;
+  st.style.transition='none';st.style.transform='translateX(0)';void st.offsetWidth;
+  st.style.transition='transform 5s cubic-bezier(.12,.8,.14,1)';st.style.transform=`translateX(${x}px)`;
+  let fin=false;
+  const finish=()=>{if(fin)return;fin=true;clearTimeout(reelDone&&reelDone.t);
+    st.style.transition='none';st.style.transform=`translateX(${-(W*CW+48)+rw/2}px)`;
+    const w=document.getElementById('rwin');if(w){w.classList.add('land');w.querySelector('b').textContent=win;}
+    setTimeout(done,900)};
+  reelDone={finish,t:setTimeout(finish,5100)};
+}
+function skipReel(){if(reelDone)reelDone.finish()}
+function reveal(wins){
+  const sorted=[...wins].sort(byPower).reverse(),best=sorted[sorted.length-1],bt=tierOf(best);
+  const after=()=>wins.length===1?revealOne(best):revealMany(sorted);
+  if(needsWalk(best)&&!reduce){openStage(walkHTML(bt,rar(best).grade),bt);setTimeout(after,1500)}else after();
+}
+const infoLine=n=>{const t=tierOf(n),r=rar(n);return `Tier ${TIERTXT(t)} · ${LABEL(t)}<br>Rarity ${r.score} · grade ${r.grade} (${GRADE_TXT[r.grade]})`};
+function revealOne(n){
+  const t=tierOf(n);
+  openStage(`<div class="big1 pop">${card(n)}</div><h2 class="sn">${n}<span>.itl</span></h2>
+  <p class="dim">${infoLine(n)}</p>
+  <div class="col"><button class="btn" onclick="closeStage()">Keep card</button>
+  ${t>3?`<button class="btn glass" onclick="closeStage();upTarget=${t-1};upSel=['${n}'];go('upgrade')">Use to upgrade</button>`:''}
+  <button class="btn glass" onclick="sellMany(['${n}'])">Sell to INS · +${fmt(bb(t))} ITL</button></div>`,t);
+}
+function revealMany(sorted){
+  const best=sorted[sorted.length-1],bt=tierOf(best),step=reduce?0:180;
+  const topR=[...sorted].sort(byRarity)[0];
+  openStage(`<p class="dim">${sorted.length} cards · best one comes last</p><div class="g10" id="g10">${sorted.map(n=>card(n,{back:true,cls:'s'})).join('')}</div><div id="rmore"></div>`,bt);
+  const g=document.getElementById('g10');
+  sorted.forEach((n,i)=>setTimeout(()=>{const el=g.children[i];if(el)el.outerHTML=card(n,{cls:'s flipin'+(n===best?' best':'')})},300+i*step));
+  setTimeout(()=>{const total=sorted.reduce((a,n)=>a+bb(tierOf(n)),0);const r=document.getElementById('rmore');if(!r)return;
+    r.innerHTML=`<p class="dim" style="margin-top:16px">Highest tier: <b>${best}.itl</b> · ${TIERTXT(bt)}<br>Highest rarity: <b>${topR}.itl</b> · ${rar(topR).score} (${rar(topR).grade})</p>
+    <div class="col"><button class="btn" onclick="closeStage()">Keep all</button><button class="btn glass" onclick='sellMany(${JSON.stringify(sorted)})'>Sell all · +${fmt(total)} ITL</button></div>`},300+sorted.length*step+300);
+}
+
+/* ---------- sell ---------- */
+function sell(n,quiet){if(!S.inv.includes(n))return 0;removeCard(n);const v=bb(tierOf(n));S.bal=+(S.bal+v).toFixed(4);S.stats.sold=+(S.stats.sold+v).toFixed(4);if(!quiet)toast(`Sold ${n}.itl for ${fmt(v)} ITL`);return v}
+function sellMany(list){let v=0;list.forEach(n=>v+=sell(n,true));toast(`Sold ${list.length} card${list.length>1?'s':''} for ${fmt(v)} ITL`);document.getElementById('stage').classList.remove('on');closeSheet()}
+
+/* ---------- my cards ---------- */
+function renderCards(){
+  const el=document.getElementById('cardsBody');
+  if(!S.inv.length){el.innerHTML=`<div class="empty">No cards yet.<br><button class="link" onclick="go('open')">Open a pack</button></div>`;return}
+  const chips=[0,...TIERS].map(t=>`<button class="chip ${filt===t?'on':''}" onclick="filt=${t};renderAll()">${t?PLUS(t)+' '+TIERNAME[t]:'All'}<span>${t?S.inv.filter(n=>tierOf(n)===t).length:S.inv.length}</span></button>`).join('');
+  const sorts=`<span class="chiplabel">Sort</span>${[['tier','Tier first'],['rarity','Rarity score']].map(([k,l])=>`<button class="chip ${sortBy===k?'on':''}" onclick="sortBy='${k}';renderAll()">${l}</button>`).join('')}`;
+  const list=S.inv.filter(n=>!filt||tierOf(n)===filt).sort(sortBy==='rarity'?byRarity:byPower);
+  el.innerHTML=`<div class="chips">${chips}</div><div class="chips">${sorts}</div>${list.length?`<div class="cgrid">${list.map(n=>card(n,{on:`detail('${n}')`,tag:S.squad.includes(n)?'SQUAD':''})).join('')}</div>`:'<p class="empty">No cards in this tier yet.</p>'}`;
+}
+function detail(n){
+  const t=tierOf(n),r=rar(n),inSq=S.squad.includes(n);
+  const row=(k,v,max)=>`<span>${k}</span><b>${v} / ${max}</b><div style="grid-column:1/-1" class="bar"><i style="width:${v/max*100}%"></i></div>`;
+  openSheet(`<div style="width:190px;margin:0 auto">${card(n)}</div><h2 style="text-align:center;margin-top:12px">${n}<span class="mut">.itl</span></h2>
+  <div class="sec"><h4>TIER · BY LENGTH</h4><div class="kv"><span>Tier</span><b>${TIERTXT(t)}</b><span>Length</span><b>${n.length} chars</b><span>Sell-back</span><b>${fmt(bb(t))} ITL</b></div></div>
+  <div class="sec"><h4>RARITY SCORE · HOW SCARCE THE NAME IS</h4><div class="kv"><span>Score</span><b>${r.score} · grade ${r.grade} (${GRADE_TXT[r.grade]})</b>
+   ${row('Word type',r.word,35)}${row('Popularity',r.pop,22)}${row('Theme',r.cat,25)}${row('Pattern',r.pat,15)}
+   <span>Badges</span><b>${r.badges.join(', ')||'—'}</b></div></div>
+  <div class="col"><button class="btn" onclick="toggleSquad('${n}')">${inSq?'Remove from squad':'Add to squad'}</button>
+  ${t>3?`<button class="btn ghost" onclick="document.getElementById('scrim').classList.remove('on');upTarget=${t-1};upSel=['${n}'];go('upgrade')">Use to upgrade</button>`:''}
+  <button class="btn line" onclick="sell('${n}');closeSheet()">Sell to INS · +${fmt(bb(t))} ITL</button></div>`);
+}
+function toggleSquad(n){
+  if(S.squad.includes(n)){S.squad=S.squad.filter(x=>x!==n);toast(`${n}.itl left the squad`)}
+  else if(S.squad.length>=5){toast('Squad is full (5). Remove a card first.');return}
+  else{S.squad.push(n);toast(`${n}.itl joined the squad · ${S.squad.length}/5`)}
+  closeSheet();
+}
+
+/* ---------- upgrade (fixed recipe) ---------- */
+/* Spend exactly X cards of the tier below. Fixed chance. Fail = all X cards are lost.
+   Chance is derived from INS prices so the expected cost matches the price:
+   chance = upEdge × X × price(from) ÷ price(to) */
+const RECIPE={6:3,5:2,4:5,3:1};                 // target tier : cards needed from the tier right below
+/* higher tier = lower chance, bigger multiplier: ×1.67 54% · ×2 45% · ×5 18% · ×6 15% */
+const rMult=t=>CFG.base[t]/(RECIPE[t]*CFG.base[t+1]);
+const rChance=t=>Math.min(1,CFG.upEdge*RECIPE[t]*CFG.base[t+1]/CFG.base[t]);
+let upTarget=null;
+function renderUpgrade(){
+  const el=document.getElementById('upBody');
+  const from=upTarget?upTarget+1:null,X=upTarget?RECIPE[upTarget]:0;
+  upSel=upSel.filter(n=>S.inv.includes(n)&&tierOf(n)===from).slice(0,X);
+  const rows=[6,5,4,3].map(t=>{const have=S.inv.filter(n=>tierOf(n)===t+1).length,X=RECIPE[t];
+    const so=capped(t);
+    return `<button class="rcp ${upTarget===t?'on':''}" ${so?'style="opacity:.5"':''} onclick="setTarget(${t})">
+      <span><b>${X} × ${TIERTXT(t+1)}</b><small>${X} × ${fmt(CFG.base[t+1])} ITL = ${fmt(X*CFG.base[t+1])} ITL</small></span>
+      <span class="ar">→</span>
+      <span><b>1 × ${TIERTXT(t)}</b><small>${fmt(CFG.base[t])} ITL</small></span>
+      <span class="pc">${so?'<span style="font-size:13px">Sold out today</span>':pctR(rChance(t))}<small>×${fmt(+rMult(t).toFixed(2))} return · you have ${have}${CAP[t]!=null?` · ${Math.max(0,capLeft(t))}/${CAP[t]} left today`:''}</small></span></button>`}).join('');
+  let panel='';
+  if(upTarget){
+    const elig=S.inv.filter(n=>tierOf(n)===from).sort((a,b)=>rar(a).score-rar(b).score);
+    const slots=Array.from({length:X},(_,i)=>upSel[i]?card(upSel[i],{cls:'s',on:`upToggle('${upSel[i]}')`}):`<div class="slot">+</div>`).join('');
+    panel=`<div class="panel" style="margin-top:14px"><div class="ph"><b>${X} × ${TIERTXT(from)} → ${TIERTXT(upTarget)}</b><span class="mut">${upSel.length}/${X}</span></div>
+    <div class="cgrid${X>4?'5':'4'}" id="upg">${slots}</div>
+    <div class="btns"><button class="btn line" onclick="autoFill()" ${elig.length>=X?'':'disabled'}>Auto-pick ${X}</button><button class="btn line" onclick="upSel=[];renderAll()" ${upSel.length?'':'disabled'}>Clear</button></div>
+    <button class="btn" style="width:100%;margin-top:10px" ${upSel.length===X&&!busy&&!capped(upTarget)?'':'disabled'} onclick="doUpgrade()">${capped(upTarget)?'Sold out today':'Upgrade · '+pctR(rChance(upTarget))+' chance'}</button>
+    <p class="sub" style="margin:10px 0 0"><b>Success:</b> the ${X} cards are used up and you get one random ${TIERTXT(upTarget)} card.<br><b>Fail:</b> ${X>1?'all '+X+' cards are':'the card is'} lost.<br><b>Return if it works:</b> ×${fmt(+rMult(upTarget).toFixed(2))} the value you put in.</p></div>
+    <h3 class="h3">Your ${TIERTXT(from)} cards</h3>${elig.length?`<div class="cgrid4">${elig.map(n=>card(n,{cls:'s'+(upSel.includes(n)?' selc':''),on:`upToggle('${n}')`})).join('')}</div>`:'<p class="empty">No cards of this tier yet.</p>'}`;
+  }
+  el.innerHTML=`<div class="rcps">${rows}</div>${panel}
+  <p class="sub" style="margin-top:12px">Chance = 90% × value in ÷ target price, using INS prices. Higher tiers are harder to hit but pay a bigger multiple. On average every recipe costs the price of the card you get plus the same 10% INS keeps on sell-backs.</p>`;
+}
+const pctR=p=>(p*100).toFixed(p<.1?1:0)+'%';
+function setTarget(t){upTarget=upTarget===t?null:t;upSel=[];renderAll()}
+function upToggle(n){if(busy)return;if(upSel.includes(n))upSel=upSel.filter(x=>x!==n);else if(upSel.length<RECIPE[upTarget])upSel.push(n);else toast(`This upgrade uses exactly ${RECIPE[upTarget]} cards`);renderAll()}
+function autoFill(){const X=RECIPE[upTarget];const pool=S.inv.filter(n=>tierOf(n)===upTarget+1&&!upSel.includes(n)).sort((a,b)=>rar(a).score-rar(b).score);while(upSel.length<X&&pool.length)upSel.push(pool.shift());renderAll()}
+function doUpgrade(){
+  if(busy||!upTarget||upSel.length!==RECIPE[upTarget])return;const ins=[...upSel],t=upTarget,ch=rChance(t);
+  if(!S.pool[t].length&&!S.vault[t].length){toast('No names left in this tier');return}
+  if(capped(t)){toast(`${PLUS(t)} names are sold out for today`);return}
+  busy=true;const ok=Math.random()<ch;const v=ins.reduce((a,n)=>a+CFG.base[tierOf(n)],0);
+  const u=document.getElementById('upg');if(u)u.classList.add('burn');
+  setTimeout(()=>{busy=false;ins.forEach(removeCard);S.stats.burned=+((S.stats.burned||0)+v).toFixed(4);upSel=[];
+    if(ok){capUse(t);const nn=drawName(t);S.inv.unshift(nn);S.stats.upOk++;renderAll();
+      const show=()=>openStage(`<div class="big1 pop">${card(nn)}</div><h2 class="sn">${nn}<span>.itl</span></h2>
+        <p class="dim">Upgrade success! ${ins.length} × ${TIERTXT(t+1)} became a ${TIERTXT(t)} card.<br>${infoLine(nn)}</p>
+        <div class="col"><button class="btn" onclick="closeStage()">Keep card</button><button class="btn glass" onclick="sellMany(['${nn}'])">Sell to INS · +${fmt(bb(t))} ITL</button></div>`,t);
+      if(needsWalk(nn)&&!reduce){openStage(walkHTML(t,rar(nn).grade),t);setTimeout(show,1500)}else show();
+    }else{S.stats.upFail++;renderAll();
+      openSheet(`<h2>Upgrade failed</h2><p class="sub">The chance was ${pctR(ch)}. ${ins.length>1?'These '+ins.length+' cards are':'This card is'} lost:</p>
+      <p style="font-weight:700;line-height:1.6">${ins.map(n=>n+'.itl').join(', ')}</p>
+      <div class="col"><button class="btn" onclick="closeSheet()">OK</button></div>`)}
+  },reduce?100:900);
+}
+
+/* ---------- battle ---------- */
+const DIFF={easy:{name:'Rookie',w:{3:0,4:0,5:.05,6:.35,7:.6}},normal:{name:'Pro',w:{3:0,4:.03,5:.3,6:.47,7:.2}},hard:{name:'Legend',w:{3:.02,4:.25,5:.5,6:.23,7:0}}};
+const tierMix=l=>TIERS.map(t=>l.filter(n=>tierOf(n)===t).length?`${l.filter(n=>tierOf(n)===t).length}×${PLUS(t)}`:'').filter(Boolean).join(' ');
+function renderBattle(){
+  const el=document.getElementById('battleBody');S.squad=S.squad.filter(n=>S.inv.includes(n));const sq=[...S.squad].sort(byPower);
+  el.innerHTML=`<div class="rec"><div><b>🏆 ${S.tro}</b>Trophies</div><div><b>${S.rec.w}-${S.rec.d}-${S.rec.l}</b>Win-Draw-Loss</div><div><b>${sq.length?fp(sqPow(sq)):'—'}</b>Squad power</div></div>
+  <div class="panel"><div class="ph"><b>Your squad</b><span class="mut">${sq.length?tierMix(sq)+' · ':''}${sq.length}/5</span></div>
+  <div class="sq">${[0,1,2,3,4].map(i=>sq[i]?card(sq[i],{cls:'s',on:`detail('${sq[i]}')`}):`<button class="slot" onclick="editSquad()" aria-label="Add card">+</button>`).join('')}</div>
+  <div class="btns"><button class="btn ghost" onclick="autoPick()" ${S.inv.length?'':'disabled'}>Auto-pick best 5</button><button class="btn line" onclick="editSquad()" ${S.inv.length?'':'disabled'}>Edit squad</button></div></div>
+  <h3 class="h3">Opponent</h3><div class="chips">${Object.entries(DIFF).map(([k,d])=>`<button class="chip ${diff===k?'on':''}" onclick="diff='${k}';renderAll()">${d.name}</button>`).join('')}</div>
+  <button class="btn" style="width:100%" ${sq.length===5?'':'disabled'} onclick="startMatch()">${sq.length===5?'Find match':S.inv.length<5?'You need 5 cards to play':'Pick 5 cards to play'}</button>
+  <div class="rules"><b>How a match works</b><br>Both squads line up strongest to weakest and play 5 duels, card against card.<br><b>Power = INS price × rarity bonus</b> (×0.5 at rarity 0 up to ×1.5 at rarity 100).<br><b>Win chance = your power ÷ both powers.</b> A 4-char card (50 ITL) beats a 5-char card (2 ITL) about 96% of the time; two cards of the same tier are close to 50/50, tilted by rarity.<br>Win more duels to take the match. <b>Win +20 🏆 · Draw +5 · Loss −10</b></div>`;
+}
+function autoPick(){S.squad=[...S.inv].sort((a,b)=>bpow(b)-bpow(a)).slice(0,5);toast(`Squad set · ${tierMix(S.squad)} · power ${fp(sqPow(S.squad))}`);renderAll()}
+function editSquad(){
+  const sc=document.getElementById('sheet').scrollTop,list=[...S.inv].sort(byPower);
+  openSheet(`<h2>Edit squad</h2><p class="sub">Tap to add or remove. Up to 5 cards.</p><div class="cgrid4">${list.map(n=>card(n,{cls:'s'+(S.squad.includes(n)?' selc':''),on:`sqTap('${n}')`})).join('')}</div>
+  <div class="col"><button class="btn" onclick="closeSheet()">Done · ${S.squad.length}/5</button></div>`);
+  document.getElementById('sheet').scrollTop=sc;
+}
+function sqTap(n){if(S.squad.includes(n))S.squad=S.squad.filter(x=>x!==n);else if(S.squad.length>=5){toast('Squad is full');return}else S.squad.push(n);save();editSquad()}
+function botSquad(){const w=DIFF[diff].w,used=new Set(),out=[];while(out.length<5){const t=pickTier(w),arr=NAMES[t],n=arr[Math.floor(Math.random()*arr.length)];if(!used.has(n)){used.add(n);out.push(n)}}return out.sort(byPower)}
+/* battle power = INS price × rarity multiplier (0.5 at score 0 → 1.5 at score 100)
+   win chance = A / (A + B), so a 50 ITL card beats a 2 ITL card ~96% of the time */
+const bpow=n=>CFG.base[tierOf(n)]*(0.5+rar(n).score/100);
+const winP=(a,b)=>bpow(a)/(bpow(a)+bpow(b));
+const fp=x=>x>=100?fmt(Math.round(x)):fmt(+x.toFixed(x<1?3:2));
+function duel(a,b){
+  const p=winP(a,b),r=Math.random()<p?1:-1;
+  const upset=(r>0&&p<.5)||(r<0&&p>.5);
+  return{r,p,why:`Power ${fp(bpow(a))} vs ${fp(bpow(b))} · your chance ${(p*100).toFixed(p>.99||p<.01?1:0)}%${upset?' · UPSET!':''}`};
+}
+const sqPow=l=>l.reduce((a,n)=>a+bpow(n),0);
+function startMatch(){
+  const me=[...S.squad].sort(byPower),bot=botSquad();M={me,bot,i:0,res:[],my:0,op:0,fast:reduce};
+  openStage(`<div class="mh"><div><b>You</b><small>${tierMix(me)}<br>Power ${fp(sqPow(me))}</small></div><div class="score" id="sc">0 – 0</div><div><b>${DIFF[diff].name} Bot</b><small>${tierMix(bot)}<br>Power ${fp(sqPow(bot))}</small></div></div>
+  <div class="dots" id="dots">${'<i></i>'.repeat(5)}</div><div id="arena"></div><p class="why" id="why"></p><div id="mend"></div>
+  <button class="btn glass" id="skip" style="margin-top:16px;width:100%" onclick="if(M)M.fast=true">Skip</button>`,null);
+  nextDuel();
+}
+function nextDuel(){
+  if(!M)return;const i=M.i;if(i>=5)return endMatch();
+  const a=M.me[i],b=M.bot[i],d=duel(a,b),f=M.fast;
+  document.getElementById('arena').innerHTML=`<p class="dim">Duel ${i+1} of 5</p><div class="vs"><div id="ca">${card(a)}</div><div class="vsm">VS</div><div id="cb">${card(b,{back:true})}</div></div>`;
+  document.getElementById('why').textContent='';
+  setTimeout(()=>{if(!M)return;document.getElementById('cb').innerHTML=card(b,{cls:'flipin'})},f?0:700);
+  setTimeout(()=>{if(!M)return;
+    M.res.push(d.r);if(d.r>0)M.my++;else if(d.r<0)M.op++;
+    document.getElementById('sc').textContent=`${M.my} – ${M.op}`;
+    document.getElementById('dots').children[i].className=d.r>0?'w':d.r<0?'l':'d';
+    const A=document.querySelector('#ca .fc'),B=document.querySelector('#cb .fc');
+    if(d.r>0){A.classList.add('win');B.classList.add('lose')}else if(d.r<0){B.classList.add('win');A.classList.add('lose')}
+    document.getElementById('why').textContent=(d.r>0?'You win this duel · ':d.r<0?'Bot wins this duel · ':'')+d.why;
+    M.i++;setTimeout(nextDuel,M.fast?300:1500);
+  },f?120:1600);
+}
+function endMatch(){
+  const o=M.my>M.op?'w':M.my<M.op?'l':'d',delta={w:20,d:5,l:-10}[o];
+  S.tro=Math.max(0,S.tro+delta);S.rec[o]++;save();renderAll();
+  document.getElementById('skip').style.display='none';document.getElementById('arena').innerHTML='';document.getElementById('why').textContent='';
+  const tag=n=>`<span style="opacity:.6">${PLUS(tierOf(n))} · P${fp(bpow(n))}</span>`;
+  document.getElementById('mend').innerHTML=`<div class="res pop">${{w:'VICTORY',d:'DRAW',l:'DEFEAT'}[o]}</div><p class="dim">${delta>0?'+':''}${delta} 🏆 · now ${S.tro}</p>
+  <table class="sumt">${M.me.map((a,i)=>`<tr><td><b>${a}</b> ${tag(a)}</td><td style="text-align:center">${M.res[i]>0?'✅':M.res[i]<0?'❌':'➖'}</td><td style="text-align:right">${tag(M.bot[i])} <b>${M.bot[i]}</b></td></tr>`).join('')}</table>
+  <div class="col"><button class="btn" onclick="startMatch()">Play again</button><button class="btn glass" onclick="closeStage()">Close</button></div>`;
+}
+
+/* ---------- odds sheet ---------- */
+function showOdds(){
+  const o=liveOdds();
+  const pk=PK();
+  openSheet(`<h2>What's in the ${pk.name} Pack</h2><p class="sub">${fmt(pk.price)} ITL · one card${pk.floor<7?`, guaranteed ${PLUS(pk.floor)} or shorter`:''}. Every card has a tier (from its length) and a rarity score (from the name itself).</p>
+  <div class="sec"><h4>ALL PACKS</h4><div class="tbl"><table><tr><th>Pack</th><th>Price</th><th>Guarantee</th><th>3 chars</th></tr>
+  ${PACKS.map(p=>`<tr><td><b>${p.name}</b></td><td>${fmt(p.price)} ITL</td><td>${p.floor===7?'—':PLUS(p.floor)+' or shorter'}</td><td>1 in ${fmt(Math.round(1/p.odds[3]))}</td></tr>`).join('')}</table></div>
+  <p class="sub" style="margin:10px 0 0"><b>Daily supply:</b> at most ${CAP[3]} three-char and ${CAP[4]} four-char names per day across all packs and upgrades. Once a length sells out, its chance moves to the next length down until tomorrow, so the payout is a little lower on sold-out days.<br>Every pack returns the same expected sell-back: ${(CFG.payout*100).toFixed(1)}% of its price. Bigger packs cost more but skip the long names.</p></div>
+  <div class="sec"><h4>TIER · BY LENGTH · PRICED FROM INS</h4><div class="tbl"><table><tr><th>Tier</th><th>INS price</th><th>Drop chance</th><th>Sell-back</th><th>Left</th></tr>
+  ${TIERS.map(t=>`<tr><td><span class="t${t}"><i class="dot"></i></span> <b>${PLUS(t)}</b><br><span class="mut">${TIERNAME[t]}</span></td><td>${fmt(CFG.base[t])} ITL</td><td>${o[t]?pct(o[t])+`<br><span class="mut">1 in ${fmt(Math.round(1/o[t]))}</span>`:'—'}</td><td>${fmt(bb(t))} ITL</td><td>${S.pool[t].length}</td></tr>`).join('')}
+  </table></div><p class="sub" style="margin:10px 0 0">Drop chance follows price: a tier that costs 4× more drops 4× less often, so 6 chars down to 3 chars each return the same value per pack. Expected sell-back is ${(CFG.payout*100).toFixed(1)}% of the pack price. 1- and 2-char names are reserved and never drop.</p></div>
+  <div class="sec"><h4>RARITY SCORE · 1–99</h4><div class="tbl"><table><tr><th>Part</th><th>Max</th><th>What scores</th></tr>
+  <tr><td>Word type</td><td>35</td><td>Real word 35 · numbers 30 · brandable 18 · random 6</td></tr>
+  <tr><td>Popularity</td><td>22</td><td>How common the word is in English</td></tr>
+  <tr><td>Theme</td><td>25</td><td>Crypto/game, 999 Club, 10K Club, myth, place</td></tr>
+  <tr><td>Pattern</td><td>15</td><td>Repeat (777), sequence (123), palindrome (abba)</td></tr></table></div>
+  <p class="sub" style="margin:10px 0 0">Grades: <b>S</b> 80+ Mythic · <b>A</b> 65+ · <b>B</b> 50+ · <b>C</b> 40+ · <b>D</b> under 40.</p></div>
+  <div class="sec"><h4>UPGRADE · FIXED RECIPES</h4><p class="sub" style="margin:0">${[6,5,4,3].map(t=>`${RECIPE[t]} × ${PLUS(t+1)} → ${PLUS(t)}: ${pctR(rChance(t))} for ×${fmt(+rMult(t).toFixed(2))}`).join(' · ')}. Fail = all cards in are lost.</p></div>
+  <div class="sec"><h4>BATTLE · VALUE BASED</h4><p class="sub" style="margin:0">Power = INS price × (0.5 + rarity/100). Win chance in a duel = your power ÷ total power.</p></div>
+  <div class="col"><button class="btn" onclick="closeSheet()">Close</button></div>`);
+}
+
+/* ---------- test tools ---------- */
+function topup(x=10){S.bal=+(S.bal+x).toFixed(4);toast(`+${x} test ITL`);renderAll()}
+function sim(){
+  let paid=0,back=0;const c={3:0,4:0,5:0,6:0,7:0};
+  const pk=PK();
+  for(let i=0;i<10000;i++){const t=pickTier(pk.odds);c[t]++;paid+=pk.price;back+=bb(t)}
+  openSheet(`<h2>10,000 simulated ${pk.name} packs</h2><p class="sub">Packs opened at the configured odds, every card sold back right away. Does not touch your test balance.</p>
+  <div class="kv"><span>Pack revenue</span><b>${fmt(paid)} ITL</b><span>Buyback paid</span><b>${fmt(back.toFixed(2))} ITL</b>
+  <span>Payout</span><b>${(back/paid*100).toFixed(1)}%</b><span>INS keeps</span><b>${fmt((paid-back).toFixed(2))} ITL</b>
+  <span>Pulled 3 · 4 · 5 · 6 · 7+ chars</span><b>${TIERS.map(t=>c[t]).join(' · ')}</b></div>
+  <p class="sub" style="margin-top:10px">Expected payout: ${(CFG.payout*100).toFixed(1)}%. Run it a few times to see the swing.<br>Path to a 3-char ICON card: ~${fmt(Math.round(1/pk.odds[3]))} ${pk.name} packs (${fmt(Math.round(pk.price/pk.odds[3]))} ITL) to pull one directly, or roughly ${fmt(Math.round(CFG.base[3]/Math.pow(CFG.upEdge,4)/(CFG.price*CFG.payout/CFG.buyback)))} packs (${fmt(Math.round(CFG.base[3]/Math.pow(CFG.upEdge,4)/(CFG.price*CFG.payout/CFG.buyback)*CFG.price))} ITL) climbing 7+ chars → 3 chars through upgrades. Registering a 3-char name directly costs ${CFG.base[3]} ITL.</p>
+  <div class="col"><button class="btn" onclick="sim()">Run again</button><button class="btn line" onclick="closeSheet()">Close</button></div>`);
+}
+function nextDay(){S.daily={date:today(),used:{3:0,4:0}};toast('Daily supply reset');renderAll()}
+function resetAll(){S=fresh();upSel=[];toast('Reset');renderAll()}
+
+go('open');
+</script>
+</body>
+</html>

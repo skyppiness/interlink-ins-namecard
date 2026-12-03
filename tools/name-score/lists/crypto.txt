@@ -1,0 +1,40 @@
+# Crypto and web3, by how well known: the people who made Bitcoin and Ethereum (founder), the words everybody in crypto
+# knows (core), the best-known other people, wallets and dapps (major), common terms (common), terms and slang (minor), the
+# rest (niche). The points of a group are
+# WEIGHTS.crypto in build.mjs. Coins (ticker and name) are not listed here: they are scored by CoinGecko market-cap
+# rank, and exchanges by CoinGecko trust rank (data/name-scores/source/crypto.tsv, exchanges.tsv). Only names that
+# are not on those lists belong here: old names, defunct exchanges and companies, people, terms.
+@group founder
+satoshi nakamoto vitalik buterin
+@group core
+crypto bitcoin ethereum blockchain token coin wallet defi nft web3 dao hodl altcoin stablecoin metaverse airdrop
+staking mining chain block
+@group major
+saylor metamask phantom opensea ledger trezor trustwallet
+polygon lido curve maker makerdao sushiswap yearn
+@group common
+bit bits dex cex dapp dapps nfts mint stake swap yield whale moon altcoins stablecoins tokens coins blocks chains miner halving
+genesis onchain gwei sats degen wagmi fomo gm bull bear pump lambo vault mainnet testnet protocol validator hashrate
+bullish bearish shill rekt memecoin meme shitcoin ftx bitmex mtgox celsius luna terra ripple circle consensys chainalysis
+armstrong hoskinson szabo finney antonopoulos cz sbf gensler
+convex frax gnosis safe eigenlayer morpho balancer raydium jito orca kamino gmx dydx cosmos
+@group minor
+cefi gas wei hash oracle hodler pleb whitelist presale ico ido ieo tvl apy apr amm lp evm zkp zkevm dyor nfa ath atl
+fiat peg depeg multisig seed keys address dump rug burn farm bridge layer rollup ngmi gn wen ser fren smartcontract
+cryptos safu moonshot platform bitcoins ether satoshis memes alt alts sat mempool merkle hashes tx txs utxo staked
+yields minted minting burned swaps bridged stables stable cold hot custody noncustodial selfcustody permissionless
+trustless decentralized decentralize consensus pos pow sidechain mainchain crosschain interchain relayer sequencer
+matic ftm rndr agix ust ftt bittrex poloniex localbitcoins
+@group niche
+hex hexa mevbot mev arbitrage liquidity liquid pool pools lend lending borrow vaults treasury governance airdrops
+quest quests points bounty bounties launchpad launch igo ino
+# 1.3.0: newer terms and sectors of the trade (WEIGHTS.crypto groups as above)
+@group major
+gamefi socialfi depin restaking rwa memecoin airdrop layer2 rollups
+@group common
+defai desci metaverse nftfi lending lst lrt eigenlayer babylon blast base bags pumpfun
+degens hodling hodler rugpull ponzi whales shorts longs perps perpetual leverage liquidation
+launchpad tokenomics tokenize tokenized onramp offramp stakers validators nodes restake
+@group minor
+zk zkp zkproof zkrollup optimistic modular appchain superchain intents abstraction
+points season farming farmers sybil wallets seedphrase cex dex

@@ -1,0 +1,18 @@
+# Famous abbreviations, acronyms, symbols and short proper names (not registered brands).
+# These are worth a lot as identity names even when they are rare in English text.
+@bonus 40
+ai vn:34
+@bonus 34
+pi ok vip ceo
+@bonus 28
+gg tv pc io id ufo dna usa nasa ufc nba omg lol wow mvp diy gps
+@bonus 22
+cto cfo coo hr pr seo kpi roi saas ml vr xr ar hd dj mc fm qr ip os ui ux iq eq ko ez
+un eu uk nato who unesco unicef fifa nfl mlb nhl wwe fbi cia mit dc ny la sf jfk mlk asap aka fyi
+brb btw imo tbh irl ama yolo bff gl hf afk rip xoxo ootd rsvp ps pm am bc ad ce phd mba md dr mr mrs ms
+sir rev gov edu org com net app dev pro max mini plus neo alpha beta gamma delta omega sigma theta lambda
+zeta eta rho psi chi mu nu xi tau phi epsilon kappa iota omicron upsilon
+@bonus 16
+abc xyz atm sos usb led lcd hdmi wifi html css js sql php api cpu gpu ram ssd hdd lan wan vpn dns http
+https ssl tls pdf jpg png gif mp ceo cmo cpo cio vp svp evp gm md ops qa qc rnd crm erp b2b sme ipo etf
+nyse nasdaq sp dow ftse nikkei imf wto opec asean apec brics oecd nyc usd eur gbp jpy cny vnd

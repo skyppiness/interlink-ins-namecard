@@ -1,0 +1,1376 @@
+{
+ "version": "1.4.0",
+ "built": "2026-12-02",
+ "poolFrom": 15,
+ "bands": [
+  [
+   0.01,
+   99,
+   80
+  ],
+  [
+   0.05,
+   79,
+   65
+  ],
+  [
+   0.25,
+   64,
+   50
+  ],
+  [
+   1,
+   49,
+   40
+  ]
+ ],
+ "dataBytes": 737778,
+ "weights": {
+  "interlink": {
+   "core": 90,
+   "product": 40,
+   "word": 28,
+   "related": 18
+  },
+  "crypto": {
+   "founder": 44,
+   "core": 44,
+   "major": 32,
+   "common": 24,
+   "minor": 16,
+   "niche": 10
+  },
+  "coin": {
+   "top": 58,
+   "slope": 14,
+   "floor": 10,
+   "shortCap": 20,
+   "longBonus": 4
+  },
+  "exchange": {
+   "top": 52,
+   "slope": 14,
+   "floor": 10,
+   "longBonus": 4
+  },
+  "numbers": {
+   "clubRepeat": 7
+  },
+  "ai": {
+   "leader": 34,
+   "major": 26
+  },
+  "brands": {
+   "global": 36,
+   "major": 28,
+   "regional": 36
+  },
+  "celeb": {
+   "global": 42,
+   "major": 30,
+   "notable": 24
+  },
+  "web": {
+   "top": 46,
+   "slope": 6,
+   "suffixPerDecade": 3,
+   "max": 50,
+   "maxRank": 100000,
+   "minLength": 3,
+   "maxLength": 10,
+   "corroboratedFrom": 5000,
+   "minSuffixes": 2,
+   "minZipf": 2.5
+  },
+  "shared": {
+   "zipf": 4.4,
+   "nameRank": 1000,
+   "factor": 0.6
+  },
+  "fame": {
+   "floorViews": 30000,
+   "viewsPerEdition": 50000,
+   "givenPenalty": 6,
+   "viFactor": 10,
+   "minLength": 4,
+   "bearerViews": 100,
+   "population": 250000000,
+   "kinds": {
+    "person": {
+     "perDecade": 14,
+     "max": 40,
+     "perEdition": 30000
+    },
+    "org": {
+     "perDecade": 17,
+     "max": 46
+    },
+    "place": {
+     "perDecade": 12,
+     "max": 34
+    },
+    "char": {
+     "perDecade": 15,
+     "max": 40
+    }
+   }
+  },
+  "stock": {
+   "sp500": 20,
+   "listed": 12,
+   "shortCap": 16,
+   "brandSp500": 18,
+   "brand": 8,
+   "brandMaxZipf": 3.5
+  },
+  "city": {
+   "base": 16,
+   "perDecade": 8,
+   "floor": 6,
+   "max": 26,
+   "capital": 4,
+   "vn": 6,
+   "vnProvince": 18
+  },
+  "tech": {
+   "tagFloor": 500,
+   "tagPerDecade": 6,
+   "tagMax": 14,
+   "pypiTop": 12,
+   "pypiMid": 8,
+   "pypiRest": 5
+  },
+  "names": {
+   "first": [
+    [
+     100,
+     18
+    ],
+    [
+     500,
+     14
+    ],
+    [
+     1500,
+     10
+    ],
+    [
+     2500,
+     6
+    ],
+    [
+     1000000000,
+     4
+    ]
+   ],
+   "last": [
+    [
+     100,
+     10
+    ],
+    [
+     500,
+     7
+    ],
+    [
+     1500,
+     4
+    ],
+    [
+     5000,
+     3
+    ],
+    [
+     1000000000,
+     2
+    ]
+   ],
+   "first2": 3,
+   "last2": 2,
+   "firstKept": 6000,
+   "lastKept": 20000
+  },
+  "mixed": {
+   "global": 36,
+   "major": 28,
+   "notable": 22
+  },
+  "alnum": {
+   "floor": 30000,
+   "perDecade": 17,
+   "max": 36,
+   "min": 16,
+   "ratio": 300,
+   "agree": 0.25
+  },
+  "lucky": {
+   "top": 14,
+   "high": 12,
+   "good": 8
+  },
+  "pair": {
+   "lists": {
+    "finance": 1,
+    "game": 1,
+    "crypto": 0.9,
+    "currency": 0.9,
+    "interlink": 1,
+    "ai": 0.5,
+    "abbr": 0.4,
+    "country": 1.2,
+    "vn": 0.7,
+    "brands": 0.5,
+    "fameorg": 0.45,
+    "coins": 0.45,
+    "web": 0.4,
+    "celeb": 0.3
+   },
+   "damped": [
+    "coins",
+    "web",
+    "celeb"
+   ],
+   "damp": 0.2,
+   "everydayZipf": 4.4,
+   "sMin": 12,
+   "single": 18,
+   "maxLetters": 12,
+   "orderPenalty": 2,
+   "lambda": 1.3,
+   "free": 5,
+   "cap": 28,
+   "over": 0.3,
+   "min": 25
+  }
+ },
+ "warnings": [],
+ "listSizes": {
+  "coins": 3537,
+  "country": 499,
+  "currency": 181,
+  "countryname": 245,
+  "person": 6638,
+  "surname": 20212,
+  "stock": 6905,
+  "brand": 3625,
+  "city": 6408,
+  "tech": 5346,
+  "fame": 10955,
+  "fameorg": 1759,
+  "fameplace": 1176,
+  "famechar": 50,
+  "web": 19400
+ },
+ "mixed": {
+  "byHand": 323,
+  "wikipedia": 104,
+  "both": 70,
+  "list": 357,
+  "pairNames": 11389
+ },
+ "lengths": {
+  "1": {
+   "meaningful": 36,
+   "common": 0,
+   "grades": {
+    "S": 0,
+    "A": 2,
+    "B": 7,
+    "C": 27
+   },
+   "top": [
+    "q",
+    "a",
+    "b",
+    "m",
+    "o",
+    "s",
+    "t",
+    "u",
+    "w",
+    "g",
+    "j",
+    "h",
+    "4",
+    "c",
+    "d"
+   ],
+   "bottom": [
+    "5",
+    "7",
+    "i",
+    "k",
+    "n"
+   ]
+  },
+  "2": {
+   "meaningful": 1296,
+   "common": 0,
+   "grades": {
+    "S": 14,
+    "A": 52,
+    "B": 259,
+    "C": 971
+   },
+   "top": [
+    "kv",
+    "88",
+    "99",
+    "ai",
+    "66",
+    "ok",
+    "33",
+    "00",
+    "11",
+    "22",
+    "pi",
+    "55",
+    "77",
+    "tv",
+    "68"
+   ],
+   "bottom": [
+    "yw",
+    "yk",
+    "qk",
+    "zv",
+    "yv"
+   ]
+  },
+  "3": {
+   "meaningful": 12457,
+   "common": 34199,
+   "grades": {
+    "S": 125,
+    "A": 498,
+    "B": 2491,
+    "C": 9343
+   },
+   "top": [
+    "itl",
+    "btc",
+    "eth",
+    "888",
+    "999",
+    "666",
+    "777",
+    "bnb",
+    "sol",
+    "xrp",
+    "leo",
+    "333",
+    "000",
+    "dao",
+    "trx"
+   ],
+   "bottom": [
+    "wka",
+    "yca",
+    "ygs",
+    "ylc",
+    "yre"
+   ]
+  },
+  "4": {
+   "meaningful": 28563,
+   "common": 1651053,
+   "grades": {
+    "S": 286,
+    "A": 1142,
+    "B": 5715,
+    "C": 21420
+   },
+   "top": [
+    "itlx",
+    "itlg",
+    "8888",
+    "9999",
+    "6666",
+    "jobs",
+    "coin",
+    "hype",
+    "usdt",
+    "gate",
+    "link",
+    "tron",
+    "web3",
+    "musk",
+    "elon"
+   ],
+   "bottom": [
+    "5444",
+    "4447",
+    "4474",
+    "4744",
+    "7444"
+   ]
+  },
+  "5": {
+   "meaningful": 19526,
+   "common": null,
+   "grades": {
+    "S": 195,
+    "A": 807,
+    "B": 3880,
+    "C": 14644
+   },
+   "top": [
+    "vitlg",
+    "block",
+    "chain",
+    "trump",
+    "obama",
+    "token",
+    "gates",
+    "88888",
+    "putin",
+    "biden",
+    "messi",
+    "99999",
+    "adele",
+    "66666",
+    "bezos"
+   ],
+   "bottom": [
+    "dhyan",
+    "nurmi",
+    "nuwas",
+    "sadra",
+    "shahu"
+   ]
+  },
+  "6": {
+   "meaningful": 24991,
+   "common": null,
+   "grades": {
+    "S": 250,
+    "A": 1001,
+    "B": 4997,
+    "C": 18743
+   },
+   "top": [
+    "tether",
+    "mining",
+    "kraken",
+    "wallet",
+    "google",
+    "crypto",
+    "888888",
+    "lebron",
+    "bieber",
+    "999999",
+    "canton",
+    "neymar",
+    "666666",
+    "itl666",
+    "itl888"
+   ],
+   "bottom": [
+    "sobule",
+    "tebogo",
+    "vanern",
+    "vincic",
+    "vinesh"
+   ]
+  },
+  "7": {
+   "meaningful": 19601,
+   "common": null,
+   "grades": {
+    "S": 197,
+    "A": 800,
+    "B": 3903,
+    "C": 14701
+   },
+   "top": [
+    "bitcoin",
+    "youtube",
+    "stellar",
+    "netflix",
+    "ronaldo",
+    "madonna",
+    "beyonce",
+    "rihanna",
+    "itl8888",
+    "itl9999",
+    "itlg666",
+    "itlg888",
+    "itlg999",
+    "itlx666",
+    "itlx888"
+   ],
+   "bottom": [
+    "mommsen",
+    "neoplan",
+    "patfinn",
+    "sembene",
+    "vtbbank"
+   ]
+  },
+  "8": {
+   "meaningful": 12863,
+   "common": null,
+   "grades": {
+    "S": 131,
+    "A": 513,
+    "B": 2572,
+    "C": 9647
+   },
+   "top": [
+    "ethereum",
+    "coinbase",
+    "facebook",
+    "itlg8888",
+    "itlg9999",
+    "itlx8888",
+    "itlx9999",
+    "vitlg666",
+    "vitlg888",
+    "vitlg999",
+    "666vitlg",
+    "8888itlg",
+    "8888itlx",
+    "888vitlg",
+    "9999itlg"
+   ],
+   "bottom": [
+    "bednarek",
+    "dedekind",
+    "intelsat",
+    "karlotto",
+    "lonsdale"
+   ]
+  },
+  "9": {
+   "meaningful": 8969,
+   "common": null,
+   "grades": {
+    "S": 90,
+    "A": 361,
+    "B": 1791,
+    "C": 6727
+   },
+   "top": [
+    "interlink",
+    "microsoft",
+    "instagram",
+    "vitlg8888",
+    "vitlg9999",
+    "wikipedia",
+    "figrheloc",
+    "8888vitlg",
+    "9999vitlg",
+    "vitlg1688",
+    "vitlg6868",
+    "1688vitlg",
+    "6868vitlg",
+    "amazonaws",
+    "888888888"
+   ],
+   "bottom": [
+    "guerschon",
+    "sabmiller",
+    "sebastien",
+    "vonliebig",
+    "wladyslaw"
+   ]
+  },
+  "10": {
+   "meaningful": 6007,
+   "common": null,
+   "grades": {
+    "S": 60,
+    "A": 242,
+    "B": 1201,
+    "C": 4504
+   },
+   "top": [
+    "zuckerberg",
+    "cloudflare",
+    "8888888888",
+    "9999999999",
+    "blockchain",
+    "ethenausde",
+    "stablecoin",
+    "6666666666",
+    "googleapis",
+    "tethergold",
+    "foundation",
+    "volkswagen",
+    "circleusyc",
+    "humannodes",
+    "consultant"
+   ],
+   "bottom": [
+    "safieddine",
+    "schauffele",
+    "shubhanshu",
+    "theodorici",
+    "hellokitty"
+   ]
+  },
+  "11": {
+   "meaningful": 3083,
+   "common": null,
+   "grades": {
+    "S": 31,
+    "A": 123,
+    "B": 617,
+    "C": 2312
+   },
+   "top": [
+    "hyperliquid",
+    "figureheloc",
+    "playstation",
+    "88888888888",
+    "99999999999",
+    "66666666666",
+    "bitcoincash",
+    "oslexchange",
+    "lamborghini",
+    "interlinkid",
+    "shakespeare",
+    "bachhoaxanh",
+    "dienmayxanh",
+    "xiaohongshu",
+    "bitgettoken"
+   ],
+   "bottom": [
+    "megankeller",
+    "octopuscard",
+    "organicmaps",
+    "paetongtarn",
+    "harrypotter"
+   ]
+  },
+  "12": {
+   "meaningful": 3070,
+   "common": null,
+   "grades": {
+    "S": 31,
+    "A": 124,
+    "B": 613,
+    "C": 2302
+   },
+   "top": [
+    "interlink666",
+    "interlink888",
+    "interlink999",
+    "666interlink",
+    "888interlink",
+    "999interlink",
+    "interlink168",
+    "interlink777",
+    "168interlink",
+    "777interlink",
+    "interlink188",
+    "interlink686",
+    "interlink688",
+    "interlink868",
+    "interlink988"
+   ],
+   "bottom": [
+    "norwegiansea",
+    "rohanbopanna",
+    "slavkovincic",
+    "tumblerridge",
+    "wangyangming"
+   ]
+  },
+  "13": {
+   "meaningful": 1567,
+   "common": null,
+   "grades": {
+    "S": 20,
+    "A": 61,
+    "B": 311,
+    "C": 1175
+   },
+   "top": [
+    "interlink8888",
+    "interlink9999",
+    "8888interlink",
+    "9999interlink",
+    "interlink1688",
+    "interlink6868",
+    "1688interlink",
+    "6868interlink",
+    "interlinklabs",
+    "unitedstables",
+    "premierleague",
+    "thegioididong",
+    "queenvictoria",
+    "falconfinance",
+    "pudgypenguins"
+   ],
+   "bottom": [
+    "leonfestinger",
+    "letsiletebogo",
+    "suppiluliumai",
+    "swissnational",
+    "tuborgbrewery"
+   ]
+  },
+  "14": {
+   "meaningful": 1093,
+   "common": null,
+   "grades": {
+    "S": 12,
+    "A": 43,
+    "B": 218,
+    "C": 820
+   },
+   "top": [
+    "humanhashpower",
+    "interlinkchain",
+    "michaeljackson",
+    "humannodes8888",
+    "humannodes9999",
+    "interlinkid666",
+    "interlinkid888",
+    "interlinkid999",
+    "blockchain8888",
+    "blockchain9999",
+    "stablecoin8888",
+    "stablecoin9999",
+    "666interlinkid",
+    "8888humannodes",
+    "888interlinkid"
+   ],
+   "bottom": [
+    "girlsplanet999",
+    "googlemessages",
+    "ousmanesembene",
+    "robertmillikan",
+    "theodormommsen"
+   ]
+  },
+  "15": {
+   "meaningful": 724,
+   "common": null,
+   "grades": {
+    "S": 10,
+    "A": 42,
+    "B": 157,
+    "C": 515
+   },
+   "top": [
+    "gramprevtoncoin",
+    "hashkeyexchange",
+    "ethereumclassic",
+    "vietnamairlines",
+    "democraticparty",
+    "republicanparty",
+    "stablediffusion",
+    "bbcworldservice",
+    "firstdigitalusd",
+    "reprotocolreusd",
+    "coinjarexchange",
+    "humannetwork666",
+    "humannetwork888",
+    "humannetwork999",
+    "interlinkid8888"
+   ],
+   "bottom": [
+    "danielofgalicia",
+    "kimberlycheatle",
+    "richarddedekind",
+    "semanticscholar",
+    "tropicanabrands"
+   ]
+  },
+  "16": {
+   "meaningful": 527,
+   "common": null,
+   "grades": {
+    "S": 7,
+    "A": 22,
+    "B": 98,
+    "C": 400
+   },
+   "top": [
+    "coinbaseexchange",
+    "interlinknetwork",
+    "internetcomputer",
+    "manchesterunited",
+    "manchestercityfc",
+    "legacyfraxdollar",
+    "cristianoronaldo",
+    "backpackexchange",
+    "terralunaclassic",
+    "virtualsprotocol",
+    "humannetwork8888",
+    "humannetwork9999",
+    "8888humannetwork",
+    "9999humannetwork",
+    "humannetwork1688"
+   ],
+   "bottom": [
+    "mikhailsholokhov",
+    "albertamichelson",
+    "borisiofbulgaria",
+    "hashemsafieddine",
+    "vytautasthegreat"
+   ]
+  },
+  "17": {
+   "meaningful": 396,
+   "common": null,
+   "grades": {
+    "S": 2,
+    "A": 10,
+    "B": 75,
+    "C": 309
+   },
+   "top": [
+    "cryptocomexchange",
+    "ondousdollaryield",
+    "benjaminnetanyahu",
+    "scarlettjohansson",
+    "alexanderthegreat",
+    "mychemicalromance",
+    "harvarduniversity",
+    "sylvesterstallone",
+    "theodoreroosevelt",
+    "parissaintgermain",
+    "vietnamtelevision",
+    "alexanderhamilton",
+    "ondousdollartoken",
+    "alexandradaddario",
+    "fastxnetworktoken"
+   ],
+   "bottom": [
+    "teslasupercharger",
+    "gulfofcarpentaria",
+    "sofyakovalevskaya",
+    "swissnationalbank",
+    "victoriaswarovski"
+   ]
+  },
+  "18": {
+   "meaningful": 275,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 7,
+    "B": 52,
+    "C": 215
+   },
+   "top": [
+    "manchesterunitedfc",
+    "franklindroosevelt",
+    "tottenhamhotspurfc",
+    "williamshakespeare",
+    "catherinezetajones",
+    "independentreserve",
+    "matthewmcconaughey",
+    "redhotchilipeppers",
+    "universityofoxford",
+    "jenniferjasonleigh",
+    "alexanderskarsgard",
+    "jrobertoppenheimer",
+    "sarahjessicaparker",
+    "aeroslipstreambase",
+    "stanforduniversity"
+   ],
+   "bottom": [
+    "syriannationalarmy",
+    "antoniojosedesucre",
+    "katithandalakeeyre",
+    "guillaumedemachaut",
+    "sverigestelevision"
+   ]
+  },
+  "19": {
+   "meaningful": 174,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 3,
+    "B": 31,
+    "C": 139
+   },
+   "top": [
+    "interlinkfoundation",
+    "microstrategyxstock",
+    "ethereumnameservice",
+    "parissaintgermainfc",
+    "dreamworksanimation",
+    "wikimediafoundation",
+    "midasfasanaraglobal",
+    "williamtheconqueror",
+    "christophercolumbus",
+    "sarahmichellegellar",
+    "cockroachjantaparty",
+    "aerodromeslipstream",
+    "mbgbymultibankgroup",
+    "pancakeswapv3solana",
+    "benedictcumberbatch"
+   ],
+   "bottom": [
+    "leonbattistaalberti",
+    "centraljapanrailway",
+    "adrienmarielegendre",
+    "hanschristianorsted",
+    "muthuswamidikshitar"
+   ]
+  },
+  "20": {
+   "meaningful": 147,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 2,
+    "B": 25,
+    "C": 119
+   },
+   "top": [
+    "provenanceblockchain",
+    "arnoldschwarzenegger",
+    "bharatiyajanataparty",
+    "thewaltdisneycompany",
+    "canadianbroadcasting",
+    "michelletrachtenberg",
+    "philipseymourhoffman",
+    "uniswapv3arbitrumone",
+    "wintermuteusdcselect",
+    "aerodromeslipstream3",
+    "emeraldsecuritytoken",
+    "giannisantetokounmpo",
+    "emperortaizongoftang",
+    "hashkeyplatformtoken",
+    "spacexrobinhoodtoken"
+   ],
+   "bottom": [
+    "sergeyprokudingorsky",
+    "josephlouisgaylussac",
+    "australiansecurities",
+    "greataustralianbight",
+    "tropicanabrandsgroup"
+   ]
+  },
+  "21": {
+   "meaningful": 102,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 1,
+    "B": 17,
+    "C": 83
+   },
+   "top": [
+    "worldlibertyfinancial",
+    "alphabulgariawarrants",
+    "wolfgangamadeusmozart",
+    "commonwealthofnations",
+    "fidelitydigitaldollar",
+    "tradablelatambnplsstn",
+    "maryelizabethwinstead",
+    "alternativeforgermany",
+    "chinesecommunistparty",
+    "galmigratedtogravityg",
+    "bnbattestationservice",
+    "patrickschwarzenegger",
+    "universityofcambridge",
+    "maximilienrobespierre",
+    "dutcheastindiacompany"
+   ],
+   "bottom": [
+    "chinaconstructionbank",
+    "scandinavianmountains",
+    "writersguildofamerica",
+    "iridiumcommunications",
+    "lucaspinheirobraathen"
+   ]
+  },
+  "22": {
+   "meaningful": 74,
+   "common": null,
+   "grades": {
+    "S": 0,
+    "A": 2,
+    "B": 13,
+    "C": 59
+   },
+   "top": [
+    "alexandriaocasiocortez",
+    "quantumresistantledger",
+    "cygnusfinanceglobalusd",
+    "indiannationalcongress",
+    "aeroslipstreamarbitrum",
+    "aeroslipstreamethereum",
+    "peoplesrepublicofchina",
+    "tamilagavettrikazhagam",
+    "appleeqxtokenizedstock",
+    "ondoaileadersportfolio",
+    "suleimanthemagnificent",
+    "teslaeqxtokenizedstock",
+    "universityofcalifornia",
+    "carolynbessettekennedy",
+    "pyotrilyichtchaikovsky"
+   ],
+   "bottom": [
+    "ahmadibnibrahimalghazi",
+    "universityofcopenhagen",
+    "gottholdephraimlessing",
+    "sunbeammotorcarcompany",
+    "freescalesemiconductor"
+   ]
+  },
+  "23": {
+   "meaningful": 58,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 1,
+    "B": 9,
+    "C": 47
+   },
+   "top": [
+    "marvelcinematicuniverse",
+    "midasfasanaraglobalopen",
+    "nacapitalasaservicesstn",
+    "aeroslipstreamrobinhood",
+    "teslaondotokenizedstock",
+    "epicprivateinternetcash",
+    "midasm1usdmarketneutral",
+    "amazoneqxtokenizedstock",
+    "johannwolfgangvongoethe",
+    "katherineschwarzenegger",
+    "worldhealthorganization",
+    "appleondotokenizedstock",
+    "dravidamunnetrakazhagam",
+    "intelondotokenizedstock",
+    "midashyperithmarbitrage"
+   ],
+   "bottom": [
+    "fernandoalvarezdetoledo",
+    "westjapanrailwaycompany",
+    "agriculturalbankofchina",
+    "seoulbroadcastingsystem",
+    "transantarcticmountains"
+   ]
+  },
+  "24": {
+   "meaningful": 40,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 4,
+    "B": 13,
+    "C": 22
+   },
+   "top": [
+    "onretokenizedreinsurance",
+    "strategyppvariablexstock",
+    "tradablelatamfintechsstn",
+    "eigencloudpreveigenlayer",
+    "jacquelinekennedyonassis",
+    "sygnumfiusdliquidityfund",
+    "nvidiaondotokenizedstock",
+    "spybstockstokenizedstock",
+    "spacexondotokenizedstock",
+    "sandiskcorporationxstock",
+    "thetexaschainsawmassacre",
+    "andrewmountbattenwindsor",
+    "massachusettsinstituteof",
+    "spacexbackpacksecurities",
+    "amazonondotokenizedstock"
+   ],
+   "bottom": [
+    "themilliondollarhomepage",
+    "unitedpressinternational",
+    "gholamhosseinmohseniejei",
+    "nicolasleonardsadicarnot",
+    "milmoscowhelicopterplant"
+   ]
+  },
+  "25": {
+   "meaningful": 25,
+   "common": null,
+   "grades": {
+    "S": 0,
+    "A": 0,
+    "B": 6,
+    "C": 19
+   },
+   "top": [
+    "empresselisabethofaustria",
+    "alejandrogonzalezinarritu",
+    "obligatetradefinanceyield",
+    "galaxyusdcqualityethereum",
+    "electioncommissionofindia",
+    "tsmcbstockstokenizedstock",
+    "pharaohliquidstakingtoken",
+    "magicinternetmoneybitcoin",
+    "parissaintgermainfantoken",
+    "strategyincrobinhoodtoken",
+    "vietnamnationaluniversity",
+    "chevronondotokenizedstock",
+    "rafaelsonbezerrafernandes",
+    "skhynixbackpacksecurities",
+    "walmartondotokenizedstock"
+   ],
+   "bottom": [
+    "deeplearningsupersampling",
+    "paris17batignollesmonceau",
+    "orekhovoborisovosevernoye",
+    "israelaerospaceindustries",
+    "entityframeworkmigrations"
+   ]
+  },
+  "26": {
+   "meaningful": 35,
+   "common": null,
+   "grades": {
+    "S": 0,
+    "A": 1,
+    "B": 9,
+    "C": 25
+   },
+   "top": [
+    "assassinationofcharliekirk",
+    "intelbstockstokenizedstock",
+    "pancakeswapinfinityclmmbsc",
+    "jalisconewgenerationcartel",
+    "teslabstockstokenizedstock",
+    "anthropiceqxtokenizedstock",
+    "backedib01treasurybond01yr",
+    "internationalcriminalcourt",
+    "microsofteqxtokenizedstock",
+    "tradablelatamchargecardssn",
+    "coinbaseondotokenizedstock",
+    "inteltokenizedstockreality",
+    "metacoinbasetokenizedstock",
+    "applebstockstokenizedstock",
+    "broadcomondotokenizedstock"
+   ],
+   "bottom": [
+    "belgradenikolateslaairport",
+    "humboldtuniversityofberlin",
+    "jeanaugustedominiqueingres",
+    "snowflakeclouddataplatform",
+    "centraljapanrailwaycompany"
+   ]
+  },
+  "27": {
+   "meaningful": 26,
+   "common": null,
+   "grades": {
+    "S": 0,
+    "A": 4,
+    "B": 9,
+    "C": 13
+   },
+   "top": [
+    "nvidiabstockstokenizedstock",
+    "spacexbstockstokenizedstock",
+    "tradablesingaporefintechssl",
+    "impossiblecloudnetworktoken",
+    "nebiusbstockstokenizedstock",
+    "spacextokenizedstockreality",
+    "nvidiatokenizedstockreality",
+    "anthropicondotokenizedstock",
+    "openaiondoprivatemarketnote",
+    "publicmasterpiecetechnology",
+    "oraclebstockstokenizedstock",
+    "spdrgoldsharesondotokenized",
+    "amazonbstockstokenizedstock",
+    "microsoftondotokenizedstock",
+    "totalnonstopactionwrestling"
+   ],
+   "bottom": [
+    "britishindianoceanterritory",
+    "micronesiafederatedstatesof",
+    "sinosingaporetianjinecocity",
+    "mercierhochelagamaisonneuve",
+    "petergustavlejeunedirichlet"
+   ]
+  },
+  "28": {
+   "meaningful": 29,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 3,
+    "B": 12,
+    "C": 13
+   },
+   "top": [
+    "spikoeutbillsmoneymarketfund",
+    "spikoamundiovernightswapfund",
+    "spikoustbillsmoneymarketfund",
+    "skhynixbstockstokenizedstock",
+    "spdrsp500etfondotokenizedetf",
+    "tradablelatamresidentialsstl",
+    "bucketprotocolbuckstablecoin",
+    "fidelitydigitalinteresttoken",
+    "ultimatefightingchampionship",
+    "unitedstateselectoralcollege",
+    "artificialliquidintelligence",
+    "nvidiacoinbasetokenizedstock",
+    "3fxsteakhouseusdcmorphovault",
+    "alibababstockstokenizedstock",
+    "spacexcoinbasetokenizedstock"
+   ],
+   "bottom": [
+    "extremechampionshipwrestling",
+    "islamicstatekhorasanprovince",
+    "saintvincentandthegrenadines",
+    "bancobilbaovizcayaargentaria",
+    "australiansecuritiesexchange"
+   ]
+  },
+  "29": {
+   "meaningful": 21,
+   "common": null,
+   "grades": {
+    "S": 0,
+    "A": 4,
+    "B": 4,
+    "C": 13
+   },
+   "top": [
+    "securitizetokenizedaaaclofund",
+    "alphabetbstockstokenizedstock",
+    "democraticsocialistsofamerica",
+    "invescoqqqetfondotokenizedetf",
+    "tradablenalegalreceivablesssl",
+    "strategybstockstokenizedstock",
+    "coinbasebstockstokenizedstock",
+    "strategytokenizedstockreality",
+    "gamestopbstockstokenizedstock",
+    "harrypotterobamasonic10inueth",
+    "qualcommbstockstokenizedstock",
+    "broadcombstockstokenizedstock",
+    "cerebrasbstockstokenizedstock",
+    "applovinbstockstokenizedstock",
+    "stakestoneberachainvaulttoken"
+   ],
+   "bottom": [
+    "delegacioncuajimalpademorelos",
+    "mansourehkhojastehbagherzadeh",
+    "aciliacastelfusanoostiaantica",
+    "panditdeendayalupadhyayanagar",
+    "giovannipierluigidapalestrina"
+   ]
+  },
+  "30": {
+   "meaningful": 13,
+   "common": null,
+   "grades": {
+    "S": 1,
+    "A": 0,
+    "B": 5,
+    "C": 7
+   },
+   "top": [
+    "janushendersonanemoyaaaclofund",
+    "alphabetcoinbasetokenizedstock",
+    "anthropicbstockstokenizedstock",
+    "metaplatformseqxtokenizedstock",
+    "charlotteofmecklenburgstrelitz",
+    "islamicrevolutionaryguardcorps",
+    "robinhoodbstockstokenizedstock",
+    "ciscosystemsondotokenizedstock",
+    "coreweavebstockstokenizedstock",
+    "microsoftbstockstokenizedstock",
+    "ondo5targetedincometrportfolio",
+    "sanmartintexmelucandelabastida",
+    "kampongbaharucherasbatusebelas"
+   ],
+   "bottom": [
+    "coreweavebstockstokenizedstock",
+    "microsoftbstockstokenizedstock",
+    "ondo5targetedincometrportfolio",
+    "sanmartintexmelucandelabastida",
+    "kampongbaharucherasbatusebelas"
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "name": "kv",
+   "action": "rank",
+   "value": 1,
+   "note": "KV là tên của owner: owner chọn đứng đầu nhóm 2 ký tự"
+  }
+ ],
+ "sources": {
+  "names": "0.3.0",
+  "pycountry": "24.6.1",
+  "coingecko": "api.coingecko.com, 8 pages of 250",
+  "read_at": "2026-12-02T02:44Z",
+  "faker": "40.63.0",
+  "counts": {
+   "people": 46850,
+   "codes": 742,
+   "crypto": 1991,
+   "stocks": 12734,
+   "cities": 6381,
+   "tech": 5469,
+   "exchanges": 215,
+   "web": 81109
+  },
+  "read_at_by_source": {
+   "people": "2026-12-02T02:44Z",
+   "codes": "2026-12-02T02:44Z",
+   "crypto": "2026-12-01T08:55Z",
+   "stocks": "2026-12-01T08:55Z",
+   "cities": "2026-12-01T08:55Z",
+   "tech": "2026-12-01T08:59Z",
+   "exchanges": "2026-12-01T09:01Z",
+   "web": "2026-12-01T10:48Z"
+  },
+  "stocks": "nasdaqtrader.com symbol directory + datahub S&P 500 list",
+  "cities": "GeoNames cities15000, population >= 100000 + capitals + Vietnam",
+  "tech": "Stack Overflow tags (top 2500) + PyPI top packages (top 3000), hugovk.github.io list",
+  "exchanges": "api.coingecko.com, trust score order, 2 pages of 100",
+  "fame": {
+   "months": "2023-12..2026-11",
+   "windows": 3,
+   "projects": [
+    "en.wikipedia",
+    "vi.wikipedia"
+   ],
+   "user_agent": "ins-name-score/1.3 (research script)",
+   "months_without_data": [],
+   "class_candidates": "read",
+   "class_candidates_not_answered": [],
+   "candidates": {
+    "en.wikipedia": 18360,
+    "vi.wikipedia": 5437
+   },
+   "articles_with_names": 13554,
+   "claims": 16874,
+   "tokens": 14821,
+   "daily_views_for": 8962,
+   "read_at": "2026-12-02T02:40Z",
+   "requests": 117
+  },
+  "web": "Tranco list N2V3W (tranco-list.eu, 1,000,000 registered domains; labels up to rank 100000 kept)",
+  "web_list_id": "N2V3W",
+  "mixed": {
+   "titles_dump": "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-all-titles-in-ns0.gz (2026-12-02)",
+   "user_agent": "ins-name-score/1.4 (research script)",
+   "codes_looked_at": 29033,
+   "codes_existing": 8345,
+   "rows": 6468,
+   "disambiguation": 3677,
+   "pageview_days": [
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19"
+   ],
+   "read_at": "2026-12-02T10:26Z",
+   "api_requests": 168
+  }
+ },
+ "words": {
+  "wordfreq": "3.1.1",
+  "en_list": "large",
+  "vi_list": "best",
+  "en_tokens": 288996,
+  "vi_forms": 6872
+ }
+}

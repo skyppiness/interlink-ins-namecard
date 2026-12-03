@@ -1,0 +1,14 @@
+{
+  "name": "ins-name-cards",
+  "version": "0.2.0",
+  "private": true,
+  "description": "INS Name Cards: a pack-opening game on .itl domain names. The whole game is index.html (open it with a double click); this file only names the test commands and needs no dependencies.",
+  "scripts": {
+    "test": "node --test --test-reporter=spec tests/*.test.mjs",
+    "smoke": "node tests/smoke.mjs index.html tests/out",
+    "embed-scores": "node tools/name-score/embed.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

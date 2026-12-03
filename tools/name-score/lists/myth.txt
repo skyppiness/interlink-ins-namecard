@@ -1,0 +1,15 @@
+# Myths, gods, legendary creatures, zodiac.
+@bonus 20
+zeus thor odin loki hera ares apollo athena hermes poseidon hades titan atlas phoenix dragon kraken
+@bonus 15
+freya frigg tyr baldur heimdall valhalla asgard midgard ragnarok eros gaia artemis kronos chronos titans
+prometheus hercules achilles perseus medusa hydra pegasus griffin gryphon unicorn minotaur cyclops sphinx
+anubis osiris ra horus thoth bastet amun nyx helios selene iris hebe pan muse muses siren nymph olympus
+elysium styx cerberus centaur satyr golem valkyrie valkyries merlin arthur excalibur avalon camelot
+lancelot odyssey ulysses troy sparta spartan wukong nezha qilin kirin shiva vishnu krishna ganesha indra
+rama garuda naga yama lucifer gabriel michael raphael angel angels archangel seraph cherub genie djinn
+jinn fenrir sleipnir mjolnir yggdrasil bifrost leviathan behemoth chimera banshee vampire werewolf
+wyvern basilisk hydra oni kami kitsune tengu ryu tiamat marduk ishtar gilgamesh enki anunnaki
+@bonus 10
+aries taurus gemini cancer leo virgo libra scorpio sagittarius capricorn aquarius pisces zodiac
+mercury venus mars jupiter saturn uranus neptune pluto orion sirius vega polaris andromeda lyra draco

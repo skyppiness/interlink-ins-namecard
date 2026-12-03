@@ -1,0 +1,1297 @@
+sheet_rank,rank,name,length,score,grade,top_pct,raw,word,pop,cat,pat,adj,badges,flags,cat_src
+1,1,kv,2,99,S,0.08,54.0376,0,7.47,0,0,46.55,Word;Owner adjusted,,
+2,2,88,2,99,S,0.15,54.0375,24,0,0,30,0,99 Club;Repeat;Famous number,,
+3,3,99,2,97,S,0.23,53.2361,24,0,0,29.2,0,99 Club;Repeat;Famous number,,
+4,4,ai,2,96,S,0.31,51.3776,0,11.34,40,0,0,Word;VN word;Crypto;AI/Tech;Stock ticker;Abbreviation;Country code;First name,,abbr
+5,5,66,2,94,S,0.39,50.8403,24,0,0,26.8,0,99 Club;Repeat;Famous number,,
+6,6,ok,2,93,S,0.46,47.4029,0,13.39,34,0,0,Word;Power word;Abbreviation;First name,,abbr
+7,7,33,2,91,S,0.54,45.2444,24,0,0,21.2,0,99 Club;Repeat,,
+8,8,00,2,89,S,0.62,44.8486,24,0,0,20.8,0,99 Club;Repeat,,
+9,9,11,2,88,S,0.69,44.4472,24,0,0,20.4,0,99 Club;Repeat,,
+10,10,22,2,86,S,0.77,44.4458,24,0,0,20.4,0,99 Club;Repeat,,
+11,11,pi,2,85,S,0.85,44.3142,0,10.3,34,0,0,Word;Crypto;Stock ticker;Abbreviation,,abbr
+12,12,55,2,83,S,0.93,44.0417,24,0,0,20,0,99 Club;Repeat,,
+13,13,77,2,82,S,1.00,41.6389,24,0,0,17.6,0,99 Club;Repeat,,
+14,14,tv,2,80,S,1.08,41.5083,0,13.5,28,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+15,15,68,2,79,A,1.16,41.4402,24,0,0,17.4,0,99 Club;Lucky pair;Lucky 6-8-9;Famous number,,
+16,16,86,2,79,A,1.23,41.4376,24,0,0,17.4,0,99 Club;Lucky pair;Lucky 6-8-9;Famous number,,
+17,17,vn,2,79,A,1.31,40.6267,0,6.62,34,0,0,Word;Abbreviation;Country code,,abbr
+18,18,id,2,78,A,1.39,40.4613,0,12.44,28,0,0,Word;Crypto;Abbreviation;Country code;InterLink,,abbr
+19,19,pc,2,78,A,1.47,40.3227,0,12.31,28,0,0,Word;Crypto;Stock ticker;Abbreviation,,abbr
+20,20,67,2,78,A,1.54,40.2402,24,0,15,1.2,0,99 Club;Crypto,,coins
+21,21,3d,2,78,A,1.62,38.2941,0,0,38.25,0,0,AI/Tech;Letters+digits,,mixed
+22,22,iu,2,77,A,1.70,38.0526,0,8.03,30,0,0,Word;Famous,,celeb
+23,23,44,2,77,A,1.77,38.0431,24,0,0,14,0,99 Club;Has 4;Repeat,,
+24,24,gg,2,77,A,1.85,36.6345,0,8.61,28,0,0,Word;Repeat;Game;Abbreviation;Country code,,abbr
+25,25,io,2,76,A,1.93,36.5180,0,8.49,28,0,0,Word;Crypto;AI/Tech;Abbreviation;Country code,,abbr
+26,26,mr,2,76,A,2.01,36.2804,0,14.26,22,0,0,Word;Abbreviation;Country code,,abbr
+27,27,f1,2,76,A,2.08,36.0283,0,0,36,0,0,Letters+digits,,mixed
+28,28,dr,2,76,A,2.16,35.6551,0,13.63,22,0,0,Word;Abbreviation,,abbr
+29,29,89,2,75,A,2.24,35.6375,24,0,0,11.6,0,99 Club;Lucky 6-8-9,,
+30,30,98,2,75,A,2.31,35.6362,24,0,0,11.6,0,99 Club;Lucky 6-8-9,,
+31,31,uk,2,75,A,2.39,35.3511,0,13.34,22,0,0,Word;Stock ticker;Place;Abbreviation;Country code,,abbr
+32,32,la,2,74,A,2.47,35.2761,0,13.26,22,0,0,Word;VN word;Crypto;Place;Vietnamese;Abbreviation;Country code;Surname,,abbr
+33,33,gm,2,74,A,2.55,35.1262,0,11.1,24,0,0,Word;Crypto;Stock ticker;Abbreviation;Country code,,crypto
+34,34,69,2,74,A,2.62,35.0402,24,0,0,11,0,99 Club;Lucky 6-8-9,,
+35,35,96,2,74,A,2.70,35.0362,24,0,0,11,0,99 Club;Lucky 6-8-9,,
+36,36,dj,2,73,A,2.78,34.8576,0,11.33,22,1.5,0,Word;Rare letters;Abbreviation;Country code,,abbr
+37,37,ad,2,73,A,2.85,34.6930,0,12.66,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+38,38,pm,2,73,A,2.93,34.5890,0,12.58,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+39,39,ms,2,72,A,3.01,34.5679,0,12.55,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+40,40,eu,2,72,A,3.09,34.4911,0,12.46,22,0,0,Word;Stock ticker;Abbreviation,,abbr
+41,41,un,2,72,A,3.16,34.4572,0,12.45,22,0,0,Word;Abbreviation;First name,,abbr
+42,42,xi,2,72,A,3.24,34.4367,0,10.93,22,1.5,0,Word;Rare letters;Abbreviation,,abbr
+43,43,dc,2,71,A,3.32,34.4119,0,12.38,22,0,0,Word;Stock ticker;Abbreviation,,abbr
+44,44,bc,2,71,A,3.40,34.2396,0,12.21,22,0,0,Word;Crypto;Stock ticker;Abbreviation,,abbr
+45,45,ny,2,71,A,3.47,34.0913,0,12.08,22,0,0,Word;Abbreviation,,abbr
+46,46,de,2,70,A,3.55,33.6305,0,13.6,20,0,0,Word;VN word;Stock ticker;Country code,,country
+47,47,hd,2,70,A,3.63,33.4797,0,11.45,22,0,0,Word;Stock ticker;Abbreviation,,abbr
+48,48,hr,2,70,A,3.70,33.2724,0,11.25,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+49,49,md,2,69,A,3.78,33.2502,0,11.23,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+50,50,pr,2,69,A,3.86,33.1972,0,11.18,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+51,51,u2,2,69,A,3.94,33.0080,0,0,33,0,0,Letters+digits,,mixed
+52,52,iq,2,69,A,4.01,32.9558,0,9.43,22,1.5,0,Word;Rare letters;Crypto;Stock ticker;Abbreviation;Country code,,abbr
+53,53,os,2,68,A,4.09,32.8985,0,10.88,22,0,0,Word;Abbreviation,,abbr
+54,54,ar,2,68,A,4.17,32.7825,0,10.75,22,0,0,Word;Crypto;Stock ticker;Abbreviation;Country code,,abbr
+55,55,ip,2,68,A,4.24,32.7153,0,10.69,22,0,0,Word;AI/Tech;Stock ticker;Abbreviation,,abbr
+56,56,fm,2,67,A,4.32,32.6292,0,10.6,22,0,0,Word;Abbreviation;Country code,,abbr
+57,57,ps,2,67,A,4.40,32.6041,0,10.59,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+58,58,ca,2,67,A,4.48,32.5945,0,12.56,20,0,0,Word;VN word;Crypto;Country code,,country
+59,59,mc,2,67,A,4.55,32.5297,0,10.51,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+60,60,em,2,66,A,4.63,32.4247,0,12.4,20,0,0,Word;VN word;Vietnamese,,vn
+61,61,cz,2,66,A,4.71,32.3885,0,6.86,24,1.5,0,Word;Rare letters;Crypto;Country code,,crypto
+62,62,ft,2,66,A,4.78,32.3210,0,12.29,20,0,0,Word;Crypto;Stock ticker,,coins
+63,63,le,2,65,A,4.86,32.2843,0,12.26,20,0,0,Word;VN word;Stock ticker;Vietnamese;First name;Surname,,vn
+64,64,39,2,65,A,4.94,32.2442,24,0,0,8.2,0,99 Club;Lucky pair;Famous number,,
+65,65,sf,2,65,A,5.02,32.0302,0,10.02,22,0,0,Word;Stock ticker;Place;Abbreviation,,abbr
+66,66,op,2,65,A,5.09,32.0028,0,11.99,20,0,0,Word;Crypto,,coins
+67,67,ml,2,64,B,5.17,31.9481,0,9.93,22,0,0,Word;Abbreviation;Country code,,abbr
+68,68,ce,2,64,B,5.25,31.9419,0,9.91,22,0,0,Word;Stock ticker;Abbreviation,,abbr
+69,69,vr,2,64,B,5.32,31.8757,0,9.87,22,0,0,Word;Crypto;AI/Tech;Abbreviation,,abbr
+70,70,il,2,64,B,5.40,31.6785,0,11.66,20,0,0,Word;Country code,,country
+71,71,ko,2,64,B,5.48,31.6718,0,9.65,22,0,0,Word;Stock ticker;Abbreviation;Surname,,abbr
+72,72,eq,2,64,B,5.56,31.6595,0,8.13,22,1.5,0,Word;Rare letters;Stock ticker;Abbreviation,,abbr
+73,73,sa,2,64,B,5.63,31.5954,0,11.59,20,0,0,Word;Stock ticker;Country code,,country
+74,74,se,2,64,B,5.71,31.5284,0,11.52,20,0,0,Word;VN word;Stock ticker;Country code,,country
+75,75,fi,2,64,B,5.79,31.4981,0,11.47,20,0,0,Word;Country code,,country
+76,76,80,2,64,B,5.86,31.4378,24,0,0,7.4,0,99 Club;Round,,
+77,77,mu,2,64,B,5.94,31.4328,0,9.41,22,0,0,Word;Crypto;Stock ticker;Abbreviation;Country code,,abbr
+78,78,ez,2,64,B,6.02,31.3931,0,7.86,22,1.5,0,Word;Rare letters;Abbreviation,,abbr
+79,79,ho,2,64,B,6.10,31.3361,0,11.31,20,0,0,Word;VN word;Place;Vietnamese;Surname,,vn
+80,80,nz,2,64,B,6.17,31.2865,0,9.77,20,1.5,0,Word;Rare letters;Country code,,country
+81,81,th,2,64,B,6.25,31.2247,0,11.22,20,0,0,Word;Stock ticker;Country code,,country
+82,82,ui,2,64,B,6.33,31.1599,0,9.15,22,0,0,Word;Stock ticker;Abbreviation,,abbr
+83,83,cc,2,64,B,6.40,31.1153,0,11.08,20,0,0,Word;Repeat;Crypto;Stock ticker;Country code,,coins
+84,84,ux,2,63,B,6.48,31.0543,0,7.55,22,1.5,0,Word;Rare letters;Abbreviation,,abbr
+85,85,ba,2,63,B,6.56,31.0500,0,11.02,20,0,0,Word;VN word;Stock ticker;Vietnamese;Country code,,vn
+86,86,90,2,63,B,6.64,31.0364,24,0,0,7,0,99 Club;Round,,
+87,87,nu,2,63,B,6.71,30.9618,0,8.95,22,0,0,Word;VN word;Stock ticker;Abbreviation;Country code;First name,,abbr
+88,88,fr,2,63,B,6.79,30.8548,0,10.83,20,0,0,Word;Stock ticker;Country code,,country
+89,89,60,2,63,B,6.87,30.8405,24,0,0,6.8,0,99 Club;Round,,
+90,90,ab,2,63,B,6.94,30.7944,0,10.76,20,0,0,Word;Crypto;Stock ticker,,coins
+91,91,jp,2,63,B,7.02,30.7883,0,9.27,20,1.5,0,Word;Rare letters;Country code,,country
+92,92,qr,2,63,B,7.10,30.7712,0,7.26,22,1.5,0,Word;Rare letters;Abbreviation,,abbr
+93,93,au,2,63,B,7.18,30.6582,0,10.62,20,0,0,Word;Stock ticker;Country code;Surname,,country
+94,94,gl,2,63,B,7.25,30.5776,0,8.55,22,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+95,95,79,2,63,B,7.33,30.4388,24,0,0,6.4,0,99 Club;Lucky pair;Famous number,,
+96,96,ph,2,63,B,7.41,30.4309,0,10.42,20,0,0,Word;Stock ticker;Country code,,country
+97,97,ch,2,63,B,7.48,30.3984,0,10.37,20,0,0,Word;Country code,,country
+98,98,es,2,63,B,7.56,30.3787,0,10.35,20,0,0,Word;Stock ticker;Country code,,country
+99,99,gb,2,63,B,7.64,30.2766,0,10.25,20,0,0,Word;Country code,,country
+100,100,ng,2,63,B,7.72,30.2003,0,10.18,20,0,0,Word;Stock ticker;Country code;Surname,,country
+101,101,br,2,62,B,7.79,30.1728,0,10.14,20,0,0,Word;Crypto;Stock ticker;Country code,,coins
+102,102,sc,2,62,B,7.87,30.1603,0,11.15,19,0,0,Word;Crypto;Country code,,coins
+103,103,bp,2,62,B,7.95,29.9528,0,9.92,20,0,0,Word;Crypto;Stock ticker,,coins
+104,104,ct,2,62,B,8.02,29.9480,0,10.92,19,0,0,Word;Crypto,,coins
+105,105,hf,2,62,B,8.10,29.8589,0,7.83,22,0,0,Word;Abbreviation,,abbr
+106,106,xr,2,62,B,8.18,29.8468,0,6.34,22,1.5,0,Word;Rare letters;AI/Tech;Abbreviation,,abbr
+107,107,gt,2,62,B,8.26,29.8036,0,9.78,20,0,0,Word;Crypto;Stock ticker;Country code,,coins
+108,108,ff,2,62,B,8.33,29.7831,0,9.76,20,0,0,Word;Repeat;Crypto;Stock ticker,,coins
+109,109,mx,2,62,B,8.41,29.7113,0,8.19,20,1.5,0,Word;Rare letters;Crypto;Stock ticker;Country code,,coins
+110,110,tr,2,62,B,8.49,29.6372,0,9.63,20,0,0,Word;Stock ticker;Country code,,country
+111,111,sb,2,62,B,8.56,29.4753,0,9.46,20,0,0,Word;Crypto;Stock ticker;Country code,,coins
+112,112,qa,2,62,B,8.64,29.3058,0,7.79,20,1.5,0,Word;Rare letters;Abbreviation;Country code,,country
+113,113,v8,2,62,B,8.72,29.2564,0,0,29.25,0,0,AI/Tech;Letters+digits,,mixed
+114,114,38,2,62,B,8.80,29.1443,24,0,0,5.1,0,99 Club;Lucky pair,,
+115,115,30,2,62,B,8.87,29.0446,24,0,0,5,0,99 Club;Round,,
+116,116,36,2,62,B,8.95,29.0443,24,0,0,5,0,99 Club;Famous number,,
+117,117,hk,2,62,B,9.03,28.9296,0,8.9,20,0,0,Word;Place;Country code,,country
+118,118,sg,2,62,B,9.10,28.8986,0,8.89,20,0,0,Word;Stock ticker;Place;Country code,,country
+119,119,cx,2,61,B,9.18,28.8660,0,7.33,20,1.5,0,Word;Rare letters;Crypto;Stock ticker;Country code,,coins
+120,120,nl,2,61,B,9.26,28.8319,0,8.82,20,0,0,Word;Stock ticker;Country code,,country
+121,121,ae,2,61,B,9.34,28.7751,0,8.74,20,0,0,Word;Country code,,country
+122,122,ru,2,61,B,9.41,28.7692,0,8.76,20,0,0,Word;Country code,,country
+123,123,ed,2,61,B,9.49,28.7459,0,12.72,16,0,0,Word;Stock ticker;First name,,stock
+124,124,fb,2,61,B,9.57,28.7386,0,9.71,19,0,0,Word;Crypto,,coins
+125,125,za,2,61,B,9.65,28.7292,0,7.23,20,1.5,0,Word;Rare letters;Country code,,country
+126,126,10,2,61,B,9.72,28.6473,24,0,0,4.6,0,99 Club;Round,,
+127,127,20,2,61,B,9.80,28.6459,24,0,0,4.6,0,99 Club;Round,,
+128,128,ma,2,61,B,9.88,28.4935,0,12.48,16,0,0,Word;VN word;Stock ticker;Country code;First name;Surname,,stock
+129,129,50,2,61,B,9.95,28.4419,24,0,0,4.4,0,99 Club;Round,,
+130,130,ha,2,61,B,10.03,28.4357,0,12.41,16,0,0,Word;VN word;Vietnamese;First name;Surname,,vn
+131,131,cn,2,61,B,10.11,28.3957,0,8.36,20,0,0,Word;Country code,,country
+132,132,el,2,61,B,10.19,28.3956,0,12.37,16,0,0,Word;Crypto;Stock ticker,,stock
+133,133,dk,2,61,B,10.26,28.2508,0,8.22,20,0,0,Word;Stock ticker;Country code,,country
+134,134,as,2,61,B,10.34,28.2216,0,16.19,12,0,0,Word;Stock ticker;Country code,,stock
+135,135,wm,2,61,B,10.42,28.0635,0,8.06,20,0,0,Word;Crypto;Stock ticker;First name,,coins
+136,136,3g,2,60,B,10.49,28.0440,0,0,28,0,0,Letters+digits,,mixed
+137,137,3m,2,60,B,10.57,28.0438,0,0,28,0,0,Letters+digits,,mixed
+138,138,4g,2,60,B,10.65,28.0426,0,0,28,0,0,Letters+digits,,mixed
+139,139,4k,2,60,B,10.73,28.0425,0,0,28,0,0,Letters+digits,,mixed
+140,140,tx,2,60,B,10.80,28.0421,0,10.53,16,1.5,0,Word;Rare letters;Crypto;Stock ticker,,crypto
+141,141,5g,2,60,B,10.88,28.0413,0,0,28,0,0,Letters+digits,,mixed
+142,142,8k,2,60,B,10.96,28.0371,0,0,28,0,0,Letters+digits,,mixed
+143,143,g7,2,60,B,11.03,28.0267,0,0,28,0,0,Letters+digits,,mixed
+144,144,i3,2,60,B,11.11,28.0242,0,0,28,0,0,Letters+digits,,mixed
+145,145,i5,2,60,B,11.19,28.0241,0,0,28,0,0,Letters+digits,,mixed
+146,146,i7,2,60,B,11.27,28.0240,0,0,28,0,0,Letters+digits,,mixed
+147,147,i9,2,60,B,11.34,28.0240,0,0,28,0,0,Letters+digits,,mixed
+148,148,k9,2,60,B,11.42,28.0213,0,0,28,0,0,Letters+digits,,mixed
+149,149,m1,2,60,B,11.50,28.0188,0,0,28,0,0,Letters+digits,,mixed
+150,150,m2,2,60,B,11.57,28.0188,0,0,28,0,0,Letters+digits,,mixed
+151,151,m3,2,60,B,11.65,28.0188,0,0,28,0,0,Letters+digits,,mixed
+152,152,m4,2,60,B,11.73,28.0187,0,0,28,0,0,Letters+digits,,mixed
+153,153,m5,2,60,B,11.81,28.0187,0,0,28,0,0,Letters+digits,,mixed
+154,154,o2,2,59,B,11.88,28.0161,0,0,28,0,0,Letters+digits,,mixed
+155,155,v6,2,59,B,11.96,28.0065,0,0,28,0,0,Letters+digits,,mixed
+156,156,go,2,59,B,12.04,27.9594,0,14.93,13,0,0,Word;AI/Tech;Stock ticker;Surname,,tech
+157,157,kr,2,59,B,12.11,27.9265,0,7.91,20,0,0,Word;Stock ticker;Country code,,country
+158,158,mo,2,59,B,12.19,27.8480,0,11.83,16,0,0,Word;VN word;Stock ticker;Country code;Surname,,stock
+159,159,xp,2,59,B,12.27,27.8219,0,9.32,17,1.5,0,Word;Rare letters;Crypto;Stock ticker;Game,,coins
+160,160,83,2,59,B,12.35,27.6377,24,0,0,3.6,0,99 Club,,
+161,161,ta,2,59,B,12.42,27.5881,0,10.58,17,0,0,Word;VN word;Crypto;Vietnamese;First name;Surname,,coins
+162,162,mp,2,59,B,12.50,27.5521,0,11.53,16,0,0,Word;Stock ticker;Abbreviation;Country code,,abbr
+163,163,08,2,59,B,12.58,27.4483,24,0,0,3.4,0,99 Club,,
+164,164,tw,2,59,B,12.65,27.4390,0,7.43,20,0,0,Word;Stock ticker;Country code,,country
+165,165,78,2,59,B,12.73,27.3389,24,0,0,3.3,0,99 Club;Lucky pair,,
+166,166,du,2,59,B,12.81,27.3254,0,11.3,16,0,0,Word;VN word;Vietnamese;Surname,,vn
+167,167,18,2,59,B,12.89,27.2470,24,0,0,3.2,0,99 Club,,
+168,168,28,2,59,B,12.96,27.2456,24,0,0,3.2,0,99 Club,,
+169,169,70,2,59,B,13.04,27.2392,24,0,0,3.2,0,99 Club;Round,,
+170,170,81,2,58,B,13.12,27.2378,24,0,0,3.2,0,99 Club,,
+171,171,82,2,58,B,13.19,27.2377,24,0,0,3.2,0,99 Club,,
+172,172,93,2,58,B,13.27,27.2363,24,0,0,3.2,0,99 Club,,
+173,173,09,2,58,B,13.35,27.0483,24,0,0,3,0,99 Club,,
+174,174,58,2,58,B,13.43,27.0416,24,0,0,3,0,99 Club,,
+175,175,63,2,58,B,13.50,27.0404,24,0,0,3,0,99 Club,,
+176,176,85,2,58,B,13.58,27.0376,24,0,0,3,0,99 Club,,
+177,177,06,2,58,B,13.66,26.8484,24,0,0,2.8,0,99 Club,,
+178,178,19,2,58,B,13.73,26.8469,24,0,0,2.8,0,99 Club,,
+179,179,29,2,58,B,13.81,26.8456,24,0,0,2.8,0,99 Club,,
+180,180,91,2,58,B,13.89,26.8364,24,0,0,2.8,0,99 Club,,
+181,181,92,2,58,B,13.97,26.8364,24,0,0,2.8,0,99 Club,,
+182,182,vi,2,58,B,14.04,26.8222,0,10.82,16,0,0,Word;VN word;Vietnamese;Country code;First name,,vn
+183,183,ub,2,58,B,14.12,26.7743,0,6.77,20,0,0,Word;Crypto,,coins
+184,184,sp,2,58,B,14.20,26.6566,0,10.65,16,0,0,Word;Abbreviation,,abbr
+185,185,16,2,58,B,14.27,26.6470,24,0,0,2.6,0,99 Club,,
+186,186,26,2,58,B,14.35,26.6457,24,0,0,2.6,0,99 Club,,
+187,187,59,2,58,B,14.43,26.6415,24,0,0,2.6,0,99 Club,,
+188,188,61,2,57,B,14.51,26.6405,24,0,0,2.6,0,99 Club,,
+189,189,62,2,57,B,14.58,26.6404,24,0,0,2.6,0,99 Club,,
+190,190,95,2,57,B,14.66,26.6363,24,0,0,2.6,0,99 Club,,
+191,191,fx,2,57,B,14.74,26.6109,0,9.08,16,1.5,0,Word;Rare letters;Finance,,finance
+192,192,56,2,57,B,14.81,26.4416,24,0,0,2.4,0,99 Club,,
+193,193,65,2,57,B,14.89,26.4403,24,0,0,2.4,0,99 Club,,
+194,194,js,2,57,B,14.97,26.4184,0,8.9,16,1.5,0,Word;Rare letters;Abbreviation,,abbr
+195,195,ni,2,57,B,15.05,26.3335,0,10.32,16,0,0,Word;Stock ticker;Country code,,stock
+196,196,ev,2,57,B,15.12,26.3211,0,9.29,17,0,0,Word;Crypto,,coins
+197,197,fe,2,57,B,15.20,26.2278,0,10.2,16,0,0,Word;Stock ticker;First name,,stock
+198,198,jo,2,57,B,15.28,26.1801,0,10.66,14,1.5,0,Word;Rare letters;Country code;First name;Surname,,person
+199,199,si,2,57,B,15.35,26.1435,0,11.13,15,0,0,Word;VN word;Crypto;Stock ticker;Country code,,coins
+200,200,xt,2,57,B,15.43,26.1092,0,6.61,18,1.5,0,Word;Rare letters;Crypto,,coins
+201,201,qc,2,57,B,15.51,26.0928,0,8.58,16,1.5,0,Word;Rare letters;Abbreviation,,abbr
+202,202,pg,2,57,B,15.59,26.0542,0,10.04,16,0,0,Word;Stock ticker;Country code,,stock
+203,203,0g,2,57,B,15.66,26.0480,6,0,20,0,0,Crypto,,coins
+204,204,2z,2,57,B,15.74,26.0446,6,0,20,0,0,Crypto,,coins
+205,205,am,2,56,B,15.82,26.0343,0,4,22,0,0,Word;Stock ticker;Abbreviation;Country code,weak,abbr
+206,206,hp,2,56,B,15.90,26.0247,0,11,15,0,0,Word;Crypto;Stock ticker,,coins
+207,207,cf,2,56,B,15.97,26.0218,0,9.99,16,0,0,Word;Stock ticker;Country code,,stock
+208,208,cl,2,56,B,16.05,26.0116,0,9.98,16,0,0,Word;Stock ticker;Country code,,stock
+209,209,lp,2,56,B,16.13,25.9893,0,9.97,16,0,0,Word;Crypto,,crypto
+210,210,ge,2,56,B,16.20,25.9265,0,9.9,16,0,0,Word;Stock ticker;Country code,,stock
+211,211,87,2,56,B,16.28,25.8375,24,0,0,1.8,0,99 Club,,
+212,212,ky,2,56,B,16.36,25.7533,0,9.73,16,0,0,Word;VN word;Vietnamese;Country code,,vn
+213,213,dg,2,56,B,16.44,25.7510,0,7.72,18,0,0,Word;Crypto;Stock ticker,,coins
+214,214,tu,2,56,B,16.51,25.7115,0,9.7,16,0,0,Word;VN word;Stock ticker;Vietnamese;First name;Surname,,vn
+215,215,zk,2,56,B,16.59,25.6369,0,4.14,20,1.5,0,Word;Rare letters;Crypto,,coins
+216,216,cb,2,56,B,16.67,25.5937,0,9.56,16,0,0,Word;Stock ticker,,stock
+217,217,vp,2,56,B,16.74,25.5750,0,9.57,16,0,0,Word;Abbreviation,,abbr
+218,218,st,2,56,B,16.82,25.5347,0,13.53,12,0,0,Word;Stock ticker;Country code,,stock
+219,219,qi,2,56,B,16.90,25.5319,0,8.02,16,1.5,0,Word;Rare letters;Crypto,,coins
+220,220,l1,2,56,B,16.98,25.5202,0,0,25.5,0,0,Crypto;Letters+digits,,mixed
+221,221,40,2,56,B,17.05,25.4432,24,0,0,1.4,0,99 Club;Has 4;Round,,
+222,222,97,2,55,B,17.13,25.4362,24,0,0,1.4,0,99 Club,,
+223,223,dd,2,55,B,17.21,25.4193,0,9.39,16,0,0,Word;Repeat;Stock ticker,,stock
+224,224,ao,2,55,B,17.28,25.4073,0,8.37,17,0,0,Word;VN word;Crypto;Country code,,coins
+225,225,ir,2,55,B,17.36,25.4033,0,9.38,16,0,0,Word;Stock ticker;Country code,,stock
+226,226,sw,2,55,B,17.44,25.3809,0,9.37,16,0,0,Word;Stock ticker,,stock
+227,227,yu,2,55,B,17.52,25.2682,0,10.27,15,0,0,Word;Crypto;First name;Surname,,coins
+228,228,lu,2,55,B,17.59,25.2679,0,9.25,16,0,0,Word;Stock ticker;Vietnamese;Country code;First name;Surname,,vn
+229,229,76,2,55,B,17.67,25.2389,24,0,0,1.2,0,99 Club,,
+230,230,ra,2,55,B,17.75,25.1784,0,10.17,15,0,0,Word;VN word;Stock ticker;Myth,,myth
+231,231,tt,2,55,B,17.82,25.1171,0,9.11,16,0,0,Word;Repeat;Stock ticker;Country code,,stock
+232,232,ew,2,55,B,17.90,25.0960,0,9.07,16,0,0,Word;Stock ticker,,stock
+233,233,gp,2,55,B,17.98,25.0861,0,10.06,15,0,0,Word;Crypto;Stock ticker;Country code,,coins
+234,234,gs,2,55,B,18.06,25.0853,0,9.06,16,0,0,Word;Stock ticker;Country code,,stock
+235,235,03,2,55,B,18.13,25.0485,24,0,0,1,0,99 Club,,
+236,236,k2,2,55,B,18.21,25.0215,0,0,25,0,0,Letters+digits,,mixed
+237,237,l3,2,55,B,18.29,25.0201,0,0,25,0,0,Crypto;Letters+digits,,mixed
+238,238,rf,2,55,B,18.36,24.9406,0,8.93,16,0,0,Word;Stock ticker,,stock
+239,239,ci,2,54,B,18.44,24.8957,0,8.86,16,0,0,Word;Stock ticker;Country code,,stock
+240,240,13,2,54,B,18.52,24.8472,24,0,0,0.8,0,99 Club,,
+241,241,23,2,54,B,18.60,24.8458,24,0,0,0.8,0,99 Club,,
+242,242,31,2,54,B,18.67,24.8445,24,0,0,0.8,0,99 Club,,
+243,243,32,2,54,B,18.75,24.8445,24,0,0,0.8,0,99 Club,,
+244,244,cp,2,54,B,18.83,24.8166,0,9.79,15,0,0,Word;Crypto;Stock ticker,,coins
+245,245,01,2,54,B,18.90,24.6486,24,0,0,0.6,0,99 Club,,
+246,246,02,2,54,B,18.98,24.6485,24,0,0,0.6,0,99 Club,,
+247,247,35,2,54,B,19.06,24.6444,24,0,0,0.6,0,99 Club,,
+248,248,53,2,54,B,19.14,24.6417,24,0,0,0.6,0,99 Club,,
+249,249,og,2,54,B,19.21,24.6145,0,9.6,15,0,0,Word;Crypto,,coins
+250,250,et,2,54,B,19.29,24.5536,0,12.52,12,0,0,Word;Stock ticker;Country code,,stock
+251,251,05,2,54,B,19.37,24.4484,24,0,0,0.4,0,99 Club,,
+252,252,12,2,54,B,19.44,24.4472,24,0,0,0.4,0,99 Club,,
+253,253,21,2,54,B,19.52,24.4459,24,0,0,0.4,0,99 Club,,
+254,254,ht,2,54,B,19.60,24.3797,0,8.36,16,0,0,Word;Crypto;Country code,,coins
+255,255,ly,2,54,B,19.68,24.3382,0,8.32,16,0,0,Word;VN word;Vietnamese;Country code;Surname,,vn
+256,256,rl,2,54,B,19.75,24.3126,0,8.3,16,0,0,Word;Stock ticker,,stock
+257,257,15,2,53,B,19.83,24.2471,24,0,0,0.2,0,99 Club,,
+258,258,25,2,53,B,19.91,24.2457,24,0,0,0.2,0,99 Club,,
+259,259,51,2,53,B,19.98,24.2418,24,0,0,0.2,0,99 Club,,
+260,260,52,2,53,B,20.06,24.2418,24,0,0,0.2,0,99 Club,,
+261,261,bg,2,53,B,20.14,24.1819,0,8.15,16,0,0,Word;Stock ticker;Country code,,stock
+262,262,sd,2,53,B,20.22,24.1303,0,10.12,14,0,0,Word;Crypto;Stock ticker;Country code,,coins
+263,263,oz,2,53,B,20.29,24.0601,0,10.55,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+264,264,na,2,53,B,20.37,24.0484,0,12.03,12,0,0,Word;AI/Tech;Stock ticker;Country code;First name;Surname,,stock
+265,265,48,2,53,B,20.45,24.0429,24,0,0,0,0,99 Club;Has 4,,
+266,266,84,2,53,B,20.52,24.0377,24,0,0,0,0,99 Club;Has 4,,
+267,267,an,2,53,B,20.60,24.0343,0,4,20,0,0,Word;Stock ticker;Vietnamese;First name;Surname,weak,vn
+268,268,b3,2,53,B,20.68,24.0336,6,0,18,0,0,Crypto,,coins
+269,269,eg,2,53,B,20.76,24.0291,0,4,20,0,0,Word;Stock ticker;Country code,weak,country
+270,270,ie,2,53,B,20.83,24.0238,0,4,20,0,0,Word;Stock ticker;Country code,weak,country
+271,271,in,2,53,B,20.91,24.0234,0,4,20,0,0,Word;Crypto;Country code;First name,weak,country
+272,272,it,2,53,B,20.99,24.0232,0,4,20,0,0,Word;Stock ticker;Country code,weak,country
+273,273,me,2,53,B,21.06,24.0184,0,4,20,0,0,Word;Crypto;Vietnamese;Country code,weak,vn
+274,274,my,2,52,B,21.14,24.0176,0,4,20,0,0,Word;Crypto;Vietnamese;Country code;First name,weak,country
+275,275,no,2,52,B,21.22,24.0167,0,4,20,0,0,Word;Country code,weak,country
+276,276,vu,2,52,B,21.30,24.0144,0,8.01,16,0,0,Word;VN word;Vietnamese;Country code;Surname,,vn
+277,277,re,2,52,B,21.37,24.0116,0,4,20,0,0,Word;Crypto;Country code;Surname,weak,coins
+278,278,up,2,52,B,21.45,24.0072,0,4,20,0,0,Word;Crypto;Stock ticker,weak,coins
+279,279,us,2,52,B,21.53,24.0070,0,4,20,0,0,Word;Crypto;Country code,weak,country
+280,280,uy,2,52,B,21.60,24.0068,0,8,16,0,0,Word;VN word;Vietnamese;Country code;Surname,,vn
+281,281,vo,2,52,B,21.68,24.0058,0,8,16,0,0,Word;VN word;Vietnamese;Surname,,vn
+282,282,ap,2,52,B,21.76,23.9779,0,11.94,12,0,0,Word;Stock ticker,,stock
+283,283,hn,2,52,B,21.84,23.9498,0,5.93,18,0,0,Word;Country code;InterLink,,interlink
+284,284,2d,2,52,B,21.91,23.7954,0,0,23.75,0,0,AI/Tech;Letters+digits,,mixed
+285,285,gd,2,52,B,21.99,23.7780,0,7.75,16,0,0,Word;Crypto;AI/Tech;Stock ticker;Country code,,stock
+286,286,cd,2,52,B,22.07,23.7569,0,11.72,12,0,0,Word;Stock ticker;Country code,,stock
+287,287,49,2,52,B,22.15,23.6429,24,0,0,-0.4,0,99 Club;Has 4,,
+288,288,mi,2,52,B,22.22,23.6382,0,11.62,12,0,0,Word;Stock ticker;First name,,stock
+289,289,94,2,52,B,22.30,23.6363,24,0,0,-0.4,0,99 Club;Has 4,,
+290,290,fp,2,52,B,22.38,23.6287,0,7.6,16,0,0,Word;Crypto,,coins
+291,291,co,2,51,B,22.45,23.5815,0,13.55,10,0,0,Word;VN word;Country code,,country
+292,292,oi,2,51,B,22.53,23.5474,0,9.53,14,0,0,Word;Crypto;Stock ticker,,coins
+293,293,cm,2,51,B,22.61,23.5339,0,11.5,12,0,0,Word;Stock ticker;Country code,,stock
+294,294,al,2,51,B,22.69,23.4656,0,13.43,10,0,0,Word;Country code;First name,,country
+295,295,37,2,51,B,22.76,23.4443,24,0,0,-0.6,0,99 Club,,
+296,296,46,2,51,B,22.84,23.4430,24,0,0,-0.6,0,99 Club;Has 4,,
+297,297,64,2,51,B,22.92,23.4404,24,0,0,-0.6,0,99 Club;Has 4,,
+298,298,73,2,51,B,22.99,23.4390,24,0,0,-0.6,0,99 Club,,
+299,299,li,2,51,B,23.07,23.4105,0,11.39,12,0,0,Word;Stock ticker;Country code;First name;Surname,,stock
+300,300,yb,2,51,B,23.15,23.3456,0,5.34,18,0,0,Word;Crypto;Stock ticker,,coins
+301,301,bx,2,51,B,23.23,23.3325,0,5.8,16,1.5,0,Word;Rare letters;Stock ticker,,stock
+302,302,ep,2,51,B,23.30,23.3083,0,11.28,12,0,0,Word;Stock ticker,,stock
+303,303,fa,2,51,B,23.38,23.2916,0,11.26,12,0,0,Word;Stock ticker,,stock
+304,304,07,2,51,B,23.46,23.2484,24,0,0,-0.8,0,99 Club,,
+305,305,ur,2,51,B,23.53,23.2404,0,10.23,13,0,0,Word;Crypto,,coins
+306,306,hq,2,51,B,23.61,23.1832,0,9.66,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+307,307,rs,2,51,B,23.69,23.1778,0,11.17,12,0,0,Word;Stock ticker;Country code,,stock
+308,308,sl,2,50,B,23.77,23.1275,0,9.12,14,0,0,Word;Crypto;Country code,,coins
+309,309,17,2,50,B,23.84,23.0470,24,0,0,-1,0,99 Club,,
+310,310,27,2,50,B,23.92,23.0457,24,0,0,-1,0,99 Club,,
+311,311,71,2,50,B,24.00,23.0391,24,0,0,-1,0,99 Club,,
+312,312,72,2,50,B,24.07,23.0391,24,0,0,-1,0,99 Club,,
+313,313,lh,2,50,B,24.15,23.0348,0,7.02,16,0,0,Word;Stock ticker,,stock
+314,314,b2,2,50,B,24.23,23.0337,6,0,17,0,0,Crypto,,coins
+315,315,mt,2,50,B,24.31,23.0012,0,10.98,12,0,0,Word;Stock ticker;Country code,,stock
+316,316,mg,2,50,B,24.38,22.9683,0,10.95,12,0,0,Word;Stock ticker;Country code,,stock
+317,317,ix,2,50,B,24.46,22.9468,0,9.42,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+318,318,az,2,50,B,24.54,22.9313,0,9.4,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+319,319,57,2,50,B,24.61,22.8416,24,0,0,-1.2,0,99 Club,,
+320,320,75,2,50,B,24.69,22.8390,24,0,0,-1.2,0,99 Club,,
+321,321,kg,2,50,B,24.77,22.8145,0,10.79,12,0,0,Word;Stock ticker;Country code,,stock
+322,322,te,2,50,B,24.85,22.7799,0,10.77,12,0,0,Word;VN word;Stock ticker,,stock
+323,323,fc,2,50,B,24.92,22.7650,0,10.74,12,0,0,Word;Stock ticker,,stock
+324,324,nc,2,50,B,25.00,22.7429,0,10.73,12,0,0,Word;Stock ticker;Country code,,stock
+325,325,ne,2,50,B,25.08,22.7315,0,10.71,12,0,0,Word;Stock ticker;Country code,,stock
+326,326,sr,2,49,C,25.15,22.6453,0,10.64,12,0,0,Word;Stock ticker;Country code,,stock
+327,327,vy,2,49,C,25.23,22.6401,0,6.63,16,0,0,Word;VN word;Vietnamese,,vn
+328,328,aa,2,49,C,25.31,22.5912,0,10.56,12,0,0,Word;Repeat;Stock ticker,,stock
+329,329,wy,2,49,C,25.39,22.5520,0,6.55,16,0,0,Word;Stock ticker,,stock
+330,330,mm,2,49,C,25.46,22.5181,0,12.5,10,0,0,Word;Repeat;Country code,,country
+331,331,cr,2,49,C,25.54,22.5147,0,10.48,12,0,0,Word;Stock ticker;Country code,,stock
+332,332,gn,2,49,C,25.62,22.4866,0,6.46,16,0,0,Word;Crypto;Country code,,crypto
+333,333,vz,2,49,C,25.69,22.4229,0,4.92,16,1.5,0,Word;Rare letters;Stock ticker,,stock
+334,334,ag,2,49,C,25.77,22.4178,0,10.38,12,0,0,Word;Stock ticker;Country code,,stock
+335,335,lb,2,49,C,25.85,22.3532,0,10.33,12,0,0,Word;Stock ticker;Country code,,stock
+336,336,fo,2,49,C,25.93,22.3112,0,9.28,13,0,0,Word;Crypto;Country code,,coins
+337,337,su,2,49,C,26.00,22.2930,0,10.28,12,0,0,Word;VN word;Stock ticker;First name;Surname,,stock
+338,338,qt,2,49,C,26.08,22.2536,0,7.74,13,1.5,0,Word;Rare letters;AI/Tech,,tech
+339,339,jd,2,49,C,26.16,22.2157,0,8.69,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+340,340,pa,2,49,C,26.23,22.1770,0,12.16,10,0,0,Word;Country code;First name,,country
+341,341,td,2,49,C,26.31,22.1189,0,10.11,12,0,0,Word;Stock ticker;Country code,,stock
+342,342,gf,2,49,C,26.39,22.0964,0,10.07,12,0,0,Word;Stock ticker;Country code,,stock
+343,343,pl,2,49,C,26.47,22.0441,0,10.03,12,0,0,Word;Stock ticker;Country code,,stock
+344,344,3x,2,49,C,26.54,22.0434,0,0,22,0,0,Letters+digits,,mixed
+345,345,6g,2,49,C,26.62,22.0399,0,0,22,0,0,Letters+digits,,mixed
+346,346,a4,2,49,C,26.70,22.0350,0,0,22,0,0,Letters+digits,,mixed
+347,347,a6,2,49,C,26.77,22.0349,0,0,22,0,0,Letters+digits,,mixed
+348,348,a8,2,49,C,26.85,22.0348,0,0,22,0,0,Letters+digits,,mixed
+349,349,b1,2,49,C,26.93,22.0337,0,0,22,0,0,Letters+digits,,mixed
+350,350,b4,2,49,C,27.01,22.0336,0,0,22,0,0,Letters+digits,,mixed
+351,351,b6,2,49,C,27.08,22.0335,0,0,22,0,0,Letters+digits,,mixed
+352,352,d3,2,49,C,27.16,22.0309,0,0,22,0,0,Letters+digits,,mixed
+353,353,e3,2,49,C,27.24,22.0296,0,0,22,0,0,Letters+digits,,mixed
+354,354,f8,2,49,C,27.31,22.0280,0,0,22,0,0,Letters+digits,,mixed
+355,355,g8,2,49,C,27.39,22.0267,0,0,22,0,0,Letters+digits,,mixed
+356,356,h8,2,49,C,27.47,22.0253,0,0,22,0,0,Letters+digits,,mixed
+357,357,l2,2,49,C,27.55,22.0202,0,0,22,0,0,Letters+digits,,mixed
+358,358,m6,2,49,C,27.62,22.0187,0,0,22,0,0,Letters+digits,,mixed
+359,359,q7,2,49,C,27.70,22.0132,0,0,22,0,0,Letters+digits,,mixed
+360,360,w3,2,49,C,27.78,22.0053,0,0,22,0,0,Letters+digits,,mixed
+361,361,x5,2,49,C,27.85,22.0038,0,0,22,0,0,Letters+digits,,mixed
+362,362,z3,2,49,C,27.93,22.0012,0,0,22,0,0,Letters+digits,,mixed
+363,363,z4,2,49,C,28.01,22.0012,0,0,22,0,0,Letters+digits,,mixed
+364,364,bb,2,49,C,28.09,21.9733,0,9.94,12,0,0,Word;Repeat;Stock ticker;Country code,,stock
+365,365,wu,2,49,C,28.16,21.8243,0,9.82,12,0,0,Word;Stock ticker;Surname,,stock
+366,366,pb,2,49,C,28.24,21.8214,0,8.81,13,0,0,Word;Crypto;Stock ticker,,coins
+367,367,km,2,49,C,28.32,21.7808,0,11.76,10,0,0,Word;Country code,,country
+368,368,ax,2,49,C,28.40,21.7724,0,8.24,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+369,369,db,2,49,C,28.47,21.7711,0,9.74,12,0,0,Word;Stock ticker,,stock
+370,370,mb,2,49,C,28.55,21.7664,0,9.75,12,0,0,Word;Stock ticker,,stock
+371,371,rm,2,49,C,28.63,21.6996,0,9.69,12,0,0,Word;Stock ticker,,stock
+372,372,wh,2,49,C,28.70,21.6856,0,9.68,12,0,0,Word;Stock ticker,,stock
+373,373,34,2,49,C,28.78,21.6444,24,0,0,-2.4,0,99 Club;Has 4,,
+374,374,43,2,49,C,28.86,21.6431,24,0,0,-2.4,0,99 Club;Has 4,,
+375,375,ty,2,49,C,28.94,21.6295,0,9.62,12,0,0,Word;VN word;Stock ticker;First name,,stock
+376,376,bo,2,49,C,29.01,21.5555,0,10.52,11,0,0,Word;VN word;Place;Country code;First name,,city
+377,377,bj,2,49,C,29.09,21.5316,0,8,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+378,378,sm,2,49,C,29.17,21.5270,0,9.52,12,0,0,Word;Stock ticker;Country code,,stock
+379,379,ec,2,49,C,29.24,21.5239,0,9.49,12,0,0,Word;Stock ticker;Country code,,stock
+380,380,ia,2,49,C,29.32,21.5112,0,9.49,12,0,0,Word;Stock ticker,,stock
+381,381,xe,2,49,C,29.40,21.5035,0,8,12,1.5,0,Word;VN word;Rare letters;Stock ticker,,stock
+382,382,pd,2,49,C,29.48,21.4941,0,9.48,12,0,0,Word;Stock ticker,,stock
+383,383,04,2,49,C,29.55,21.4485,24,0,0,-2.6,0,99 Club;Has 4,,
+384,384,va,2,49,C,29.63,21.4291,0,11.42,10,0,0,Word;VN word;Country code,,country
+385,385,dx,2,49,C,29.71,21.4048,0,7.88,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+386,386,er,2,49,C,29.78,21.3878,0,11.36,10,0,0,Word;Country code,,country
+387,387,ts,2,49,C,29.86,21.3359,0,9.33,12,0,0,Word;Stock ticker,,stock
+388,388,yi,2,49,C,29.94,21.3033,0,9.3,12,0,0,Word;Stock ticker;First name;Surname,,stock
+389,389,rc,2,49,C,30.02,21.2692,0,9.26,12,0,0,Word;Stock ticker,,stock
+390,390,14,2,49,C,30.09,21.2471,24,0,0,-2.8,0,99 Club;Has 4,,
+391,391,24,2,49,C,30.17,21.2458,24,0,0,-2.8,0,99 Club;Has 4,,
+392,392,41,2,49,C,30.25,21.2432,24,0,0,-2.8,0,99 Club;Has 4,,
+393,393,42,2,49,C,30.32,21.2431,24,0,0,-2.8,0,99 Club;Has 4,,
+394,394,mf,2,49,C,30.40,21.1971,0,9.18,12,0,0,Word;Stock ticker;Country code,,stock
+395,395,tm,2,49,C,30.48,21.1699,0,9.16,12,0,0,Word;Stock ticker;Country code,,stock
+396,396,cv,2,49,C,30.56,21.1663,0,9.14,12,0,0,Word;Stock ticker;Country code,,stock
+397,397,ee,2,49,C,30.63,21.1554,0,9.13,12,0,0,Word;Repeat;Stock ticker;Country code,,stock
+398,398,oc,2,49,C,30.71,21.0913,0,9.08,12,0,0,Word;Stock ticker,,stock
+399,399,lt,2,49,C,30.79,21.0858,0,11.07,10,0,0,Word;Country code,,country
+400,400,sj,2,49,C,30.86,21.0844,0,7.57,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+401,401,ga,2,49,C,30.94,21.0766,0,11.05,10,0,0,Word;Country code,,country
+402,402,aw,2,49,C,31.02,21.0673,0,11.03,10,0,0,Word;Country code,,country
+403,403,45,2,49,C,31.10,21.0430,24,0,0,-3,0,99 Club;Has 4,,
+404,404,54,2,49,C,31.17,21.0417,24,0,0,-3,0,99 Club;Has 4,,
+405,405,np,2,49,C,31.25,21.0271,0,9.01,12,0,0,Word;Stock ticker;Country code,,stock
+406,406,dt,2,49,C,31.33,21.0242,0,8.99,12,0,0,Word;Stock ticker,,stock
+407,407,on,2,49,C,31.40,21.0153,0,4,17,0,0,Word;Crypto;Stock ticker,weak,coins
+408,408,kc,2,49,C,31.48,20.9746,0,8.95,12,0,0,Word;Stock ticker,,stock
+409,409,om,2,49,C,31.56,20.9526,0,8.94,12,0,0,Word;Stock ticker;Country code,,stock
+410,410,cw,2,49,C,31.64,20.9440,0,8.91,12,0,0,Word;Stock ticker;Country code,,stock
+411,411,ul,2,49,C,31.71,20.8875,0,8.88,12,0,0,Word;Stock ticker,,stock
+412,412,ss,2,49,C,31.79,20.8764,0,10.87,10,0,0,Word;Repeat;Country code,,country
+413,413,vc,2,49,C,31.87,20.8540,0,8.85,12,0,0,Word;Stock ticker;Country code,,stock
+414,414,jl,2,49,C,31.94,20.8265,0,7.3,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+415,415,tc,2,49,C,32.02,20.8078,0,8.8,12,0,0,Word;Stock ticker;Country code,,stock
+416,416,ke,2,49,C,32.10,20.7955,0,8.77,12,0,0,Word;VN word;Stock ticker;Country code,,stock
+417,417,kd,2,49,C,32.18,20.7427,0,8.72,12,0,0,Word;Stock ticker,,stock
+418,418,bi,2,49,C,32.25,20.7363,0,10.7,10,0,0,Word;VN word;Country code,,country
+419,419,je,2,49,C,32.33,20.7362,0,9.21,10,1.5,0,Word;Rare letters;Country code,,country
+420,420,kb,2,49,C,32.41,20.6955,0,8.67,12,0,0,Word;Stock ticker,,stock
+421,421,pt,2,49,C,32.48,20.6944,0,10.68,10,0,0,Word;Country code,,country
+422,422,bs,2,49,C,32.56,20.6456,0,10.61,10,0,0,Word;Country code,,country
+423,423,jg,2,48,C,32.64,20.6289,0,7.11,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+424,424,tl,2,48,C,32.72,20.5764,0,10.57,10,0,0,Word;Country code,,country
+425,425,tp,2,48,C,32.79,20.5220,0,8.51,12,0,0,Word;Stock ticker,,stock
+426,426,fn,2,48,C,32.87,20.4937,0,8.47,12,0,0,Word;Stock ticker,,stock
+427,427,af,2,48,C,32.95,20.4846,0,10.45,10,0,0,Word;Country code,,country
+428,428,pk,2,48,C,33.02,20.4519,0,8.44,12,0,0,Word;Stock ticker;Country code,,stock
+429,429,rr,2,48,C,33.10,20.4301,0,8.42,12,0,0,Word;Repeat;Stock ticker,,stock
+430,430,qs,2,48,C,33.18,20.4088,0,6.9,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+431,431,bl,2,48,C,33.26,20.3791,0,8.35,12,0,0,Word;Stock ticker;Country code,,stock
+432,432,dh,2,48,C,33.33,20.3676,0,8.34,12,0,0,Word;Stock ticker,,stock
+433,433,nb,2,48,C,33.41,20.3274,0,8.31,12,0,0,Word;Stock ticker,,stock
+434,434,bn,2,48,C,33.49,20.2803,0,8.25,12,0,0,Word;Stock ticker;Country code,,stock
+435,435,wb,2,48,C,33.56,20.2704,0,8.27,12,0,0,Word;Stock ticker,,stock
+436,436,wt,2,48,C,33.64,20.2607,0,8.26,12,0,0,Word;Stock ticker,,stock
+437,437,ww,2,48,C,33.72,20.1709,0,8.17,12,0,0,Word;Repeat;Stock ticker,,stock
+438,438,cg,2,48,C,33.80,20.1446,0,8.11,12,0,0,Word;Stock ticker;Country code,,stock
+439,439,bt,2,48,C,33.87,20.1327,0,10.1,10,0,0,Word;Country code,,country
+440,440,fg,2,48,C,33.95,20.1316,0,8.1,12,0,0,Word;Stock ticker,,stock
+441,441,dm,2,48,C,34.03,20.1202,0,10.09,10,0,0,Word;Country code,,country
+442,442,rh,2,48,C,34.10,20.1064,0,8.09,12,0,0,Word;Stock ticker,,stock
+443,443,ws,2,48,C,34.18,20.0813,0,8.08,12,0,0,Word;Stock ticker;Country code,,stock
+444,444,tj,2,48,C,34.26,20.0790,0,8.57,10,1.5,0,Word;Rare letters;Country code,,country
+445,445,nx,2,48,C,34.34,20.0788,0,6.56,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+446,446,ki,2,48,C,34.41,20.0709,0,10.05,10,0,0,Word;VN word;Country code,,country
+447,447,lx,2,48,C,34.49,20.0524,0,6.53,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+448,448,at,2,48,C,34.57,20.0340,0,4,16,0,0,Word;Crypto;Country code,weak,coins
+449,449,be,2,48,C,34.65,20.0332,0,4,16,0,0,Word;Stock ticker;Country code,weak,stock
+450,450,do,2,48,C,34.72,20.0302,0,4,16,0,0,Word;Vietnamese;Country code;Surname,weak,vn
+451,451,hy,2,48,C,34.80,20.0244,0,8,12,0,0,Word;VN word;Stock ticker;Surname,,stock
+452,452,sh,2,48,C,34.88,20.0102,0,10,10,0,0,Word;AI/Tech;Country code,,country
+453,453,so,2,48,C,34.95,20.0099,0,4,16,0,0,Word;Stock ticker;Country code;First name;Surname,weak,stock
+454,454,sy,2,48,C,35.03,20.0095,0,8,12,0,0,Word;VN word;Stock ticker;Country code;Surname,,stock
+455,455,to,2,48,C,35.11,20.0085,0,4,16,0,0,Word;Vietnamese;Country code;Surname,weak,vn
+456,456,mh,2,48,C,35.19,19.9859,0,7.97,12,0,0,Word;Stock ticker;Country code,,stock
+457,457,dq,2,48,C,35.26,19.9468,0,6.42,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+458,458,ua,2,48,C,35.34,19.9445,0,7.94,12,0,0,Word;Stock ticker;Country code,,stock
+459,459,hm,2,48,C,35.42,19.8848,0,9.86,10,0,0,Word;Country code,,country
+460,460,bw,2,48,C,35.49,19.8767,0,7.84,12,0,0,Word;Stock ticker;Country code,,stock
+461,461,hg,2,48,C,35.57,19.8486,0,7.82,12,0,0,Word;Stock ticker,,stock
+462,462,47,2,48,C,35.65,19.8430,24,0,0,-4.2,0,99 Club;Has 4,,
+463,463,74,2,48,C,35.73,19.8390,24,0,0,-4.2,0,99 Club;Has 4,,
+464,464,bf,2,48,C,35.80,19.8258,0,9.79,10,0,0,Word;Country code,,country
+465,465,kt,2,48,C,35.88,19.7926,0,7.77,12,0,0,Word;Stock ticker,,stock
+466,466,jf,2,48,C,35.96,19.7487,0,6.23,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+467,467,gh,2,48,C,36.03,19.6815,0,7.66,12,0,0,Word;Stock ticker;Country code,,stock
+468,468,tg,2,48,C,36.11,19.6729,0,7.66,12,0,0,Word;Stock ticker;Country code,,stock
+469,469,lz,2,48,C,36.19,19.6716,0,6.15,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+470,470,mn,2,48,C,36.27,19.6542,0,9.64,10,0,0,Word;Country code,,country
+471,471,gi,2,48,C,36.34,19.6402,0,9.61,10,0,0,Word;VN word;Country code,,country
+472,472,pe,2,48,C,36.42,19.6058,0,9.59,10,0,0,Word;Country code,,country
+473,473,sn,2,48,C,36.50,19.5753,0,7.57,12,0,0,Word;Stock ticker;Country code,,stock
+474,474,ls,2,48,C,36.57,19.5660,0,9.55,10,0,0,Word;Country code,,country
+475,475,hl,2,48,C,36.65,19.5454,0,7.52,12,0,0,Word;Stock ticker,,stock
+476,476,tn,2,48,C,36.73,19.5107,0,9.5,10,0,0,Word;Country code,,country
+477,477,tk,2,48,C,36.81,19.5023,0,7.49,12,0,0,Word;Stock ticker;Country code,,stock
+478,478,wd,2,48,C,36.88,19.4895,0,7.48,12,0,0,Word;Stock ticker,,stock
+479,479,zh,2,48,C,36.96,19.4007,0,5.9,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+480,480,vg,2,48,C,37.04,19.3831,0,7.38,12,0,0,Word;Stock ticker;Country code,,stock
+481,481,ii,2,48,C,37.11,19.2361,0,13.21,0,6,0,Word;Repeat,,
+482,482,pw,2,48,C,37.19,19.2115,0,7.2,12,0,0,Word;Stock ticker;Country code,,stock
+483,483,bh,2,48,C,37.27,19.1853,0,7.15,12,0,0,Word;Stock ticker;Country code,,stock
+484,484,ro,2,48,C,37.35,19.1812,0,9.17,10,0,0,Word;VN word;Country code;Surname,,country
+485,485,ue,2,48,C,37.42,19.1750,0,7.17,12,0,0,Word;Stock ticker,,stock
+486,486,wk,2,48,C,37.50,19.0959,0,7.09,12,0,0,Word;Stock ticker,,stock
+487,487,mq,2,48,C,37.58,19.0946,0,5.58,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+488,488,kn,2,48,C,37.65,19.0816,0,7.06,12,0,0,Word;Stock ticker;Country code,,stock
+489,489,hu,2,48,C,37.73,19.0757,0,9.05,10,0,0,Word;Country code;Surname,,country
+490,490,bv,2,48,C,37.81,19.0630,0,7.03,12,0,0,Word;Stock ticker;Country code,,stock
+491,491,mk,2,48,C,37.89,19.0612,0,9.04,10,0,0,Word;Country code,,country
+492,492,mw,2,48,C,37.96,19.0526,0,9.03,10,0,0,Word;Country code,,country
+493,493,cu,2,48,C,38.04,19.0011,0,8.97,10,0,0,Word;VN word;Country code,,country
+494,494,tf,2,48,C,38.12,18.9868,0,8.98,10,0,0,Word;Country code,,country
+495,495,dy,2,48,C,38.19,18.9780,0,6.95,12,0,0,Word;Stock ticker,,stock
+496,496,nn,2,48,C,38.27,18.9519,0,6.94,12,0,0,Word;Repeat;Stock ticker,,stock
+497,497,gq,2,48,C,38.35,18.9299,0,7.4,10,1.5,0,Word;Rare letters;Country code,,country
+498,498,ry,2,48,C,38.43,18.8942,0,6.88,12,0,0,Word;Stock ticker,,stock
+499,499,ug,2,48,C,38.50,18.8779,0,6.87,12,0,0,Word;Stock ticker;Country code,,stock
+500,500,gr,2,48,C,38.58,18.8655,0,8.84,10,0,0,Word;Country code,,country
+501,501,lc,2,48,C,38.66,18.8431,0,8.82,10,0,0,Word;Country code,,country
+502,502,jm,2,48,C,38.73,18.8113,0,7.29,10,1.5,0,Word;Rare letters;Country code,,country
+503,503,sk,2,48,C,38.81,18.7926,0,8.78,10,0,0,Word;Country code,,country
+504,504,mv,2,48,C,38.89,18.7840,0,8.77,10,0,0,Word;Country code,,country
+505,505,bd,2,48,C,38.97,18.7644,0,8.73,10,0,0,Word;Country code,,country
+506,506,bq,2,48,C,39.04,18.7478,0,5.21,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+507,507,lw,2,48,C,39.12,18.7339,0,6.71,12,0,0,Word;Stock ticker,,stock
+508,508,zs,2,48,C,39.20,18.7328,0,5.23,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+509,509,bz,2,48,C,39.27,18.6950,0,5.16,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+510,510,xx,2,48,C,39.35,18.6762,0,9.67,0,9,0,Word;Repeat;Rare letters,,
+511,511,pf,2,48,C,39.43,18.6129,0,8.6,10,0,0,Word;Country code,,country
+512,512,kw,2,48,C,39.51,18.5623,0,8.54,10,0,0,Word;Country code,,country
+513,513,nr,2,48,C,39.58,18.5490,0,8.53,10,0,0,Word;Country code,,country
+514,514,aq,2,48,C,39.66,18.5212,0,6.99,10,1.5,0,Word;Rare letters;Country code,,country
+515,515,gu,2,48,C,39.74,18.4827,0,8.46,10,0,0,Word;Country code,,country
+516,516,pn,2,48,C,39.81,18.4598,0,6.45,12,0,0,Word;Stock ticker;Country code,,stock
+517,517,yj,2,48,C,39.89,18.4545,0,4.95,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+518,518,lv,2,48,C,39.97,18.4101,0,8.39,10,0,0,Word;Country code,,country
+519,519,ih,2,48,C,40.05,18.3966,0,6.37,12,0,0,Word;Stock ticker,,stock
+520,520,jz,2,47,C,40.12,18.3717,0,3.35,12,3,0,Word;Rare letters;Stock ticker,,stock
+521,521,lq,2,47,C,40.20,18.3610,0,4.84,12,1.5,0,Word;Rare letters;Crypto,,coins
+522,522,bm,2,47,C,40.28,18.3253,0,8.29,10,0,0,Word;Country code,,country
+523,523,cy,2,47,C,40.35,18.3145,0,8.28,10,0,0,Word;Country code,,country
+524,524,ck,2,47,C,40.43,18.2612,0,8.23,10,0,0,Word;Country code,,country
+525,525,jj,2,47,C,40.51,18.2272,0,9.21,0,9,0,Word;Repeat;Rare letters,,
+526,526,lr,2,47,C,40.59,18.1410,0,8.12,10,0,0,Word;Country code,,country
+527,527,dz,2,47,C,40.66,18.0339,0,6.5,10,1.5,0,Word;Rare letters;Country code,,country
+528,528,wf,2,47,C,40.74,17.9732,0,5.97,12,0,0,Word;Stock ticker;Country code,,stock
+529,529,gw,2,47,C,40.82,17.9523,0,7.93,10,0,0,Word;Country code,,country
+530,530,nf,2,47,C,40.90,17.8714,0,7.85,10,0,0,Word;Country code,,country
+531,531,pp,2,47,C,40.97,17.8089,0,11.8,0,6,0,Word;Repeat,,
+532,532,kh,2,47,C,41.05,17.7902,0,7.77,10,0,0,Word;VN word;Country code,,country
+533,533,kf,2,47,C,41.13,17.7710,0,5.75,12,0,0,Word;Stock ticker,,stock
+534,534,yt,2,47,C,41.20,17.7325,0,7.73,10,0,0,Word;Country code,,country
+535,535,sv,2,47,C,41.28,17.6827,0,7.67,10,0,0,Word;Country code,,country
+536,536,sx,2,47,C,41.36,17.5517,0,6.04,10,1.5,0,Word;Rare letters;Country code,,country
+537,537,kl,2,47,C,41.44,17.5324,0,7.51,10,0,0,Word;Place,,place
+538,538,zm,2,47,C,41.51,17.5096,0,4.01,12,1.5,0,Word;Rare letters;Stock ticker;Country code,,stock
+539,539,rw,2,47,C,41.59,17.4686,0,7.46,10,0,0,Word;Country code,,country
+540,540,kp,2,47,C,41.67,17.4155,0,7.39,10,0,0,Word;Country code,,country
+541,541,fk,2,47,C,41.74,17.3472,0,7.32,10,0,0,Word;Country code,,country
+542,542,zg,2,47,C,41.82,17.2341,0,3.73,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+543,543,sz,2,47,C,41.90,17.1345,0,5.63,10,1.5,0,Word;Rare letters;Country code,,country
+544,544,fj,2,47,C,41.98,17.0576,0,5.53,10,1.5,0,Word;Rare letters;Country code,,country
+545,545,qh,2,47,C,42.05,16.9629,0,3.45,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+546,546,zd,2,47,C,42.13,16.9008,0,3.4,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+547,547,mz,2,47,C,42.21,16.8843,0,5.37,10,1.5,0,Word;Rare letters;Country code,,country
+548,548,lk,2,47,C,42.28,16.7991,0,6.78,10,0,0,Word;Country code,,country
+549,549,tz,2,47,C,42.36,16.5481,0,5.04,10,1.5,0,Word;Rare letters;Country code,,country
+550,550,kz,2,47,C,42.44,16.5078,0,4.99,10,1.5,0,Word;Rare letters;Country code,,country
+551,551,gy,2,47,C,42.52,16.3073,0,6.28,10,0,0,Word;Country code,,country
+552,552,by,2,47,C,42.59,16.0325,0,4,12,0,0,Word;Stock ticker;Country code,weak,stock
+553,553,eh,2,47,C,42.67,16.0291,0,4,12,0,0,Word;Stock ticker;Country code,weak,stock
+554,554,he,2,47,C,42.75,16.0251,0,4,12,0,0,Word;Stock ticker;Surname,weak,stock
+555,555,or,2,47,C,42.82,16.0152,0,4,12,0,0,Word;Stock ticker,weak,stock
+556,556,vs,2,47,C,42.90,16.0057,0,4,12,0,0,Word;Stock ticker,weak,stock
+557,557,uz,2,47,C,42.98,15.8526,0,4.35,10,1.5,0,Word;Rare letters;Country code,,country
+558,558,py,2,47,C,43.06,15.7386,0,5.73,10,0,0,Word;Country code,,country
+559,559,ji,2,47,C,43.13,15.6523,0,10.13,4,1.5,0,Word;Rare letters;First name,,person
+560,560,zz,2,47,C,43.21,15.3146,0,6.31,0,9,0,Word;Repeat;Rare letters,,
+561,561,qq,2,47,C,43.29,15.1283,0,6.12,0,9,0,Word;Repeat;Rare letters,,
+562,562,ja,2,47,C,43.36,15.0768,0,9.55,4,1.5,0,Word;Rare letters;First name,,person
+563,563,yq,2,47,C,43.44,15.0184,0,1.52,12,1.5,0,Word;Rare letters;Stock ticker,,stock
+564,564,oo,2,47,C,43.52,15.0176,0,9,0,6,0,Word;Repeat,,
+565,565,zw,2,47,C,43.60,14.7001,0,3.2,10,1.5,0,Word;Rare letters;Country code,,country
+566,566,ex,2,47,C,43.67,14.3618,0,12.83,0,1.5,0,Word;Rare letters,,
+567,567,im,2,47,C,43.75,14.0235,0,4,10,0,0,Word;Country code;Surname,weak,country
+568,568,is,2,47,C,43.83,14.0233,0,4,10,0,0,Word;Country code,weak,country
+569,569,um,2,47,C,43.90,14.0073,0,4,10,0,0,Word;Country code,weak,country
+570,570,uu,2,47,C,43.98,14.0070,0,8,0,6,0,Word;VN word;Repeat,,
+571,571,ve,2,47,C,44.06,14.0062,0,4,10,0,0,Word;VN word;Country code,weak,country
+572,572,ye,2,47,C,44.14,14.0022,0,4,10,0,0,Word;Country code;Surname,weak,country
+573,573,ka,2,47,C,44.21,13.9112,0,9.89,4,0,0,Word;First name,,person
+574,574,jr,2,47,C,44.29,13.8595,0,12.34,0,1.5,0,Word;Rare letters,,
+575,575,lo,2,47,C,44.37,13.8016,0,10.78,3,0,0,Word;VN word;Surname,,surname
+576,576,jc,2,47,C,44.44,13.7969,0,8.27,4,1.5,0,Word;Rare letters;First name,,person
+577,577,kk,2,47,C,44.52,13.7119,0,7.69,0,6,0,Word;Repeat,,
+578,578,jq,2,47,C,44.60,13.6853,0,3.66,7,3,0,Word;Rare letters;AI/Tech,,tech
+579,579,hh,2,47,C,44.68,13.6173,0,7.59,0,6,0,Word;Repeat,,
+580,580,fs,2,47,C,44.75,13.5314,0,8.5,5,0,0,Word;AI/Tech,,tech
+581,581,ld,2,47,C,44.83,13.3480,0,8.33,5,0,0,Word;AI/Tech,,tech
+582,582,hi,2,47,C,44.91,13.1937,0,13.17,0,0,0,Word,,
+583,583,vv,2,47,C,44.98,12.4077,0,6.4,0,6,0,Word;Repeat,,
+584,584,da,2,47,C,45.06,12.3536,0,12.32,0,0,0,Word;VN word,,
+585,585,en,2,47,C,45.14,12.3080,0,12.28,0,0,0,Word,,
+586,586,yo,2,47,C,45.22,12.1205,0,12.12,0,0,0,Word,,
+587,587,fu,2,47,C,45.29,12.1072,0,10.08,2,0,0,Word;Surname,,surname
+588,588,h2,2,47,C,45.37,12.0256,6,0,6,0,0,AI/Tech,,tech
+589,589,nj,2,47,C,45.45,11.9502,0,10.43,0,1.5,0,Word;Rare letters,,
+590,590,iv,2,47,C,45.52,11.8882,0,11.86,0,0,0,Word,,
+591,591,di,2,47,C,45.60,11.7204,0,11.69,0,0,0,Word;VN word,,
+592,592,xu,2,47,C,45.68,11.6606,0,8.16,2,1.5,0,Word;VN word;Rare letters;Surname,,surname
+593,593,xd,2,47,C,45.76,11.5135,0,10.01,0,1.5,0,Word;Rare letters,,
+594,594,ac,2,47,C,45.83,11.4415,0,11.41,0,0,0,Word,,
+595,595,sq,2,47,C,45.91,11.3898,0,9.88,0,1.5,0,Word;Rare letters,,
+596,596,qb,2,47,C,45.99,11.3431,0,9.83,0,1.5,0,Word;Rare letters,,
+597,597,wa,2,47,C,46.06,11.1217,0,11.12,0,0,0,Word,,
+598,598,yy,2,47,C,46.14,10.9364,0,4.93,0,6,0,Word;Repeat,,
+599,599,rd,2,47,C,46.22,10.9117,0,10.9,0,0,0,Word,,
+600,600,ku,2,47,C,46.30,10.8763,0,8.86,2,0,0,Word;Surname,,surname
+601,601,fl,2,47,C,46.37,10.8663,0,10.84,0,0,0,Word,,
+602,602,xl,2,47,C,46.45,10.8658,0,9.36,0,1.5,0,Word;Rare letters,,
+603,603,wi,2,47,C,46.53,10.8096,0,10.8,0,0,0,Word,,
+604,604,rt,2,47,C,46.60,10.6804,0,10.67,0,0,0,Word,,
+605,605,aj,2,47,C,46.68,10.6263,0,9.09,0,1.5,0,Word;Rare letters,,
+606,606,ju,2,47,C,46.76,10.5404,0,9.02,0,1.5,0,Word;Rare letters,,
+607,607,ol,2,47,C,46.84,10.4821,0,10.47,0,0,0,Word,,
+608,608,po,2,47,C,46.91,10.4140,0,10.4,0,0,0,Word,,
+609,609,cs,2,47,C,46.99,10.2480,0,10.22,0,0,0,Word,,
+610,610,jk,2,47,C,47.07,10.2060,0,8.68,0,1.5,0,Word;Rare letters,,
+611,611,xv,2,47,C,47.15,10.2056,0,8.7,0,1.5,0,Word;Rare letters,,
+612,612,cj,2,47,C,47.22,10.1871,0,8.66,0,1.5,0,Word;Rare letters,,
+613,613,ox,2,47,C,47.30,10.1798,0,8.66,0,1.5,0,Word;Rare letters,,
+614,614,ll,2,47,C,47.38,10.0195,0,4,0,6,0,Word;Repeat,weak,
+615,615,mj,2,47,C,47.45,10.0033,0,8.49,0,1.5,0,Word;Rare letters,,
+616,616,ot,2,47,C,47.53,9.9751,0,9.96,0,0,0,Word,,
+617,617,ti,2,46,C,47.61,9.9588,0,9.95,0,0,0,Word,,
+618,618,ea,2,46,C,47.69,9.8693,0,9.84,0,0,0,Word,,
+619,619,nm,2,46,C,47.76,9.8667,0,9.85,0,0,0,Word,,
+620,620,yr,2,46,C,47.84,9.7644,0,9.76,0,0,0,Word,,
+621,621,ds,2,46,C,47.92,9.7481,0,9.72,0,0,0,Word,,
+622,622,ou,2,46,C,47.99,9.7406,0,9.73,0,0,0,Word,,
+623,623,hz,2,46,C,48.07,9.7359,0,8.21,0,1.5,0,Word;Rare letters,,
+624,624,nt,2,46,C,48.15,9.7122,0,9.7,0,0,0,Word,,
+625,625,ak,2,46,C,48.23,9.7003,0,9.67,0,0,0,Word,,
+626,626,ln,2,46,C,48.30,9.6630,0,9.64,0,0,0,Word,,
+627,627,ek,2,46,C,48.38,9.6482,0,7.62,2,0,0,Word;Surname,,surname
+628,628,nw,2,46,C,48.46,9.6227,0,9.61,0,0,0,Word,,
+629,629,rx,2,46,C,48.53,9.5968,0,8.09,0,1.5,0,Word;Rare letters,,
+630,630,uc,2,46,C,48.61,9.5917,0,9.58,0,0,0,Word,,
+631,631,jt,2,46,C,48.69,9.5898,0,8.07,0,1.5,0,Word;Rare letters,,
+632,632,ut,2,46,C,48.77,9.5836,0,9.58,0,0,0,Word,,
+633,633,nd,2,46,C,48.84,9.5564,0,9.54,0,0,0,Word,,
+634,634,rn,2,46,C,48.92,9.5358,0,9.52,0,0,0,Word,,
+635,635,tb,2,46,C,49.00,9.5186,0,9.51,0,0,0,Word,,
+636,636,xa,2,46,C,49.07,9.5037,0,8,0,1.5,0,Word;VN word;Rare letters,,
+637,637,xo,2,46,C,49.15,9.5031,0,8,0,1.5,0,Word;VN word;Rare letters,,
+638,638,rb,2,46,C,49.23,9.4841,0,9.47,0,0,0,Word,,
+639,639,qu,2,46,C,49.31,9.4697,0,7.96,0,1.5,0,Word;Rare letters,,
+640,640,hs,2,46,C,49.38,9.4659,0,9.44,0,0,0,Word,,
+641,641,wo,2,46,C,49.46,9.4619,0,9.46,0,0,0,Word,,
+642,642,rj,2,46,C,49.54,9.4585,0,7.95,0,1.5,0,Word;Rare letters,,
+643,643,jb,2,46,C,49.61,9.4387,0,7.92,0,1.5,0,Word;Rare letters,,
+644,644,ri,2,46,C,49.69,9.4177,0,9.41,0,0,0,Word,,
+645,645,dl,2,46,C,49.77,9.3840,0,9.35,0,0,0,Word,,
+646,646,lg,2,46,C,49.85,9.3646,0,9.34,0,0,0,Word,,
+647,647,rp,2,46,C,49.92,9.3475,0,9.34,0,0,0,Word,,
+648,648,oj,2,46,C,50.00,9.3287,0,7.81,0,1.5,0,Word;Rare letters,,
+649,649,pj,2,46,C,50.08,9.3171,0,7.8,0,1.5,0,Word;Rare letters,,
+650,650,wr,2,46,C,50.15,9.3144,0,9.31,0,0,0,Word,,
+651,651,hc,2,46,C,50.23,9.3002,0,9.28,0,0,0,Word,,
+652,652,av,2,46,C,50.31,9.2652,0,9.23,0,0,0,Word,,
+653,653,ow,2,46,C,50.39,9.2550,0,9.24,0,0,0,Word,,
+654,654,ig,2,46,C,50.46,9.2462,0,9.22,0,0,0,Word,,
+655,655,zu,2,46,C,50.54,9.2105,0,7.71,0,1.5,0,Word;Rare letters,,
+656,656,uv,2,46,C,50.62,9.2032,0,9.2,0,0,0,Word,,
+657,657,ay,2,46,C,50.69,9.1776,0,9.14,0,0,0,Word;VN word,,
+658,658,xs,2,46,C,50.77,9.1312,0,7.63,0,1.5,0,Word;Rare letters,,
+659,659,gc,2,46,C,50.85,9.0533,0,9.03,0,0,0,Word,,
+660,660,nh,2,46,C,50.93,9.0030,0,8.99,0,0,0,Word,,
+661,661,ic,2,46,C,51.00,8.9855,0,8.96,0,0,0,Word,,
+662,662,jv,2,46,C,51.08,8.9615,0,7.44,0,1.5,0,Word;Rare letters,,
+663,663,rv,2,46,C,51.16,8.9319,0,8.92,0,0,0,Word,,
+664,664,bu,2,46,C,51.23,8.9047,0,8.87,0,0,0,Word,,
+665,665,jw,2,46,C,51.31,8.8807,0,7.36,0,1.5,0,Word;Rare letters,,
+666,666,ks,2,46,C,51.39,8.8520,0,8.83,0,0,0,Word,,
+667,667,zx,2,46,C,51.47,8.8251,0,5.83,0,3,0,Word;Rare letters,,
+668,668,dp,2,46,C,51.54,8.8208,0,8.79,0,0,0,Word,,
+669,669,lj,2,46,C,51.62,8.7935,0,7.27,0,1.5,0,Word;Rare letters,,
+670,670,ns,2,46,C,51.70,8.7287,0,8.71,0,0,0,Word,,
+671,671,ze,2,46,C,51.77,8.6834,0,7.18,0,1.5,0,Word;Rare letters,,
+672,672,nk,2,46,C,51.85,8.6627,0,8.65,0,0,0,Word,,
+673,673,ib,2,46,C,51.93,8.6509,0,8.63,0,0,0,Word,,
+674,674,vt,2,46,C,52.01,8.6421,0,8.64,0,0,0,Word,,
+675,675,nv,2,46,C,52.08,8.6340,0,8.62,0,0,0,Word,,
+676,676,pu,2,46,C,52.16,8.6029,0,8.59,0,0,0,Word,,
+677,677,bk,2,46,C,52.24,8.5938,0,8.56,0,0,0,Word,,
+678,678,ob,2,46,C,52.31,8.5388,0,8.52,0,0,0,Word,,
+679,679,kj,2,46,C,52.39,8.4950,0,6.97,0,1.5,0,Word;Rare letters,,
+680,680,wc,2,46,C,52.47,8.4806,0,8.48,0,0,0,Word,,
+681,681,lf,2,46,C,52.55,8.4670,0,8.45,0,0,0,Word,,
+682,682,xm,2,46,C,52.62,8.4643,0,6.96,0,1.5,0,Word;Rare letters,,
+683,683,ej,2,46,C,52.70,8.4512,0,6.92,0,1.5,0,Word;Rare letters,,
+684,684,pv,2,46,C,52.78,8.4421,0,8.43,0,0,0,Word,,
+685,685,jn,2,46,C,52.85,8.4314,0,6.91,0,1.5,0,Word;Rare letters,,
+686,686,vw,2,46,C,52.93,8.4150,0,8.41,0,0,0,Word,,
+687,687,qd,2,46,C,53.01,8.4072,0,6.89,0,1.5,0,Word;VN word;Rare letters,,
+688,688,od,2,46,C,53.09,8.3978,0,8.38,0,0,0,Word,,
+689,689,xy,2,46,C,53.16,8.2954,0,6.79,0,1.5,0,Word;Rare letters,,
+690,690,iz,2,46,C,53.24,8.2638,0,6.74,0,1.5,0,Word;Rare letters,,
+691,691,ik,2,46,C,53.32,8.2261,0,8.2,0,0,0,Word,,
+692,692,pq,2,46,C,53.40,8.2157,0,6.7,0,1.5,0,Word;Rare letters,,
+693,693,hb,2,46,C,53.47,8.2009,0,8.18,0,0,0,Word,,
+694,694,wp,2,46,C,53.55,8.1891,0,8.18,0,0,0,Word,,
+695,695,df,2,46,C,53.63,8.1702,0,8.14,0,0,0,Word,,
+696,696,zo,2,46,C,53.70,8.1634,0,6.66,0,1.5,0,Word;Rare letters,,
+697,697,jh,2,46,C,53.78,8.0994,0,6.58,0,1.5,0,Word;Rare letters,,
+698,698,ey,2,46,C,53.86,8.0682,0,8.04,0,0,0,Word,,
+699,699,zi,2,46,C,53.94,8.0194,0,6.52,0,1.5,0,Word;Rare letters,,
+700,700,eb,2,46,C,54.01,8.0175,0,7.99,0,0,0,Word,,
+701,701,xj,2,46,C,54.09,8.0083,0,5,0,3,0,Word;Rare letters,,
+702,702,ef,2,46,C,54.17,8.0071,0,7.98,0,0,0,Word,,
+703,703,cq,2,46,C,54.24,8.0064,0,6.47,0,1.5,0,Word;Rare letters,,
+704,704,xc,2,46,C,54.32,7.9932,0,6.49,0,1.5,0,Word;Rare letters,,
+705,705,qe,2,46,C,54.40,7.9442,0,6.43,0,1.5,0,Word;Rare letters,,
+706,706,dw,2,46,C,54.48,7.9152,0,7.89,0,0,0,Word,,
+707,707,lm,2,46,C,54.55,7.9150,0,7.9,0,0,0,Word,,
+708,708,nq,2,46,C,54.63,7.8684,0,6.35,0,1.5,0,Word;VN word;Rare letters,,
+709,709,qf,2,46,C,54.71,7.8421,0,6.33,0,1.5,0,Word;Rare letters,,
+710,710,uw,2,46,C,54.78,7.7893,0,7.78,0,0,0,Word,,
+711,711,hj,2,46,C,54.86,7.7697,0,6.24,0,1.5,0,Word;Rare letters,,
+712,712,vj,2,46,C,54.94,7.7692,0,6.26,0,1.5,0,Word;Rare letters,,
+713,713,vm,2,46,C,55.02,7.7677,0,7.76,0,0,0,Word,,
+714,714,px,2,45,C,55.09,7.7215,0,6.21,0,1.5,0,Word;Rare letters,,
+715,715,oa,2,45,C,55.17,7.6979,0,7.68,0,0,0,Word,,
+716,716,ud,2,45,C,55.25,7.6538,0,7.65,0,0,0,Word,,
+717,717,wv,2,45,C,55.32,7.6414,0,7.64,0,0,0,Word,,
+718,718,fd,2,45,C,55.40,7.6381,0,7.61,0,0,0,Word,,
+719,719,gj,2,45,C,55.48,7.6237,0,6.1,0,1.5,0,Word;Rare letters,,
+720,720,hw,2,45,C,55.56,7.6078,0,7.58,0,0,0,Word,,
+721,721,vx,2,45,C,55.63,7.5845,0,6.08,0,1.5,0,Word;Rare letters,,
+722,722,ei,2,45,C,55.71,7.5675,0,7.54,0,0,0,Word,,
+723,723,fw,2,45,C,55.79,7.5567,0,7.53,0,0,0,Word,,
+724,724,rg,2,45,C,55.86,7.5141,0,7.5,0,0,0,Word,,
+725,725,fy,2,45,C,55.94,7.5027,0,7.48,0,0,0,Word,,
+726,726,xz,2,45,C,56.02,7.4652,0,4.46,0,3,0,Word;Rare letters,,
+727,727,dv,2,45,C,56.10,7.4517,0,7.42,0,0,0,Word,,
+728,728,gk,2,45,C,56.17,7.4391,0,7.41,0,0,0,Word,,
+729,729,gx,2,45,C,56.25,7.4008,0,5.88,0,1.5,0,Word;Rare letters,,
+730,730,oy,2,45,C,56.33,7.4008,0,7.39,0,0,0,Word,,
+731,731,eo,2,45,C,56.40,7.3968,0,7.37,0,0,0,Word,,
+732,732,zn,2,45,C,56.48,7.3505,0,5.85,0,1.5,0,Word;Rare letters,,
+733,733,ij,2,45,C,56.56,7.2236,0,5.7,0,1.5,0,Word;Rare letters,,
+734,734,vb,2,45,C,56.64,7.2194,0,7.21,0,0,0,Word,,
+735,735,uf,2,45,C,56.71,7.1293,0,7.12,0,0,0,Word,,
+736,736,rq,2,45,C,56.79,7.0645,0,5.55,0,1.5,0,Word;Rare letters,,
+737,737,jx,2,45,C,56.87,7.0626,0,4.04,0,3,0,Word;Rare letters,,
+738,738,yd,2,45,C,56.94,7.0478,0,7.05,0,0,0,Word,,
+739,739,oh,2,45,C,57.02,7.0156,0,4,3,0,0,Word;Surname,weak,surname
+740,740,qm,2,45,C,57.10,6.9727,0,5.46,0,1.5,0,Word;Rare letters,,
+741,741,xf,2,45,C,57.18,6.9401,0,5.44,0,1.5,0,Word;Rare letters,,
+742,742,pz,2,45,C,57.25,6.9269,0,5.41,0,1.5,0,Word;Rare letters,,
+743,743,qp,2,45,C,57.33,6.9026,0,5.39,0,1.5,0,Word;Rare letters,,
+744,744,dn,2,45,C,57.41,6.8617,0,6.83,0,0,0,Word,,
+745,745,ov,2,45,C,57.48,6.8595,0,6.84,0,0,0,Word,,
+746,746,oe,2,45,C,57.56,6.8342,0,6.82,0,0,0,Word,,
+747,747,wl,2,45,C,57.64,6.8102,0,6.81,0,0,0,Word,,
+748,748,gv,2,45,C,57.72,6.7796,0,6.75,0,0,0,Word,,
+749,749,vf,2,45,C,57.79,6.7340,0,6.73,0,0,0,Word,,
+750,750,kx,2,45,C,57.87,6.7179,0,5.2,0,1.5,0,Word;Rare letters,,
+751,751,rk,2,45,C,57.95,6.7003,0,6.69,0,0,0,Word,,
+752,752,wg,2,45,C,58.02,6.6807,0,6.68,0,0,0,Word,,
+753,753,jy,2,45,C,58.10,6.6667,0,5.15,0,1.5,0,Word;Rare letters,,
+754,754,iw,2,45,C,58.18,6.6585,0,6.64,0,0,0,Word,,
+755,755,qx,2,45,C,58.26,6.6523,0,3.64,0,3,0,Word;Rare letters,,
+756,756,tq,2,45,C,58.33,6.6360,0,5.13,0,1.5,0,Word;Rare letters,,
+757,757,uj,2,45,C,58.41,6.6174,0,5.11,0,1.5,0,Word;Rare letters,,
+758,758,ys,2,45,C,58.49,6.5933,0,6.59,0,0,0,Word,,
+759,759,gz,2,45,C,58.56,6.5832,0,5.06,0,1.5,0,Word;Rare letters,,
+760,760,zr,2,45,C,58.64,6.5753,0,5.07,0,1.5,0,Word;Rare letters,,
+761,761,zj,2,45,C,58.72,6.5473,0,3.55,0,3,0,Word;Rare letters,,
+762,762,xb,2,45,C,58.80,6.5261,0,5.02,0,1.5,0,Word;Rare letters,,
+763,763,hv,2,45,C,58.87,6.4120,0,6.39,0,0,0,Word,,
+764,764,hx,2,45,C,58.95,6.3953,0,4.87,0,1.5,0,Word;Rare letters,,
+765,765,fh,2,45,C,59.03,6.3861,0,6.36,0,0,0,Word,,
+766,766,xg,2,45,C,59.10,6.2868,0,4.78,0,1.5,0,Word;Rare letters,,
+767,767,uq,2,45,C,59.18,6.2613,0,4.75,0,1.5,0,Word;Rare letters,,
+768,768,zf,2,45,C,59.26,6.2258,0,4.72,0,1.5,0,Word;Rare letters,,
+769,769,vk,2,45,C,59.34,6.1955,0,6.19,0,0,0,Word,,
+770,770,yg,2,45,C,59.41,6.1731,0,6.17,0,0,0,Word,,
+771,771,qv,2,45,C,59.49,6.1498,0,4.64,0,1.5,0,Word;Rare letters,,
+772,772,uo,2,45,C,59.57,6.1414,0,6.13,0,0,0,Word,,
+773,773,rz,2,45,C,59.65,6.0900,0,4.58,0,1.5,0,Word;Rare letters,,
+774,774,xq,2,45,C,59.72,6.0656,0,3.06,0,3,0,Word;Rare letters,,
+775,775,0a,2,45,C,59.80,6.0482,6,0,0,0,0,,,
+776,776,0b,2,45,C,59.88,6.0482,6,0,0,0,0,,,
+777,777,0c,2,45,C,59.95,6.0482,6,0,0,0,0,,,
+778,778,0d,2,45,C,60.03,6.0481,6,0,0,0,0,,,
+779,779,0e,2,45,C,60.11,6.0481,6,0,0,0,0,,,
+780,780,0f,2,45,C,60.19,6.0481,6,0,0,0,0,,,
+781,781,0h,2,45,C,60.26,6.0480,6,0,0,0,0,,,
+782,782,0i,2,45,C,60.34,6.0480,6,0,0,0,0,,,
+783,783,0j,2,45,C,60.42,6.0479,6,0,0,0,0,,,
+784,784,0k,2,45,C,60.49,6.0479,6,0,0,0,0,,,
+785,785,fz,2,45,C,60.57,6.0479,0,4.52,0,1.5,0,Word;Rare letters,,
+786,786,0l,2,45,C,60.65,6.0478,6,0,0,0,0,,,
+787,787,0m,2,45,C,60.73,6.0478,6,0,0,0,0,,,
+788,788,0n,2,45,C,60.80,6.0478,6,0,0,0,0,,,
+789,789,0o,2,45,C,60.88,6.0477,6,0,0,0,0,,,
+790,790,0p,2,45,C,60.96,6.0477,6,0,0,0,0,,,
+791,791,0q,2,45,C,61.03,6.0477,6,0,0,0,0,,,
+792,792,0r,2,45,C,61.11,6.0476,6,0,0,0,0,,,
+793,793,0s,2,45,C,61.19,6.0476,6,0,0,0,0,,,
+794,794,0t,2,45,C,61.27,6.0476,6,0,0,0,0,,,
+795,795,0u,2,45,C,61.34,6.0475,6,0,0,0,0,,,
+796,796,0v,2,45,C,61.42,6.0475,6,0,0,0,0,,,
+797,797,0w,2,45,C,61.50,6.0474,6,0,0,0,0,,,
+798,798,0x,2,45,C,61.57,6.0474,6,0,0,0,0,,,
+799,799,0y,2,45,C,61.65,6.0474,6,0,0,0,0,,,
+800,800,0z,2,45,C,61.73,6.0473,6,0,0,0,0,,,
+801,801,1a,2,45,C,61.81,6.0469,6,0,0,0,0,,,
+802,802,1b,2,45,C,61.88,6.0469,6,0,0,0,0,,,
+803,803,1c,2,45,C,61.96,6.0468,6,0,0,0,0,,,
+804,804,1d,2,45,C,62.04,6.0468,6,0,0,0,0,,,
+805,805,1e,2,45,C,62.11,6.0467,6,0,0,0,0,,,
+806,806,1f,2,45,C,62.19,6.0467,6,0,0,0,0,,,
+807,807,1g,2,45,C,62.27,6.0467,6,0,0,0,0,,,
+808,808,1h,2,45,C,62.35,6.0466,6,0,0,0,0,,,
+809,809,1i,2,45,C,62.42,6.0466,6,0,0,0,0,,,
+810,810,1j,2,45,C,62.50,6.0466,6,0,0,0,0,,,
+811,811,1k,2,44,C,62.58,6.0465,6,0,0,0,0,,,
+812,812,1l,2,44,C,62.65,6.0465,6,0,0,0,0,,,
+813,813,1m,2,44,C,62.73,6.0465,6,0,0,0,0,,,
+814,814,1n,2,44,C,62.81,6.0464,6,0,0,0,0,,,
+815,815,1o,2,44,C,62.89,6.0464,6,0,0,0,0,,,
+816,816,1p,2,44,C,62.96,6.0463,6,0,0,0,0,,,
+817,817,1q,2,44,C,63.04,6.0463,6,0,0,0,0,,,
+818,818,1r,2,44,C,63.12,6.0463,6,0,0,0,0,,,
+819,819,1s,2,44,C,63.19,6.0462,6,0,0,0,0,,,
+820,820,1t,2,44,C,63.27,6.0462,6,0,0,0,0,,,
+821,821,1u,2,44,C,63.35,6.0462,6,0,0,0,0,,,
+822,822,1v,2,44,C,63.43,6.0461,6,0,0,0,0,,,
+823,823,1w,2,44,C,63.50,6.0461,6,0,0,0,0,,,
+824,824,1x,2,44,C,63.58,6.0461,6,0,0,0,0,,,
+825,825,1y,2,44,C,63.66,6.0460,6,0,0,0,0,,,
+826,826,1z,2,44,C,63.73,6.0460,6,0,0,0,0,,,
+827,827,2a,2,44,C,63.81,6.0455,6,0,0,0,0,,,
+828,828,2b,2,44,C,63.89,6.0455,6,0,0,0,0,,,
+829,829,2c,2,44,C,63.97,6.0455,6,0,0,0,0,,,
+830,830,2e,2,44,C,64.04,6.0454,6,0,0,0,0,,,
+831,831,2f,2,44,C,64.12,6.0454,6,0,0,0,0,,,
+832,832,2g,2,44,C,64.20,6.0453,6,0,0,0,0,,,
+833,833,2h,2,44,C,64.27,6.0453,6,0,0,0,0,,,
+834,834,2i,2,44,C,64.35,6.0453,6,0,0,0,0,,,
+835,835,2j,2,44,C,64.43,6.0452,6,0,0,0,0,,,
+836,836,2k,2,44,C,64.51,6.0452,6,0,0,0,0,,,
+837,837,2l,2,44,C,64.58,6.0451,6,0,0,0,0,,,
+838,838,2m,2,44,C,64.66,6.0451,6,0,0,0,0,,,
+839,839,2n,2,44,C,64.74,6.0451,6,0,0,0,0,,,
+840,840,2o,2,44,C,64.81,6.0450,6,0,0,0,0,,,
+841,841,2p,2,44,C,64.89,6.0450,6,0,0,0,0,,,
+842,842,2q,2,44,C,64.97,6.0450,6,0,0,0,0,,,
+843,843,2r,2,44,C,65.05,6.0449,6,0,0,0,0,,,
+844,844,2s,2,44,C,65.12,6.0449,6,0,0,0,0,,,
+845,845,2t,2,44,C,65.20,6.0449,6,0,0,0,0,,,
+846,846,2u,2,44,C,65.28,6.0448,6,0,0,0,0,,,
+847,847,2v,2,44,C,65.35,6.0448,6,0,0,0,0,,,
+848,848,2w,2,44,C,65.43,6.0447,6,0,0,0,0,,,
+849,849,2x,2,44,C,65.51,6.0447,6,0,0,0,0,,,
+850,850,2y,2,44,C,65.59,6.0447,6,0,0,0,0,,,
+851,851,3a,2,44,C,65.66,6.0442,6,0,0,0,0,,,
+852,852,3b,2,44,C,65.74,6.0442,6,0,0,0,0,,,
+853,853,3c,2,44,C,65.82,6.0441,6,0,0,0,0,,,
+854,854,3e,2,44,C,65.90,6.0440,6,0,0,0,0,,,
+855,855,3f,2,44,C,65.97,6.0440,6,0,0,0,0,,,
+856,856,3h,2,44,C,66.05,6.0439,6,0,0,0,0,,,
+857,857,3i,2,44,C,66.13,6.0439,6,0,0,0,0,,,
+858,858,3j,2,44,C,66.20,6.0439,6,0,0,0,0,,,
+859,859,3k,2,44,C,66.28,6.0438,6,0,0,0,0,,,
+860,860,3l,2,44,C,66.36,6.0438,6,0,0,0,0,,,
+861,861,3n,2,44,C,66.44,6.0437,6,0,0,0,0,,,
+862,862,3o,2,44,C,66.51,6.0437,6,0,0,0,0,,,
+863,863,3p,2,44,C,66.59,6.0436,6,0,0,0,0,,,
+864,864,3q,2,44,C,66.67,6.0436,6,0,0,0,0,,,
+865,865,3r,2,44,C,66.74,6.0436,6,0,0,0,0,,,
+866,866,3s,2,44,C,66.82,6.0435,6,0,0,0,0,,,
+867,867,3t,2,44,C,66.90,6.0435,6,0,0,0,0,,,
+868,868,3u,2,44,C,66.98,6.0435,6,0,0,0,0,,,
+869,869,3v,2,44,C,67.05,6.0434,6,0,0,0,0,,,
+870,870,3w,2,44,C,67.13,6.0434,6,0,0,0,0,,,
+871,871,3y,2,44,C,67.21,6.0433,6,0,0,0,0,,,
+872,872,3z,2,44,C,67.28,6.0433,6,0,0,0,0,,,
+873,873,4a,2,44,C,67.36,6.0428,6,0,0,0,0,,,
+874,874,4b,2,44,C,67.44,6.0428,6,0,0,0,0,,,
+875,875,4c,2,44,C,67.52,6.0428,6,0,0,0,0,,,
+876,876,4d,2,44,C,67.59,6.0427,6,0,0,0,0,,,
+877,877,4e,2,44,C,67.67,6.0427,6,0,0,0,0,,,
+878,878,4f,2,44,C,67.75,6.0427,6,0,0,0,0,,,
+879,879,4h,2,44,C,67.82,6.0426,6,0,0,0,0,,,
+880,880,4i,2,44,C,67.90,6.0425,6,0,0,0,0,,,
+881,881,4j,2,44,C,67.98,6.0425,6,0,0,0,0,,,
+882,882,4l,2,44,C,68.06,6.0424,6,0,0,0,0,,,
+883,883,4m,2,44,C,68.13,6.0424,6,0,0,0,0,,,
+884,884,4n,2,44,C,68.21,6.0424,6,0,0,0,0,,,
+885,885,4o,2,44,C,68.29,6.0423,6,0,0,0,0,,,
+886,886,4p,2,44,C,68.36,6.0423,6,0,0,0,0,,,
+887,887,4q,2,44,C,68.44,6.0423,6,0,0,0,0,,,
+888,888,4r,2,44,C,68.52,6.0422,6,0,0,0,0,,,
+889,889,4s,2,44,C,68.60,6.0422,6,0,0,0,0,,,
+890,890,4t,2,44,C,68.67,6.0421,6,0,0,0,0,,,
+891,891,4u,2,44,C,68.75,6.0421,6,0,0,0,0,,,
+892,892,4v,2,44,C,68.83,6.0421,6,0,0,0,0,,,
+893,893,4w,2,44,C,68.90,6.0420,6,0,0,0,0,,,
+894,894,4x,2,44,C,68.98,6.0420,6,0,0,0,0,,,
+895,895,4y,2,44,C,69.06,6.0420,6,0,0,0,0,,,
+896,896,4z,2,44,C,69.14,6.0419,6,0,0,0,0,,,
+897,897,5a,2,44,C,69.21,6.0415,6,0,0,0,0,,,
+898,898,5b,2,44,C,69.29,6.0415,6,0,0,0,0,,,
+899,899,5c,2,44,C,69.37,6.0414,6,0,0,0,0,,,
+900,900,5d,2,44,C,69.44,6.0414,6,0,0,0,0,,,
+901,901,5e,2,44,C,69.52,6.0413,6,0,0,0,0,,,
+902,902,5f,2,44,C,69.60,6.0413,6,0,0,0,0,,,
+903,903,5h,2,44,C,69.68,6.0412,6,0,0,0,0,,,
+904,904,5i,2,44,C,69.75,6.0412,6,0,0,0,0,,,
+905,905,5j,2,44,C,69.83,6.0412,6,0,0,0,0,,,
+906,906,5k,2,44,C,69.91,6.0411,6,0,0,0,0,,,
+907,907,5l,2,44,C,69.98,6.0411,6,0,0,0,0,,,
+908,908,5m,2,44,C,70.06,6.0411,6,0,0,0,0,,,
+909,909,5n,2,43,C,70.14,6.0410,6,0,0,0,0,,,
+910,910,5o,2,43,C,70.22,6.0410,6,0,0,0,0,,,
+911,911,5p,2,43,C,70.29,6.0409,6,0,0,0,0,,,
+912,912,5q,2,43,C,70.37,6.0409,6,0,0,0,0,,,
+913,913,5r,2,43,C,70.45,6.0409,6,0,0,0,0,,,
+914,914,5s,2,43,C,70.52,6.0408,6,0,0,0,0,,,
+915,915,5t,2,43,C,70.60,6.0408,6,0,0,0,0,,,
+916,916,5u,2,43,C,70.68,6.0408,6,0,0,0,0,,,
+917,917,5v,2,43,C,70.76,6.0407,6,0,0,0,0,,,
+918,918,5w,2,43,C,70.83,6.0407,6,0,0,0,0,,,
+919,919,5x,2,43,C,70.91,6.0407,6,0,0,0,0,,,
+920,920,5y,2,43,C,70.99,6.0406,6,0,0,0,0,,,
+921,921,5z,2,43,C,71.06,6.0406,6,0,0,0,0,,,
+922,922,6a,2,43,C,71.14,6.0401,6,0,0,0,0,,,
+923,923,6b,2,43,C,71.22,6.0401,6,0,0,0,0,,,
+924,924,6c,2,43,C,71.30,6.0401,6,0,0,0,0,,,
+925,925,6d,2,43,C,71.37,6.0400,6,0,0,0,0,,,
+926,926,6e,2,43,C,71.45,6.0400,6,0,0,0,0,,,
+927,927,6f,2,43,C,71.53,6.0400,6,0,0,0,0,,,
+928,928,6h,2,43,C,71.60,6.0399,6,0,0,0,0,,,
+929,929,6i,2,43,C,71.68,6.0398,6,0,0,0,0,,,
+930,930,6j,2,43,C,71.76,6.0398,6,0,0,0,0,,,
+931,931,6k,2,43,C,71.84,6.0398,6,0,0,0,0,,,
+932,932,6l,2,43,C,71.91,6.0397,6,0,0,0,0,,,
+933,933,6m,2,43,C,71.99,6.0397,6,0,0,0,0,,,
+934,934,6n,2,43,C,72.07,6.0397,6,0,0,0,0,,,
+935,935,6o,2,43,C,72.15,6.0396,6,0,0,0,0,,,
+936,936,6p,2,43,C,72.22,6.0396,6,0,0,0,0,,,
+937,937,6q,2,43,C,72.30,6.0396,6,0,0,0,0,,,
+938,938,6r,2,43,C,72.38,6.0395,6,0,0,0,0,,,
+939,939,6s,2,43,C,72.45,6.0395,6,0,0,0,0,,,
+940,940,6t,2,43,C,72.53,6.0394,6,0,0,0,0,,,
+941,941,6u,2,43,C,72.61,6.0394,6,0,0,0,0,,,
+942,942,6v,2,43,C,72.69,6.0394,6,0,0,0,0,,,
+943,943,6w,2,43,C,72.76,6.0393,6,0,0,0,0,,,
+944,944,6x,2,43,C,72.84,6.0393,6,0,0,0,0,,,
+945,945,6y,2,43,C,72.92,6.0393,6,0,0,0,0,,,
+946,946,6z,2,43,C,72.99,6.0392,6,0,0,0,0,,,
+947,947,7a,2,43,C,73.07,6.0388,6,0,0,0,0,,,
+948,948,7b,2,43,C,73.15,6.0388,6,0,0,0,0,,,
+949,949,7c,2,43,C,73.23,6.0387,6,0,0,0,0,,,
+950,950,7d,2,43,C,73.30,6.0387,6,0,0,0,0,,,
+951,951,7e,2,43,C,73.38,6.0386,6,0,0,0,0,,,
+952,952,7f,2,43,C,73.46,6.0386,6,0,0,0,0,,,
+953,953,7g,2,43,C,73.53,6.0386,6,0,0,0,0,,,
+954,954,7h,2,43,C,73.61,6.0385,6,0,0,0,0,,,
+955,955,7i,2,43,C,73.69,6.0385,6,0,0,0,0,,,
+956,956,7j,2,43,C,73.77,6.0385,6,0,0,0,0,,,
+957,957,7k,2,43,C,73.84,6.0384,6,0,0,0,0,,,
+958,958,7l,2,43,C,73.92,6.0384,6,0,0,0,0,,,
+959,959,7m,2,43,C,74.00,6.0383,6,0,0,0,0,,,
+960,960,7n,2,43,C,74.07,6.0383,6,0,0,0,0,,,
+961,961,7o,2,43,C,74.15,6.0383,6,0,0,0,0,,,
+962,962,7p,2,43,C,74.23,6.0382,6,0,0,0,0,,,
+963,963,7q,2,43,C,74.31,6.0382,6,0,0,0,0,,,
+964,964,7r,2,43,C,74.38,6.0382,6,0,0,0,0,,,
+965,965,7s,2,43,C,74.46,6.0381,6,0,0,0,0,,,
+966,966,7t,2,43,C,74.54,6.0381,6,0,0,0,0,,,
+967,967,7u,2,43,C,74.61,6.0381,6,0,0,0,0,,,
+968,968,7v,2,43,C,74.69,6.0380,6,0,0,0,0,,,
+969,969,7w,2,43,C,74.77,6.0380,6,0,0,0,0,,,
+970,970,7x,2,43,C,74.85,6.0379,6,0,0,0,0,,,
+971,971,7y,2,43,C,74.92,6.0379,6,0,0,0,0,,,
+972,972,7z,2,43,C,75.00,6.0379,6,0,0,0,0,,,
+973,973,8a,2,43,C,75.08,6.0374,6,0,0,0,0,,,
+974,974,8b,2,43,C,75.15,6.0374,6,0,0,0,0,,,
+975,975,8c,2,43,C,75.23,6.0374,6,0,0,0,0,,,
+976,976,8d,2,43,C,75.31,6.0373,6,0,0,0,0,,,
+977,977,8e,2,43,C,75.39,6.0373,6,0,0,0,0,,,
+978,978,8f,2,43,C,75.46,6.0373,6,0,0,0,0,,,
+979,979,8g,2,43,C,75.54,6.0372,6,0,0,0,0,,,
+980,980,8h,2,43,C,75.62,6.0372,6,0,0,0,0,,,
+981,981,8i,2,43,C,75.69,6.0371,6,0,0,0,0,,,
+982,982,8j,2,43,C,75.77,6.0371,6,0,0,0,0,,,
+983,983,8l,2,43,C,75.85,6.0370,6,0,0,0,0,,,
+984,984,8m,2,43,C,75.93,6.0370,6,0,0,0,0,,,
+985,985,8n,2,43,C,76.00,6.0370,6,0,0,0,0,,,
+986,986,8o,2,43,C,76.08,6.0369,6,0,0,0,0,,,
+987,987,8p,2,43,C,76.16,6.0369,6,0,0,0,0,,,
+988,988,8q,2,43,C,76.23,6.0369,6,0,0,0,0,,,
+989,989,8r,2,43,C,76.31,6.0368,6,0,0,0,0,,,
+990,990,8s,2,43,C,76.39,6.0368,6,0,0,0,0,,,
+991,991,8t,2,43,C,76.47,6.0367,6,0,0,0,0,,,
+992,992,8u,2,43,C,76.54,6.0367,6,0,0,0,0,,,
+993,993,8v,2,43,C,76.62,6.0367,6,0,0,0,0,,,
+994,994,8w,2,43,C,76.70,6.0366,6,0,0,0,0,,,
+995,995,8x,2,43,C,76.77,6.0366,6,0,0,0,0,,,
+996,996,8y,2,43,C,76.85,6.0366,6,0,0,0,0,,,
+997,997,8z,2,43,C,76.93,6.0365,6,0,0,0,0,,,
+998,998,9a,2,43,C,77.01,6.0361,6,0,0,0,0,,,
+999,999,9b,2,43,C,77.08,6.0360,6,0,0,0,0,,,
+1000,1000,9c,2,43,C,77.16,6.0360,6,0,0,0,0,,,
+1001,1001,9d,2,43,C,77.24,6.0360,6,0,0,0,0,,,
+1002,1002,9e,2,43,C,77.31,6.0359,6,0,0,0,0,,,
+1003,1003,9f,2,43,C,77.39,6.0359,6,0,0,0,0,,,
+1004,1004,9g,2,43,C,77.47,6.0359,6,0,0,0,0,,,
+1005,1005,9h,2,43,C,77.55,6.0358,6,0,0,0,0,,,
+1006,1006,9i,2,43,C,77.62,6.0358,6,0,0,0,0,,,
+1007,1007,9j,2,43,C,77.70,6.0358,6,0,0,0,0,,,
+1008,1008,9k,2,42,C,77.78,6.0357,6,0,0,0,0,,,
+1009,1009,9l,2,42,C,77.85,6.0357,6,0,0,0,0,,,
+1010,1010,9m,2,42,C,77.93,6.0356,6,0,0,0,0,,,
+1011,1011,9n,2,42,C,78.01,6.0356,6,0,0,0,0,,,
+1012,1012,9o,2,42,C,78.09,6.0356,6,0,0,0,0,,,
+1013,1013,9p,2,42,C,78.16,6.0355,6,0,0,0,0,,,
+1014,1014,9q,2,42,C,78.24,6.0355,6,0,0,0,0,,,
+1015,1015,9r,2,42,C,78.32,6.0355,6,0,0,0,0,,,
+1016,1016,9s,2,42,C,78.40,6.0354,6,0,0,0,0,,,
+1017,1017,9t,2,42,C,78.47,6.0354,6,0,0,0,0,,,
+1018,1018,9u,2,42,C,78.55,6.0354,6,0,0,0,0,,,
+1019,1019,9v,2,42,C,78.63,6.0353,6,0,0,0,0,,,
+1020,1020,9w,2,42,C,78.70,6.0353,6,0,0,0,0,,,
+1021,1021,9x,2,42,C,78.78,6.0352,6,0,0,0,0,,,
+1022,1022,9y,2,42,C,78.86,6.0352,6,0,0,0,0,,,
+1023,1023,9z,2,42,C,78.94,6.0352,6,0,0,0,0,,,
+1024,1024,a0,2,42,C,79.01,6.0351,6,0,0,0,0,,,
+1025,1025,a1,2,42,C,79.09,6.0351,6,0,0,0,0,,,
+1026,1026,a2,2,42,C,79.17,6.0350,6,0,0,0,0,,,
+1027,1027,a3,2,42,C,79.24,6.0350,6,0,0,0,0,,,
+1028,1028,a5,2,42,C,79.32,6.0349,6,0,0,0,0,,,
+1029,1029,a7,2,42,C,79.40,6.0348,6,0,0,0,0,,,
+1030,1030,a9,2,42,C,79.48,6.0348,6,0,0,0,0,,,
+1031,1031,b0,2,42,C,79.55,6.0337,6,0,0,0,0,,,
+1032,1032,b5,2,42,C,79.63,6.0336,6,0,0,0,0,,,
+1033,1033,b7,2,42,C,79.71,6.0335,6,0,0,0,0,,,
+1034,1034,b8,2,42,C,79.78,6.0335,6,0,0,0,0,,,
+1035,1035,b9,2,42,C,79.86,6.0334,6,0,0,0,0,,,
+1036,1036,c0,2,42,C,79.94,6.0324,6,0,0,0,0,,,
+1037,1037,c1,2,42,C,80.02,6.0324,6,0,0,0,0,,,
+1038,1038,c2,2,42,C,80.09,6.0323,6,0,0,0,0,,,
+1039,1039,c3,2,42,C,80.17,6.0323,6,0,0,0,0,,,
+1040,1040,c4,2,42,C,80.25,6.0322,6,0,0,0,0,,,
+1041,1041,c5,2,42,C,80.32,6.0322,6,0,0,0,0,,,
+1042,1042,c6,2,42,C,80.40,6.0322,6,0,0,0,0,,,
+1043,1043,c7,2,42,C,80.48,6.0321,6,0,0,0,0,,,
+1044,1044,c8,2,42,C,80.56,6.0321,6,0,0,0,0,,,
+1045,1045,c9,2,42,C,80.63,6.0321,6,0,0,0,0,,,
+1046,1046,d0,2,42,C,80.71,6.0310,6,0,0,0,0,,,
+1047,1047,d1,2,42,C,80.79,6.0310,6,0,0,0,0,,,
+1048,1048,d2,2,42,C,80.86,6.0310,6,0,0,0,0,,,
+1049,1049,d4,2,42,C,80.94,6.0309,6,0,0,0,0,,,
+1050,1050,d5,2,42,C,81.02,6.0309,6,0,0,0,0,,,
+1051,1051,d6,2,42,C,81.10,6.0308,6,0,0,0,0,,,
+1052,1052,d7,2,42,C,81.17,6.0308,6,0,0,0,0,,,
+1053,1053,d8,2,42,C,81.25,6.0308,6,0,0,0,0,,,
+1054,1054,d9,2,42,C,81.33,6.0307,6,0,0,0,0,,,
+1055,1055,e0,2,42,C,81.40,6.0297,6,0,0,0,0,,,
+1056,1056,e1,2,42,C,81.48,6.0297,6,0,0,0,0,,,
+1057,1057,e2,2,42,C,81.56,6.0296,6,0,0,0,0,,,
+1058,1058,vl,2,42,C,81.64,6.0296,0,6.02,0,0,0,Word,,
+1059,1059,e4,2,42,C,81.71,6.0295,6,0,0,0,0,,,
+1060,1060,e5,2,42,C,81.79,6.0295,6,0,0,0,0,,,
+1061,1061,e6,2,42,C,81.87,6.0295,6,0,0,0,0,,,
+1062,1062,e7,2,42,C,81.94,6.0294,6,0,0,0,0,,,
+1063,1063,e8,2,42,C,82.02,6.0294,6,0,0,0,0,,,
+1064,1064,e9,2,42,C,82.10,6.0294,6,0,0,0,0,,,
+1065,1065,f0,2,42,C,82.18,6.0283,6,0,0,0,0,,,
+1066,1066,f2,2,42,C,82.25,6.0283,6,0,0,0,0,,,
+1067,1067,f3,2,42,C,82.33,6.0282,6,0,0,0,0,,,
+1068,1068,f4,2,42,C,82.41,6.0282,6,0,0,0,0,,,
+1069,1069,f5,2,42,C,82.48,6.0282,6,0,0,0,0,,,
+1070,1070,f6,2,42,C,82.56,6.0281,6,0,0,0,0,,,
+1071,1071,f7,2,42,C,82.64,6.0281,6,0,0,0,0,,,
+1072,1072,f9,2,42,C,82.72,6.0280,6,0,0,0,0,,,
+1073,1073,g0,2,42,C,82.79,6.0270,6,0,0,0,0,,,
+1074,1074,g1,2,42,C,82.87,6.0270,6,0,0,0,0,,,
+1075,1075,g2,2,42,C,82.95,6.0269,6,0,0,0,0,,,
+1076,1076,g3,2,42,C,83.02,6.0269,6,0,0,0,0,,,
+1077,1077,g4,2,42,C,83.10,6.0268,6,0,0,0,0,,,
+1078,1078,g5,2,42,C,83.18,6.0268,6,0,0,0,0,,,
+1079,1079,g6,2,42,C,83.26,6.0268,6,0,0,0,0,,,
+1080,1080,g9,2,42,C,83.33,6.0267,6,0,0,0,0,,,
+1081,1081,h0,2,42,C,83.41,6.0256,6,0,0,0,0,,,
+1082,1082,h1,2,42,C,83.49,6.0256,6,0,0,0,0,,,
+1083,1083,h3,2,42,C,83.56,6.0255,6,0,0,0,0,,,
+1084,1084,h4,2,42,C,83.64,6.0255,6,0,0,0,0,,,
+1085,1085,h5,2,42,C,83.72,6.0255,6,0,0,0,0,,,
+1086,1086,h6,2,42,C,83.80,6.0254,6,0,0,0,0,,,
+1087,1087,h7,2,42,C,83.87,6.0254,6,0,0,0,0,,,
+1088,1088,h9,2,42,C,83.95,6.0253,6,0,0,0,0,,,
+1089,1089,i0,2,42,C,84.03,6.0243,6,0,0,0,0,,,
+1090,1090,i1,2,42,C,84.10,6.0243,6,0,0,0,0,,,
+1091,1091,i2,2,42,C,84.18,6.0242,6,0,0,0,0,,,
+1092,1092,i4,2,42,C,84.26,6.0241,6,0,0,0,0,,,
+1093,1093,i6,2,42,C,84.34,6.0241,6,0,0,0,0,,,
+1094,1094,i8,2,42,C,84.41,6.0240,6,0,0,0,0,,,
+1095,1095,j0,2,42,C,84.49,6.0229,6,0,0,0,0,,,
+1096,1096,j1,2,42,C,84.57,6.0229,6,0,0,0,0,,,
+1097,1097,j2,2,42,C,84.65,6.0229,6,0,0,0,0,,,
+1098,1098,j3,2,42,C,84.72,6.0228,6,0,0,0,0,,,
+1099,1099,j4,2,42,C,84.80,6.0228,6,0,0,0,0,,,
+1100,1100,j5,2,42,C,84.88,6.0228,6,0,0,0,0,,,
+1101,1101,j6,2,42,C,84.95,6.0227,6,0,0,0,0,,,
+1102,1102,j7,2,42,C,85.03,6.0227,6,0,0,0,0,,,
+1103,1103,j8,2,41,C,85.11,6.0226,6,0,0,0,0,,,
+1104,1104,j9,2,41,C,85.19,6.0226,6,0,0,0,0,,,
+1105,1105,k0,2,41,C,85.26,6.0216,6,0,0,0,0,,,
+1106,1106,k1,2,41,C,85.34,6.0215,6,0,0,0,0,,,
+1107,1107,k3,2,41,C,85.42,6.0215,6,0,0,0,0,,,
+1108,1108,k4,2,41,C,85.49,6.0214,6,0,0,0,0,,,
+1109,1109,k5,2,41,C,85.57,6.0214,6,0,0,0,0,,,
+1110,1110,k6,2,41,C,85.65,6.0214,6,0,0,0,0,,,
+1111,1111,k7,2,41,C,85.73,6.0213,6,0,0,0,0,,,
+1112,1112,k8,2,41,C,85.80,6.0213,6,0,0,0,0,,,
+1113,1113,l0,2,41,C,85.88,6.0202,6,0,0,0,0,,,
+1114,1114,l4,2,41,C,85.96,6.0201,6,0,0,0,0,,,
+1115,1115,l5,2,41,C,86.03,6.0201,6,0,0,0,0,,,
+1116,1116,l6,2,41,C,86.11,6.0200,6,0,0,0,0,,,
+1117,1117,l7,2,41,C,86.19,6.0200,6,0,0,0,0,,,
+1118,1118,l8,2,41,C,86.27,6.0199,6,0,0,0,0,,,
+1119,1119,l9,2,41,C,86.34,6.0199,6,0,0,0,0,,,
+1120,1120,m0,2,41,C,86.42,6.0189,6,0,0,0,0,,,
+1121,1121,m7,2,41,C,86.50,6.0186,6,0,0,0,0,,,
+1122,1122,m8,2,41,C,86.57,6.0186,6,0,0,0,0,,,
+1123,1123,m9,2,41,C,86.65,6.0186,6,0,0,0,0,,,
+1124,1124,n0,2,41,C,86.73,6.0175,6,0,0,0,0,,,
+1125,1125,n1,2,41,C,86.81,6.0175,6,0,0,0,0,,,
+1126,1126,n2,2,41,C,86.88,6.0175,6,0,0,0,0,,,
+1127,1127,n3,2,41,C,86.96,6.0174,6,0,0,0,0,,,
+1128,1128,n4,2,41,C,87.04,6.0174,6,0,0,0,0,,,
+1129,1129,n5,2,41,C,87.11,6.0173,6,0,0,0,0,,,
+1130,1130,n6,2,41,C,87.19,6.0173,6,0,0,0,0,,,
+1131,1131,n7,2,41,C,87.27,6.0173,6,0,0,0,0,,,
+1132,1132,n8,2,41,C,87.35,6.0172,6,0,0,0,0,,,
+1133,1133,n9,2,41,C,87.42,6.0172,6,0,0,0,0,,,
+1134,1134,o0,2,41,C,87.50,6.0162,6,0,0,0,0,,,
+1135,1135,o1,2,41,C,87.58,6.0161,6,0,0,0,0,,,
+1136,1136,o3,2,41,C,87.65,6.0161,6,0,0,0,0,,,
+1137,1137,o4,2,41,C,87.73,6.0160,6,0,0,0,0,,,
+1138,1138,o5,2,41,C,87.81,6.0160,6,0,0,0,0,,,
+1139,1139,o6,2,41,C,87.89,6.0160,6,0,0,0,0,,,
+1140,1140,o7,2,41,C,87.96,6.0159,6,0,0,0,0,,,
+1141,1141,o8,2,41,C,88.04,6.0159,6,0,0,0,0,,,
+1142,1142,o9,2,41,C,88.12,6.0159,6,0,0,0,0,,,
+1143,1143,p0,2,41,C,88.19,6.0148,6,0,0,0,0,,,
+1144,1144,p1,2,41,C,88.27,6.0148,6,0,0,0,0,,,
+1145,1145,p2,2,41,C,88.35,6.0148,6,0,0,0,0,,,
+1146,1146,p3,2,41,C,88.43,6.0147,6,0,0,0,0,,,
+1147,1147,p4,2,41,C,88.50,6.0147,6,0,0,0,0,,,
+1148,1148,p5,2,41,C,88.58,6.0146,6,0,0,0,0,,,
+1149,1149,p6,2,41,C,88.66,6.0146,6,0,0,0,0,,,
+1150,1150,p7,2,41,C,88.73,6.0146,6,0,0,0,0,,,
+1151,1151,p8,2,41,C,88.81,6.0145,6,0,0,0,0,,,
+1152,1152,p9,2,41,C,88.89,6.0145,6,0,0,0,0,,,
+1153,1153,q0,2,41,C,88.97,6.0135,6,0,0,0,0,,,
+1154,1154,q1,2,41,C,89.04,6.0134,6,0,0,0,0,,,
+1155,1155,q2,2,41,C,89.12,6.0134,6,0,0,0,0,,,
+1156,1156,q3,2,41,C,89.20,6.0134,6,0,0,0,0,,,
+1157,1157,q4,2,41,C,89.27,6.0133,6,0,0,0,0,,,
+1158,1158,q5,2,41,C,89.35,6.0133,6,0,0,0,0,,,
+1159,1159,q6,2,41,C,89.43,6.0133,6,0,0,0,0,,,
+1160,1160,q8,2,41,C,89.51,6.0132,6,0,0,0,0,,,
+1161,1161,q9,2,41,C,89.58,6.0131,6,0,0,0,0,,,
+1162,1162,r0,2,41,C,89.66,6.0121,6,0,0,0,0,,,
+1163,1163,r1,2,41,C,89.74,6.0121,6,0,0,0,0,,,
+1164,1164,r2,2,41,C,89.81,6.0121,6,0,0,0,0,,,
+1165,1165,r3,2,41,C,89.89,6.0120,6,0,0,0,0,,,
+1166,1166,r4,2,41,C,89.97,6.0120,6,0,0,0,0,,,
+1167,1167,r5,2,41,C,90.05,6.0119,6,0,0,0,0,,,
+1168,1168,r6,2,41,C,90.12,6.0119,6,0,0,0,0,,,
+1169,1169,r7,2,41,C,90.20,6.0119,6,0,0,0,0,,,
+1170,1170,r8,2,41,C,90.28,6.0118,6,0,0,0,0,,,
+1171,1171,r9,2,41,C,90.35,6.0118,6,0,0,0,0,,,
+1172,1172,s0,2,41,C,90.43,6.0108,6,0,0,0,0,,,
+1173,1173,s1,2,41,C,90.51,6.0107,6,0,0,0,0,,,
+1174,1174,s2,2,41,C,90.59,6.0107,6,0,0,0,0,,,
+1175,1175,s3,2,41,C,90.66,6.0107,6,0,0,0,0,,,
+1176,1176,s4,2,41,C,90.74,6.0106,6,0,0,0,0,,,
+1177,1177,s5,2,41,C,90.82,6.0106,6,0,0,0,0,,,
+1178,1178,s6,2,41,C,90.90,6.0106,6,0,0,0,0,,,
+1179,1179,s7,2,41,C,90.97,6.0105,6,0,0,0,0,,,
+1180,1180,s8,2,41,C,91.05,6.0105,6,0,0,0,0,,,
+1181,1181,s9,2,41,C,91.13,6.0104,6,0,0,0,0,,,
+1182,1182,t0,2,41,C,91.20,6.0094,6,0,0,0,0,,,
+1183,1183,t1,2,41,C,91.28,6.0094,6,0,0,0,0,,,
+1184,1184,t2,2,41,C,91.36,6.0093,6,0,0,0,0,,,
+1185,1185,t3,2,41,C,91.44,6.0093,6,0,0,0,0,,,
+1186,1186,t4,2,41,C,91.51,6.0093,6,0,0,0,0,,,
+1187,1187,t5,2,41,C,91.59,6.0092,6,0,0,0,0,,,
+1188,1188,t6,2,41,C,91.67,6.0092,6,0,0,0,0,,,
+1189,1189,t7,2,41,C,91.74,6.0092,6,0,0,0,0,,,
+1190,1190,t8,2,41,C,91.82,6.0091,6,0,0,0,0,,,
+1191,1191,t9,2,41,C,91.90,6.0091,6,0,0,0,0,,,
+1192,1192,u0,2,41,C,91.98,6.0081,6,0,0,0,0,,,
+1193,1193,u1,2,41,C,92.05,6.0080,6,0,0,0,0,,,
+1194,1194,u3,2,41,C,92.13,6.0080,6,0,0,0,0,,,
+1195,1195,u4,2,41,C,92.21,6.0079,6,0,0,0,0,,,
+1196,1196,u5,2,41,C,92.28,6.0079,6,0,0,0,0,,,
+1197,1197,u6,2,41,C,92.36,6.0079,6,0,0,0,0,,,
+1198,1198,u7,2,41,C,92.44,6.0078,6,0,0,0,0,,,
+1199,1199,u8,2,41,C,92.52,6.0078,6,0,0,0,0,,,
+1200,1200,u9,2,40,C,92.59,6.0077,6,0,0,0,0,,,
+1201,1201,v0,2,40,C,92.67,6.0067,6,0,0,0,0,,,
+1202,1202,v1,2,40,C,92.75,6.0067,6,0,0,0,0,,,
+1203,1203,v2,2,40,C,92.82,6.0066,6,0,0,0,0,,,
+1204,1204,v3,2,40,C,92.90,6.0066,6,0,0,0,0,,,
+1205,1205,v4,2,40,C,92.98,6.0066,6,0,0,0,0,,,
+1206,1206,v5,2,40,C,93.06,6.0065,6,0,0,0,0,,,
+1207,1207,v7,2,40,C,93.13,6.0065,6,0,0,0,0,,,
+1208,1208,v9,2,40,C,93.21,6.0064,6,0,0,0,0,,,
+1209,1209,w0,2,40,C,93.29,6.0054,6,0,0,0,0,,,
+1210,1210,w1,2,40,C,93.36,6.0053,6,0,0,0,0,,,
+1211,1211,w2,2,40,C,93.44,6.0053,6,0,0,0,0,,,
+1212,1212,w4,2,40,C,93.52,6.0052,6,0,0,0,0,,,
+1213,1213,w5,2,40,C,93.60,6.0052,6,0,0,0,0,,,
+1214,1214,w6,2,40,C,93.67,6.0051,6,0,0,0,0,,,
+1215,1215,w7,2,40,C,93.75,6.0051,6,0,0,0,0,,,
+1216,1216,w8,2,40,C,93.83,6.0051,6,0,0,0,0,,,
+1217,1217,w9,2,40,C,93.90,6.0050,6,0,0,0,0,,,
+1218,1218,x0,2,40,C,93.98,6.0040,6,0,0,0,0,,,
+1219,1219,x1,2,40,C,94.06,6.0040,6,0,0,0,0,,,
+1220,1220,x2,2,40,C,94.14,6.0039,6,0,0,0,0,,,
+1221,1221,x3,2,40,C,94.21,6.0039,6,0,0,0,0,,,
+1222,1222,x4,2,40,C,94.29,6.0039,6,0,0,0,0,,,
+1223,1223,x6,2,40,C,94.37,6.0038,6,0,0,0,0,,,
+1224,1224,x7,2,40,C,94.44,6.0038,6,0,0,0,0,,,
+1225,1225,x8,2,40,C,94.52,6.0037,6,0,0,0,0,,,
+1226,1226,x9,2,40,C,94.60,6.0037,6,0,0,0,0,,,
+1227,1227,y0,2,40,C,94.68,6.0027,6,0,0,0,0,,,
+1228,1228,y1,2,40,C,94.75,6.0026,6,0,0,0,0,,,
+1229,1229,y2,2,40,C,94.83,6.0026,6,0,0,0,0,,,
+1230,1230,y3,2,40,C,94.91,6.0026,6,0,0,0,0,,,
+1231,1231,y4,2,40,C,94.98,6.0025,6,0,0,0,0,,,
+1232,1232,y5,2,40,C,95.06,6.0025,6,0,0,0,0,,,
+1233,1233,y6,2,40,C,95.14,6.0024,6,0,0,0,0,,,
+1234,1234,y7,2,40,C,95.22,6.0024,6,0,0,0,0,,,
+1235,1235,y8,2,40,C,95.29,6.0024,6,0,0,0,0,,,
+1236,1236,y9,2,40,C,95.37,6.0023,6,0,0,0,0,,,
+1237,1237,z0,2,40,C,95.45,6.0013,6,0,0,0,0,,,
+1238,1238,z1,2,40,C,95.52,6.0013,6,0,0,0,0,,,
+1239,1239,z2,2,40,C,95.60,6.0012,6,0,0,0,0,,,
+1240,1240,z5,2,40,C,95.68,6.0011,6,0,0,0,0,,,
+1241,1241,z6,2,40,C,95.76,6.0011,6,0,0,0,0,,,
+1242,1242,z7,2,40,C,95.83,6.0011,6,0,0,0,0,,,
+1243,1243,z8,2,40,C,95.91,6.0010,6,0,0,0,0,,,
+1244,1244,z9,2,40,C,95.99,6.0010,6,0,0,0,0,,,
+1245,1245,wj,2,40,C,96.06,5.9963,0,4.49,0,1.5,0,Word;Rare letters,,
+1246,1246,vd,2,40,C,96.14,5.9931,0,5.99,0,0,0,Word,,
+1247,1247,wz,2,40,C,96.22,5.9083,0,4.4,0,1.5,0,Word;Rare letters,,
+1248,1248,ql,2,40,C,96.30,5.8877,0,4.38,0,1.5,0,Word;Rare letters,,
+1249,1249,xk,2,40,C,96.37,5.8200,0,4.32,0,1.5,0,Word;Rare letters,,
+1250,1250,fv,2,40,C,96.45,5.8022,0,5.78,0,0,0,Word,,
+1251,1251,qo,2,40,C,96.53,5.8001,0,4.29,0,1.5,0,Word;Rare letters,,
+1252,1252,wx,2,40,C,96.60,5.7625,0,4.26,0,1.5,0,Word;Rare letters,,
+1253,1253,zp,2,40,C,96.68,5.7296,0,4.23,0,1.5,0,Word;Rare letters,,
+1254,1254,wn,2,40,C,96.76,5.6795,0,5.68,0,0,0,Word,,
+1255,1255,wq,2,40,C,96.84,5.6726,0,4.17,0,1.5,0,Word;Rare letters,,
+1256,1256,zt,2,40,C,96.91,5.6048,0,4.1,0,1.5,0,Word;Rare letters,,
+1257,1257,qz,2,40,C,96.99,5.5789,0,2.57,0,3,0,Word;Rare letters,,
+1258,1258,xn,2,40,C,97.07,5.5759,0,4.07,0,1.5,0,Word;Rare letters,,
+1259,1259,vh,2,40,C,97.15,5.5128,0,5.51,0,0,0,Word,,
+1260,1260,yp,2,40,C,97.22,5.4851,0,5.48,0,0,0,Word,,
+1261,1261,yz,2,40,C,97.30,5.4787,0,3.98,0,1.5,0,Word;Rare letters,,
+1262,1262,qn,2,40,C,97.38,5.4581,0,3.95,0,1.5,0,Word;Rare letters,,
+1263,1263,kq,2,40,C,97.45,5.3473,0,3.83,0,1.5,0,Word;Rare letters,,
+1264,1264,qj,2,40,C,97.53,5.3461,0,2.33,0,3,0,Word;Rare letters,,
+1265,1265,yl,2,40,C,97.61,5.3219,0,5.32,0,0,0,Word,,
+1266,1266,zc,2,40,C,97.69,5.3042,0,3.8,0,1.5,0,Word;Rare letters,,
+1267,1267,zl,2,40,C,97.76,5.2805,0,3.78,0,1.5,0,Word;Rare letters,,
+1268,1268,yn,2,40,C,97.84,5.2752,0,5.27,0,0,0,Word,,
+1269,1269,zb,2,40,C,97.92,5.2576,0,3.76,0,1.5,0,Word;Rare letters,,
+1270,1270,fq,2,40,C,97.99,5.2374,0,3.71,0,1.5,0,Word;Rare letters,,
+1271,1271,zq,2,40,C,98.07,5.2170,0,2.22,0,3,0,Word;Rare letters,,
+1272,1272,vq,2,40,C,98.15,5.1924,0,3.69,0,1.5,0,Word;Rare letters,,
+1273,1273,ym,2,40,C,98.23,5.1819,0,5.18,0,0,0,Word,,
+1274,1274,oq,2,40,C,98.30,5.1319,0,3.62,0,1.5,0,Word;Rare letters,,
+1275,1275,qw,2,40,C,98.38,5.1056,0,3.59,0,1.5,0,Word;Rare letters,,
+1276,1276,yc,2,40,C,98.46,5.0947,0,5.09,0,0,0,Word,,
+1277,1277,xh,2,40,C,98.53,5.0734,0,3.57,0,1.5,0,Word;Rare letters,,
+1278,1278,zy,2,40,C,98.61,5.0234,0,3.52,0,1.5,0,Word;Rare letters,,
+1279,1279,yf,2,40,C,98.69,4.8146,0,4.81,0,0,0,Word,,
+1280,1280,qg,2,40,C,98.77,4.8129,0,3.3,0,1.5,0,Word;Rare letters,,
+1281,1281,xw,2,40,C,98.84,4.7528,0,3.25,0,1.5,0,Word;Rare letters,,
+1282,1282,yh,2,40,C,98.92,4.6104,0,4.61,0,0,0,Word,,
+1283,1283,yx,2,40,C,99.00,4.4765,0,2.98,0,1.5,0,Word;Rare letters,,
+1284,1284,iy,2,40,C,99.07,4.4564,0,4.43,0,0,0,Word,,
+1285,1285,qy,2,40,C,99.15,4.3997,0,2.89,0,1.5,0,Word;Rare letters,,
+1286,1286,ah,2,40,C,99.23,4.0345,0,4,0,0,0,Word,weak,
+1287,1287,if,2,40,C,99.31,4.0237,0,4,0,0,0,Word,weak,
+1288,1288,of,2,40,C,99.38,4.0156,0,4,0,0,0,Word,weak,
+1289,1289,uh,2,40,C,99.46,4.0075,0,4,0,0,0,Word,weak,
+1290,1290,we,2,40,C,99.54,4.0049,0,4,0,0,0,Word,weak,
+1291,1291,ya,2,40,C,99.61,4.0023,0,4,0,0,0,Word,weak,
+1292,1292,yw,2,40,C,99.69,3.9151,0,3.91,0,0,0,Word,,
+1293,1293,yk,2,40,C,99.77,3.8838,0,3.88,0,0,0,Word,,
+1294,1294,qk,2,40,C,99.85,3.4377,0,1.93,0,1.5,0,Word;Rare letters,,
+1295,1295,zv,2,40,C,99.92,3.1335,0,1.63,0,1.5,0,Word;Rare letters,,
+1296,1296,yv,2,40,C,100.00,2.6849,0,2.68,0,0,0,Word,,

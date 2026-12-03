@@ -1,0 +1,22 @@
+# Vietnamese without diacritics. Lucky and well-loved words first, then given names and surnames.
+@bonus 26
+phat loc tai tien vang phuc tho thinh vuong phatloc tailoc phattai anphat thinhvuong hungthinh phuquy
+phucloc phuctho binhan vinhcuu thanhcong chienthang vietnam
+@bonus 20
+an hung long rong ho kim ngoc bao quy phu sung giau dat thang thanh cong vinh hanh hanhphuc yeu yeuem
+thuong nha me ba con tet xuan hoa sen mai dao lan cuc truc tung hac phuong tam tri tin nhan nghia
+le dung hieu trung hiep sinh sang may manh hien duc anh em ban vui cuoi sao trang troi bien nui song
+# common given names
+@bonus 16
+minh linh tuan nam hai son huong khoa khanh quan quynh nhung thao vy my chi giang hoang nhi kien cuong
+vu phong hang yen uyen tu nga ngan thu ha duy hao tuyet thuy loan oanh trinh tram hue nhu huy quang
+khai luan nhat dinh thien bach hong lam ky trieu hoai hau hien hoan hoang huan khang khiem khoi kiet
+lap loi luong ly nghi nguyet nhien phi phuoc quoc quyen sang tan tham thang thinh thong thu thuan tiep
+toan toai trac tri trinh truong tuong tuyen uy van vien viet vinh vuong xuyen y yen an bang binh canh
+chau chien chinh danh dao diem diep doan dong du dung duong gia hanh hiep hoa hop hung huyen khuong
+lien loc mai man nguyen nhan nhi phuong qui sinh tai thai thanh thi thieu thuy tien tin toan trieu tue
+tung uyen vi xuan
+# surnames
+@bonus 16
+nguyen tran le pham hoang huynh phan vu vo dang bui do ho ngo duong ly dao doan trinh dinh lam mai luong
+cao trieu tang ha quach thai kieu lu luu ta tieu vuong khuc la mac quan giang to chu chau

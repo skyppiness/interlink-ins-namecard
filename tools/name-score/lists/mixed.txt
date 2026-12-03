@@ -1,0 +1,47 @@
+# Names made of letters AND digits that people know: a player's number, a console, a game, a standard, a phone, a car, a plane,
+# a weapon, a molecule, a droid, a bit of net slang. Three groups by how far the name is known (WEIGHTS.mixed in build.mjs):
+#   global   known all over the world by people who have nothing to do with the field (cr7, ps5, gta5, mp3, ak47, f35...)
+#   major    known by nearly everybody in its field, and by many outside it (xbox360, h264, ipv4, a320, m16...)
+#   notable  known by the fans and the people of the trade (l33t, s2000, sha256...)
+# The names are scored as a theme like the others (a name takes the largest bonus among its themes). What Wikipedia says about a code
+# (source/mixed.tsv: where "PS5" leads and how many people read it, see build_mixed.py) is a second, independent theme (the list `alnum`),
+# and the name takes the larger of the two. Every group covers a whole family (all the mainline PlayStations, the Boeing 7x7, the iPhones of
+# the last six years...), not only the names somebody asked for. Words are a-z 0-9 only. Famous numbers with no letter (007, 911, 1337) are
+# in numbers.txt.
+@group global
+# players' numbers and brands: the best known of all
+cr7 mj23 kb24
+# consoles of today, the most played games, the formats everybody has used
+ps4 ps5 gta5 gta6 mp3 mp4
+# the plane, the rifle and the bomber everybody can name; water
+f35 a380 b52 ak47 f1 3d gpt4 gpt5
+
+@group major
+# players' numbers and brands
+lbj23 kd35 sc30 lm10
+# consoles, handhelds and the games of each (mainline PlayStation, Xbox, Nintendo)
+ps1 ps2 ps3 psp xbox360 xboxone n64 gba gbc nds 3ds wiiu switch2
+gta3 gta4 rdr2 cs16 cs2 dota2 tf2 hl2 l4d2 sc2 wc3 ff7 re4 bf4 mw2 mw3 bo2 bo3 fifa21 fifa22 fifa23 fifa24 2k23 2k24 2k25
+# video, audio, connections, networks, screens
+h264 h265 av1 usb3 usb4 wifi5 wifi6 wifi7 ipv4 ipv6 4k 8k 3g 4g 5g 2fa http2 http3 b2b b2c c2c p2p o2o
+# phones, chips, computers (Samsung Galaxy S and A, iPhone, Windows, Intel Core, Apple chips, Nvidia cards)
+s22 s23 s24 s25 a54 a55 iphone11 iphone12 iphone13 iphone14 iphone15 iphone16 iphone17 ios15 ios16 ios17 ios18 win10 win11
+i3 i5 i7 i9 m1 m2 m3 x86 x64 rtx3060 rtx3080 rtx3090 rtx4060 rtx4070 rtx4080 rtx4090 rtx5090 gtx1060 gtx1080 gtx1650
+# web and software
+html5 css3 es6 php7 php8 w3c web2 k8s covid19 g7 g20 u2 mi6
+# aircraft, cars, engines
+f15 f16 f18 f22 b737 b747 b777 a320 a330 a350 e30 e36 e46 e90 f40 f50 gt3 gt40 gt86 rx7 rx8 ae86 s2000 g63 e63 c63 m3 m4 m5
+f150 sf90 v6 v8 v10 v12
+# weapons
+m16 m4a1 ar15 m4 m1911 mp5 mp40 p90 ak74 glock17 glock19
+# science and culture
+h2o co2 o2 b12 k9 y2k r2d2 c3po 3m 7up 7eleven 10x 100x 1v1 web3 bet365
+
+@group notable
+n2o ch4 nh3 h2so4 b6 b1 d3 bb8 mi5 e3 g8 l1 l3 1000x 50cent 4chan 1inch ai16z office365 unity3d 23andme 1password 500px a16z
+w3 6g 2d 8bit 16bit 32bit 64bit win32 win64 arm64 http1 ie6 ie11 python3 vue3 utf8 md5 sha256 aes256 base64 m4a vp9
+l33t n00b h4x0r w00t 2v2 5v5 gr8 l8r b4 h8 2nite 4ever 4life 24h 24k 4x4 3x 24x7 1st 2nd 3rd 4th 5th 9to5 2pac 9gag 8ball 99club 10kclub 999club
+a4 a6 a8 q7 x5 rs6 s13 s14 s15 r32 f8 m6 gt2 gt5 cx5 mx5 z4 z3 e39 e28 e34
+ac130 m249 sa80 rpg7 g36 ak12 hk416 sg550 m60 m14
+erc20 erc721 trc20 bep20 eip1559 l2 p2e m2e x2e layer2
+fifa19 fifa20 fifa18 fifa17 fifa16 fifa15 2k22 2k21 2k20 psvita ps4pro ps5pro

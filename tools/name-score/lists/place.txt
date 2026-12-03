@@ -1,0 +1,19 @@
+# Big places. Vietnam first: InterLink users are mostly in Vietnam.
+@bonus 20
+vietnam hanoi saigon paris london tokyo dubai newyork
+@bonus 15
+viet danang hue halong sapa dalat nhatrang phuquoc cantho haiphong vungtau hcm hcmc
+rome seoul nyc la sf miami vegas lasvegas boston chicago texas cali california hawaii sydney melbourne
+berlin munich madrid barcelona milan venice florence lisbon prague vienna zurich geneva amsterdam
+brussels moscow istanbul cairo athens delhi mumbai bangkok bali singapore hongkong macau shanghai
+beijing shenzhen taipei osaka kyoto manila jakarta doha qatar toronto vancouver montreal rio monaco
+china japan korea india usa uk america europe asia africa france germany italy spain canada russia
+australia thailand laos cambodia indonesia malaysia philippines taiwan egypt greece turkey brazil
+argentina mexico switzerland sweden norway finland denmark ireland scotland england holland
+@bonus 10
+sg hk kl abudhabi riyadh oslo stockholm copenhagen helsinki dublin edinburgh warsaw budapest kyiv
+havana lima bogota santiago buenos caracas panama cuba jamaica bahamas maldives fiji tahiti seychelles
+nepal tibet bhutan dhaka karachi lahore kabul tehran baghdad beirut dubai sharjah oman kuwait bahrain
+nigeria kenya ghana morocco tunisia ethiopia safari sahara alaska florida georgia nevada arizona
+oregon seattle virginia denver dallas houston austin atlanta orlando hollywood manhattan brooklyn harlem
+silicon valley detroit phoenix sacramento portland nashville memphis

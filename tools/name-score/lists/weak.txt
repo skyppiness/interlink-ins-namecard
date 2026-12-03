@@ -1,0 +1,20 @@
+# English function words, pronouns, auxiliaries, generic adverbs and apostrophe-less contractions.
+# Their popularity is capped so they rank below strong nouns and verbs of the same length.
+the a an and or but nor of to in on at by for with from into onto upon about above below under over after
+before between among amongst amid through during without within along across behind beyond around
+against toward towards despite since until unless although though because while whereas whether if then
+than that this these those there here where when what which who whom whose why how it its itself he him
+his himself she her hers herself they them their theirs themselves we us our ours ourselves you your
+yours yourself yourselves i me my mine myself is am are was were be been being do does did doing done
+have has had having will would shall should can could may might must ought not no so too very just also
+only even still yet already again ever never always often sometimes usually really quite rather almost
+maybe perhaps much many more most less least few fewer some any all each every both either neither other
+others another such same own else etc via per vs ie eg cannot dont doesnt didnt isnt arent wasnt werent
+wont wouldnt cant couldnt shouldnt havent hasnt hadnt im ive youre youve youd youll hes shes theyre
+theyve weve thats theres whats lets oh uh um ah eh hmm yeah yep nope gonna wanna gotta thus hence
+therefore however moreover furthermore otherwise instead anyway anyhow somehow whatever whoever whenever
+wherever everything something nothing anything everyone someone anyone everybody somebody anybody nobody
+unto thereof whereby herein therein beside besides except inside outside near off out up down away back
+once twice ago later soon said says get gets got getting went goes gone made makes let lot lots thing
+things stuff way ways kind sort part like unlike upon onto whilst whom whose whichever ones aint yall
+ya ye thee thou thy hath doth isn hasn didn doesn wasn weren couldn shouldn wouldn ll ve re

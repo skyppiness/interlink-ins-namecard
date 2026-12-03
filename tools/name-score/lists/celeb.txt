@@ -1,0 +1,25 @@
+# Celebrities, in three groups by how well known they are worldwide (WEIGHTS.celeb in build.mjs).
+#   global    the people known all over the world, for years, by one word (a surname, a nickname, a group): the best a person can get
+#             from the Wikipedia reading statistics (source/fame.tsv) is capped, and one year of news moves those statistics (Bill Gates
+#             is read 1,7 million times a year, Sydney Sweeney 8 million), so these names keep a fixed level.
+#   major     K-pop and other Asian stars, Vietnamese stars, creators of the new platforms that Wikipedia shows badly
+#   notable   the same, less known
+# A name that is also the name of people nobody writes about (lisa, rose) is still scored by the group it is in. The points of a name
+# are the largest of all the lists that have it, never their sum. The full name written together counts as a name too (jackma).
+@group global
+bts blackpink
+musk elon gates jobs bezos zuckerberg buffett
+trump obama biden putin macron zelensky xijinping
+messi ronaldo neymar mbappe haaland lebron federer nadal djokovic pele maradona
+beyonce rihanna shakira madonna eminem adele bieber
+@group major
+jungkook jimin taehyung namjoon jisoo jennie lisa rose psy iu twice exo seventeen aespa newjeans straykids itzy gdragon
+sontung jackma mrbeast pewdiepie taylorswift elonmusk modi kobe
+@group notable
+mytam denvau binz karik suboi chipu hariwon tranthanh truonggiang hoailinh damvinhhung hongocha quanghai congphuong
+hieuthuhai hoaminzy bichphuong dongnhi noophuocthinh phamnhatvuong hochiminh
+sontungmtp mtp jack97 j97
+ponyma leijun zhangyiming jaychou jackiechan brucelee jetli yaoming
+ichiro ohtani shohei
+taeyang daesung seungri jinyoung bambam yugyeom youngjae jaebum suga jhope hobi
+ishowspeed kaicenat charlidamelio addisonrae khabylame

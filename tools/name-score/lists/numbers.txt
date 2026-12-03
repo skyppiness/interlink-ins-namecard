@@ -1,0 +1,6 @@
+# Famous numbers: extra points on top of the number rules (digits, repeats, sequences, years...).
+# 168 nhất lộc phát, 1368 nhất tam lộc phát, 520 / 1314 Chinese "I love you" / "forever",
+# 777 jackpot, 007 James Bond, 911 emergency, 1337 leet, 404 not found, 420 meme.
+168:12 1368:8 8386:6 3979:6 520:8 1314:8 777:10 007:20 911:10 1337:14 404:6 420:5 101:5 365:6 360:5
+247:4 2048:5 1024:5 8080:3 1001:5 1111:2 2468:6 1357:4 13579:8 02468:6 9696:3 3939:5 7979:5 3838:3
+7878:3 6688:4 8866:4 8668:4 6886:4 8686:4 6868:4 86:2 68:2 39:2 79:2 99:4 88:4 66:2 36:2

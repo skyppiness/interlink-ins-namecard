@@ -1,0 +1,70 @@
+{
+  "names": "0.3.0",
+  "pycountry": "24.6.1",
+  "coingecko": "api.coingecko.com, 8 pages of 250",
+  "read_at": "2026-12-02T02:44Z",
+  "faker": "40.63.0",
+  "counts": {
+    "people": 46850,
+    "codes": 742,
+    "crypto": 1991,
+    "stocks": 12734,
+    "cities": 6381,
+    "tech": 5469,
+    "exchanges": 215,
+    "web": 81109
+  },
+  "read_at_by_source": {
+    "people": "2026-12-02T02:44Z",
+    "codes": "2026-12-02T02:44Z",
+    "crypto": "2026-12-01T08:55Z",
+    "stocks": "2026-12-01T08:55Z",
+    "cities": "2026-12-01T08:55Z",
+    "tech": "2026-12-01T08:59Z",
+    "exchanges": "2026-12-01T09:01Z",
+    "web": "2026-12-01T10:48Z"
+  },
+  "stocks": "nasdaqtrader.com symbol directory + datahub S&P 500 list",
+  "cities": "GeoNames cities15000, population >= 100000 + capitals + Vietnam",
+  "tech": "Stack Overflow tags (top 2500) + PyPI top packages (top 3000), hugovk.github.io list",
+  "exchanges": "api.coingecko.com, trust score order, 2 pages of 100",
+  "fame": {
+    "months": "2023-12..2026-11",
+    "windows": 3,
+    "projects": [
+      "en.wikipedia",
+      "vi.wikipedia"
+    ],
+    "user_agent": "ins-name-score/1.3 (research script)",
+    "months_without_data": [],
+    "class_candidates": "read",
+    "class_candidates_not_answered": [],
+    "candidates": {
+      "en.wikipedia": 18360,
+      "vi.wikipedia": 5437
+    },
+    "articles_with_names": 13554,
+    "claims": 16874,
+    "tokens": 14821,
+    "daily_views_for": 8962,
+    "read_at": "2026-12-02T02:40Z",
+    "requests": 117
+  },
+  "web": "Tranco list N2V3W (tranco-list.eu, 1,000,000 registered domains; labels up to rank 100000 kept)",
+  "web_list_id": "N2V3W",
+  "mixed": {
+    "titles_dump": "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-all-titles-in-ns0.gz (2026-12-02)",
+    "user_agent": "ins-name-score/1.4 (research script)",
+    "codes_looked_at": 29033,
+    "codes_existing": 8345,
+    "rows": 6468,
+    "disambiguation": 3677,
+    "pageview_days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
+    ],
+    "read_at": "2026-12-02T10:26Z",
+    "api_requests": 168
+  }
+}
