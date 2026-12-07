@@ -718,7 +718,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;b
 .sheet h2{font:800 20px/1.15 var(--f-display);font-stretch:112%;margin:0 0 6px}
 .shd+h2{padding-right:42px}.shd+h2+.sub{padding-right:38px;margin-bottom:10px}
 .toast{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:30;display:none;max-width:min(400px,92%);padding:11px 16px;border-radius:14px;background:var(--ink);color:var(--bg2);font-size:14px;font-weight:700;box-shadow:var(--sh2)}
-.nav{position:fixed;left:50%;bottom:0;z-index:6;transform:translateX(-50%);width:min(440px,100%);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));
+.nav{position:fixed;left:50%;bottom:0;z-index:6;transform:translateX(-50%);width:min(440px,100%);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));
   background:var(--nav-bg);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid var(--line)}
 .nav button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;border-radius:14px;color:var(--muted);font:700 11.5px/1 var(--f-body);transition:color .15s}
 .nav svg{width:24px;height:24px;padding:0;border-radius:9px;transition:background .18s,transform .18s cubic-bezier(.2,1.5,.4,1)}
@@ -733,6 +733,33 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;b
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .pack,.packwrap::before,.fc.sheen .in::after,.pack::after,.rays{animation:none!important}
 }
+
+/* ---------- Guide: search power + how the game works ---------- */
+.gsearch{display:flex;gap:8px;margin:0 0 10px}
+.gsearch input{flex:1;min-width:0;min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);font:700 16px/1 var(--f-body)}
+.gsearch input::placeholder{color:var(--muted);font-weight:500}
+.gsearch input:focus{outline:none;border-color:var(--brand-fill);box-shadow:0 0 0 3px var(--brand-glow)}
+.gex{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 4px;align-items:center}
+.gex .chip{min-height:34px;padding:0 11px;font-size:12.5px}
+.gres{margin-top:12px}
+.gres .gmsg{color:var(--muted);font-size:13.5px;line-height:1.45;margin:6px 2px 0}
+.gres .gmsg.bad{color:var(--ink)}
+.ghead{display:flex;align-items:center;gap:12px}
+.ghead .gn{font:800 24px/1.05 var(--f-display);font-stretch:112%;word-break:break-all}
+.ghead .gn .mut{font-size:15px}
+.gtag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:9px;background:var(--brand-soft);color:var(--brand);font:800 12px/1 var(--f-body);white-space:nowrap}
+.ggrade{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--brand-fill);color:var(--on-brand);font:800 22px/1 var(--f-display)}
+.ggrade.D{background:var(--line);color:var(--muted)}
+.gpower{margin:12px 0 4px}
+.gpower b{font:800 30px/1 var(--f-display);font-stretch:108%;font-variant-numeric:tabular-nums}
+.gpower span{color:var(--muted);font-size:13px;margin-left:6px}
+.gpower .bar{height:9px;margin:8px 0 0}
+.gnote{margin:10px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.gsteps{margin:0;padding-left:20px;font-size:13.5px;line-height:1.55}.gsteps li{margin:0 0 6px}.gsteps li::marker{color:var(--brand);font-weight:800}
+.glist{margin:0;padding-left:18px;font-size:13.5px;line-height:1.55}.glist li{margin:0 0 5px}
+.gp{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.sec .tbl+.gp{margin-top:10px}
+.gtbl td:not(:first-child),.gtbl th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -785,6 +812,20 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;b
     <h1>Battle</h1>
     <div id="battleBody"></div>
   </section>
+
+  <section class="view" id="v-guide">
+    <h1>Guide</h1>
+    <p class="sub">How the game works, every rate and number, and a search for the power of any name.</p>
+    <div class="sec">
+      <h4>Search power</h4>
+      <form class="gsearch" role="search" onsubmit="return false">
+        <input id="gq" type="search" inputmode="text" placeholder="Type any name, e.g. cr7" aria-label="Search the power of a name" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="70" oninput="drawLookup()">
+      </form>
+      <div class="gex" id="gex"></div>
+      <div class="gres" id="gres" aria-live="polite"></div>
+    </div>
+    <div id="guideBody"></div>
+  </section>
 </div>
 
 <nav class="nav" aria-label="Main">
@@ -792,6 +833,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 6px;b
   <button id="n-cards" onclick="go('cards')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="11" height="14" rx="2.5"/><path d="M9 3.5h8.5A2.5 2.5 0 0 1 20 6v11"/></svg><span>Cards</span><span class="badge" id="badge" style="display:none"></span></button>
   <button id="n-upgrade" onclick="go('upgrade')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12l6-6 6 6M6 19l6-6 6 6"/></svg><span>Upgrade</span></button>
   <button id="n-battle" onclick="go('battle')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5.5 13.5H11L10 21l8.5-11.5H13z"/></svg><span>Battle</span></button>
+  <button id="n-guide" onclick="go('guide')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Guide</span></button>
 </nav>
 
 <!-- Test tools: prototype only. The real game drops the Test chip in the header and this drawer. -->
@@ -1778,6 +1820,36 @@ function rankOf(n){
   if(at!==undefined)return {rank:at+1,of,common:false};
   if(n.length>=MIN_NAME&&rar(n).common)return {rank:null,of,common:true};
   return fail(`rankOf: ${n} is not a name of the game`)}
+/* ---------- look-up: the power of any name (the Guide's search box) ---------- */
+/* `input` is what the player typed; spaces, capitals and a trailing ".itl" are forgiven. Text that cannot be a name comes back as
+   {ok:false, code, message} (never a guess). Any other text gives {ok:true, ...}:
+     r          the scorer's answer for the name (score, grade, badges, common ...)
+     sold       false for a 1 or 2 character name: INS keeps those back, so there is no tier, price, rank or pack chance
+     inPool     the name is one a pack can give out (a name with a meaning, 3+ characters); a Common name is not
+     rank, of   place among the `of` names of its own length (1 = best); rank is null for a Common name; topPct = rank / of
+     beats      how many of the `pool` names of the game this name beats in a duel: every longer name, plus the names of its own
+                length ranked below it (a shorter name always beats it). beatsShare = beats / the other names of the pool
+     packs      for each pack that can be opened now: the chance that ONE opening gives exactly this name (its tier's chance, shared evenly
+                by the names of that tier nobody holds). Empty when the player already holds it or it is not in the pool.
+   It reads the state and changes nothing. */
+function lookup(state,input){
+  if(typeof input!=='string')fail(`lookup: the name must be text, got ${input}`);
+  const n=input.trim().toLowerCase().replace(/\.itl$/,'');
+  if(!n)return {ok:false,code:'empty',message:'Type a name to see its power.'};
+  if(!/^[a-z0-9]+$/.test(n))return {ok:false,code:'chars',name:n,message:'A name has only the letters a–z and the digits 0–9.'};
+  if(n.length>INS_SCORER.MAX_NAME_LENGTH)return {ok:false,code:'long',name:n,message:`A name has at most ${INS_SCORER.MAX_NAME_LENGTH} characters.`};
+  const r=rar(n),len=n.length,held=state.inv.includes(n),out={ok:true,name:n,length:len,r,held,sold:len>=MIN_NAME};
+  if(!out.sold)return {...out,tier:null,inPool:false,rank:null,of:null,topPct:null,beats:null,pool:null,beatsShare:null,packs:[]};
+  const t=tierOf(n),list=poolOf(state,t),inPool=placeIn(list).has(n),at=tablePlace(n),of=INS_POOL.count(len);
+  const rank=at!==undefined&&!r.common?at+1:null;
+  const pool=INS_POOL.lengths.reduce((a,l)=>a+INS_POOL.count(l),0);
+  const longer=INS_POOL.lengths.filter(l=>l>len).reduce((a,l)=>a+INS_POOL.count(l),0);
+  const beats=longer+(rank===null?0:of-rank);            // a Common name beats no name of its own length: it only wins a coin flip
+  const packs=[];
+  if(inPool&&!held){
+    const free=list.length-heldPlaces(list,state.inv).length;
+    for(const p of PACKS){const o=liveOdds(state,p);if(o&&o[t]>0)packs.push({id:p.id,name:p.name,chance:o[t]/free})}}
+  return {...out,tier:t,inPool,rank,of,topPct:rank===null?null:rank/of,beats,pool,beatsShare:beats/(pool-(inPool?1:0)),packs}}
 const bestSquad=state=>[...state.inv].sort(byDuel).slice(0,SQUAD);
 /* The bot's five cards, in the tier mix of its level. A name exists once: the bot only gets names the
    player does not hold, and never the same name twice. Two rolls per card (tier, then name: evenly among the free names of the tier). */
@@ -2184,7 +2256,7 @@ function smallPool(){
 return Object.freeze({
   TIERS,NAMES,CFG,PACKS,TIERNAME,PLUS,LABEL,TIERTXT,GRADE_TXT,RECIPE,DIFF,SQUAD,ORDERS,ITLG,
   TOKENS,TX,LEDGER_MAX,START_ITL,SAVE_KEY,LEGACY_KEY,SAVE_VERSION,
-  packOdds,rar,gradeOf,tierOf,bb,byStrength,
+  packOdds,rar,gradeOf,tierOf,bb,byStrength,lookup,
   balance,canPay,credit,debit,auditWallet,
   fresh,pickTier,hasNames,liveOdds,packOpenable,drawName,removeCard,openPacks,sellCards,
   rMult,rChance,upgrade,
@@ -2261,7 +2333,7 @@ window.addEventListener('error',e=>showProblem('Something went wrong',e.message|
   'Your last action may not have been saved. Reload the page to continue from the last saved game.','Reload',()=>location.reload()));
 
 /* ---------- shell ---------- */
-const VIEWS=['open','cards','upgrade','battle'];
+const VIEWS=['open','cards','upgrade','battle','guide'];
 function go(v){tick();for(const id of VIEWS){$('v-'+id).classList.toggle('on',id===v);$('n-'+id).classList.toggle('on',id===v)}
   if(v!=='upgrade')upSel=[];renderAll();window.scrollTo(0,0)}
 /* the calendar moves the season: the days since the last visit are played out, and a season that ended is announced */
@@ -2280,7 +2352,7 @@ function drawWallet(){
 function renderAll(){
   drawWallet();
   const b=$('badge');b.style.display=S.inv.length?'':'none';b.textContent=S.inv.length;
-  renderOpen();renderCards();renderUpgrade();renderBattle();renderDev();save();
+  renderOpen();renderCards();renderUpgrade();renderBattle();renderGuide();renderDev();save();
 }
 function toast(m,kind){const e=$('toast');e.textContent=m;e.className='toast'+(kind?' '+kind:'');e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2200)}
 function openSheet(h){if(blocked)return;$('sheet').innerHTML=`<div class="shd"><i class="grab"></i><button class="x" type="button" aria-label="Close" onclick="closeSheet()">${ICON.x}</button></div>`+h;$('scrim').classList.add('on');$('sheet').scrollTop=0}
@@ -2625,6 +2697,89 @@ function showOdds(){const pk=PK(),o=INS.liveOdds(S,pk)||pk.odds;
   <tr><td><b>D</b> ${GRADE_TXT.D}</td><td>No meaning of its own</td><td>1</td></tr></table></div>
   <p class="sub" style="margin:10px 0 0">The score compares a name only with names of its own length. A real word, a name or ticker, a nice number or pattern counts; a made-up string is Common and has no rank. In a duel the shorter name wins; with the same length the higher rank wins; two Common names flip a coin.</p></div>
   <div class="col"><button class="btn" onclick="closeSheet()">Close</button></div>`)}
+
+/* ---------- guide: how the game works, every number, and the search for the power of a name ---------- */
+/* Every number below is read from the core (CFG, PACKS, RECIPE, ITLG ...), never typed in: when a rule changes, the Guide changes with it.
+   The text is built once; only the search result is drawn again (when the player types, and after any action, because holding a name changes it). */
+const GRADES=[['S',80,99,'top 1%'],['A',65,79,'next 4%'],['B',50,64,'next 20%'],['C',40,49,'the rest'],['D',1,1,'no meaning of its own']];
+const EXAMPLES=['itl','cr7','musk','pay999','woow','xqzt'];
+const oneIn=p=>`1 in ${fmt(Math.round(1/p))}`;
+const oddsCell=p=>p>0?`${pct(p)}${p<.05?`<br><span class="mut">${oneIn(p)}</span>`:''}`:'—';
+function guideHtml(){
+  const names=t=>fmt(INS.NAMES[t].length);
+  const takeOf=t=>+(t.stake*2*(1-ITLG.feeRate)).toFixed(4);
+  const ev=p=>pctR(p*2*(1-ITLG.feeRate));                 // what one stake gets back on average at a win chance of p
+  const sec=(h,body)=>`<div class="sec"><h4>${h}</h4>${body}</div>`;
+  const tbl=(head,rows,cls='')=>`<div class="tbl"><table class="${cls}"><tr>${head.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  const tier=t=>`<span class="t${t}"><i class="dot"></i></span> <b>${PLUS(t)}</b><br><span class="mut">${TIERNAME[t]}</span>`;
+  const lastUp=[...Object.keys(RECIPE)].map(Number).sort((a,b)=>b-a);
+  return [
+  sec('The game in 5 steps',`<ol class="gsteps">
+    <li><b>Open packs.</b> A pack costs ITL and holds one real .itl name. The shorter the name, the rarer and the more valuable the card.</li>
+    <li><b>Collect.</b> Every name exists once. Nobody else holds the names you hold; a card you sell goes back to INS and can be drawn again.</li>
+    <li><b>Upgrade.</b> Burn cards of one tier for a chance at one card of the tier above. If it fails, the cards are gone.</li>
+    <li><b>Build a squad.</b> Pick 5 cards and battle: a duel is decided by name length first, then by rank.</li>
+    <li><b>Play for ITLG.</b> Stake ITLG at a table, win the pot, collect trophies and share the season pool. ITL only buys packs; ITLG is only for staking.</li></ol>`),
+  sec('Packs and drop rates',tbl(['Pack','Price','Guaranteed',...TIERS.map(PLUS)],PACKS.map(p=>[`<b>${p.name}</b>`,`${fmt(p.price)} ITL`,p.floor===7?'—':PLUS(p.floor)+' or shorter',...TIERS.map(t=>oddsCell(p.odds[t]))]),'gtbl')+
+    `<p class="gp">Within a tier, a pack gives one of the names nobody holds, all with the same chance. On average every pack pays back <b>${(CFG.payout*100).toFixed(1)}%</b> of its price when its cards are sold to INS. If a length runs out of names, its value moves to the next length so the payout stays the same; a pack that cannot do that is sold out until names come back.</p>`),
+  sec('Tiers and prices',tbl(['Tier','INS price / year','Sell-back','Names'],TIERS.map(t=>[tier(t),`${fmt(CFG.base[t])} ITL`,`${fmt(bb(t))} ITL`,names(t)]),'gtbl')+
+    `<p class="gp">The tier is the length of the name; 7+ holds every name of 7 or more characters. The price is the INS registration price per year. Selling a card back pays <b>${CFG.buyback*100}%</b> of it. 1 and 2 character names are not in the game.</p>`),
+  sec('Rarity score and grade',tbl(['Grade','Meaning','Score'],GRADES.map(([g,lo,hi,txt])=>[`<b>${g}</b> ${GRADE_TXT[g]}`,txt==='the rest'||txt.startsWith('no')?txt:'names of the same length: '+txt,lo===hi?String(lo):`${lo}–${hi}`]),'gtbl')+
+    `<p class="gp">The score says how scarce a name is among names of the <b>same length</b>; it means nothing across lengths. It comes from the name itself: whether it is a real word, a brand or a ticker, a famous person or place, a lucky number or a clean pattern (woow, 8888, pay999), and how well known that is. A made-up string such as <b>xqzt</b> is <b>Common</b>: score 1, grade D, no rank. The shop only sells names with a meaning. Search any name below to see its place.</p>`),
+  sec('How a duel is decided',`<ol class="gsteps"><li><b>Different lengths:</b> the shorter name wins, always. This counts the real length, so a 7-character name beats an 8-character one.</li>
+    <li><b>Same length:</b> the higher rank wins, always. Every name with a meaning has a rank of its own; a name with a meaning beats every Common name.</li>
+    <li><b>Two Common names of the same length:</b> a coin flip, and the result says so.</li></ol>
+    <p class="gp">A match is <b>${INS.SQUAD} duels</b>: the squads are paired at random, one card against one card, and whoever wins <b>${(INS.SQUAD+1)/2} or more</b> wins the match. There are no draws. Duels are never luck, so what decides a match is which names meet.</p>`),
+  sec('Upgrade',tbl(['You burn','You get','Chance','Value'],lastUp.map(t=>[`${RECIPE[t]} × ${PLUS(t+1)}`,`1 × ${PLUS(t)} ${TIERNAME[t]}`,pctR(rChance(t)),'×'+fmt(+rMult(t).toFixed(2))]),'gtbl')+
+    `<p class="gp">Fixed chance, fixed recipe. The chance is set from the INS prices so an upgrade keeps <b>${CFG.upEdge*100}%</b> of the value you put in on average, the same edge as selling. <b>If it fails, every card you put in is lost.</b> On success you get one random name of the higher tier that nobody holds.</p>`),
+  sec('Battle and ITLG',`<ul class="glist"><li><b>Practice:</b> play a bot for free, as often as you like. No ITLG, no trophies.</li>
+    <li><b>Staked:</b> both sides put in the stake and the winner takes the pot minus a <b>${Math.round(ITLG.feeRate*100)}%</b> fee. The fee goes to the season pool of that table. You need a verified InterLink ID and up to <b>${ITLG.maxStakedPerDay}</b> staked matches a day.</li>
+    <li><b>Fair matching:</b> the opponent is picked so your chance of winning is between <b>${Math.round(ITLG.fair.min*100)}% and ${Math.round(ITLG.fair.max*100)}%</b> (a bot stands in for the matched player in this prototype).</li></ul>`+
+    tbl(['Table','Stake','Pot','Fee','Winner gets','Pool seed'],ITLG.tables.map(t=>[`<b>${t.stake}</b> ITLG`,fmt(t.stake),fmt(t.stake*2),fmt(+(t.stake*2*ITLG.feeRate).toFixed(4)),fmt(takeOf(t)),fmt(ITLG.season.seed*t.seedShare)]),'gtbl')+
+    `<p class="gp"><b>Expected return per stake</b>, before any season reward: ${ev(ITLG.fair.min)} at a ${Math.round(ITLG.fair.min*100)}% chance, ${ev(.5)} at 50%, ${ev(ITLG.fair.max)} at ${Math.round(ITLG.fair.max*100)}%. A win pays ${fmt(+(2*(1-ITLG.feeRate)).toFixed(4))}× the stake.</p>`),
+  sec('Trophies and the season pool',`<ul class="glist"><li>A staked win gives <b>+${ITLG.trophies.w}</b> trophies, a loss <b>${ITLG.trophies.l}</b>. Trophies are counted per table and never go below 0.</li>
+    <li>A season lasts <b>${ITLG.season.days} days</b>. InterLink puts <b>${fmt(ITLG.season.seed)} ITLG</b> into each season, split between the tables ${ITLG.tables.map(t=>`${t.stake} (${Math.round(t.seedShare*100)}%)`).join(' · ')}, and every fee adds to the pool of its table.</li>
+    <li>When the season ends each pool is shared by trophies: <b>your payout = pool × your trophies ÷ all trophies</b> of that table, rounded down to 2 decimals. Then trophies go back to 0.</li>
+    <li>A table where nobody scored keeps its whole pool for the next season, and so does what rounding leaves over.</li></ul>`),
+  sec('Numbers worth knowing',tbl(['Pack','Chance of a 3-char','Pulled by luck','Built by upgrades'],PACKS.map(p=>{const d=INS.directPath(p),u=INS.upgradePath(p);
+      return [`<b>${p.name}</b>`,oneIn(p.odds[3]),`${fmt(Math.round(d.itl))} ITL`,`${fmt(Math.round(u.itl))} ITL`]}),'gtbl')+
+    `<p class="gp">"By luck" is the average ITL you spend on packs of that kind until one drops a 3-character name; "by upgrades" turns every card you pull into the next tier up, step by step, and each step keeps ${CFG.upEdge*100}% of the value. Names in the shop: ${TIERS.map(t=>`${PLUS(t)} <b>${names(t)}</b>`).join(' · ')}.</p>`)
+  ].join('');
+}
+let guideBuilt=false;
+function renderGuide(){
+  if(!guideBuilt){$('guideBody').innerHTML=guideHtml();
+    $('gex').innerHTML='<span class="chiplabel">Try</span>'+EXAMPLES.map(n=>`<button class="chip" type="button" onclick="tryName('${n}')">${n}</button>`).join('');
+    guideBuilt=true}
+  drawLookup();
+}
+function tryName(n){$('gq').value=n;drawLookup()}
+/* the answer for the name typed in the search box */
+function drawLookup(){
+  const out=$('gres'),raw=$('gq').value;
+  if(!raw.trim()){out.innerHTML='<p class="gmsg">Type a name to see its tier, its rank, how many names it beats in a duel and its chance in a pack.</p>';return}
+  const x=INS.lookup(S,raw);
+  if(!x.ok){out.innerHTML=`<p class="gmsg bad">${x.message}</p>`;return}
+  const r=x.r,g=r.grade,head=`<div class="ghead"><div style="flex:1;min-width:0"><div class="gn">${x.name}<span class="mut">.itl</span></div>
+      <div style="margin-top:6px">${x.sold?`<span class="gtag t${x.tier}"><i class="dot"></i>${TIERTXT(x.tier)}</span>`:`<span class="gtag">${x.length} char${x.length>1?'s':''}</span>`}</div></div>
+      <div class="ggrade ${g}" title="${GRADE_TXT[g]}">${g}</div></div>`;
+  if(!x.sold){out.innerHTML=`<div class="panel">${head}<p class="gnote">INS keeps 1 and 2 character names back, so this name is not in the game: no pack gives it and no duel uses it. Its score (${r.score}, grade ${g}) is shown for reference.</p></div>`;return}
+  const t=x.tier,kv=(k,v)=>`<span>${k}</span><b>${v}</b>`,share=x.beatsShare;
+  const where=x.rank===null?`None, a Common name`:`#${fmt(x.rank)} of ${fmt(x.of)} ${x.length}-char names`;
+  const status=x.held?'You hold this card':x.inPool?'Free · nobody holds it':'Not sold in packs';
+  const packs=x.packs.length?x.packs.map(p=>kv(`${p.name} pack, one opening`,oneIn(p.chance))).join(''):'';
+  const duelTxt=x.rank===null
+    ? `It loses to every shorter name and to every ${x.length}-char name with a meaning; against another Common ${x.length}-char name it is a coin flip. It beats the ${fmt(x.beats)} names longer than ${x.length} chars.`
+    : `It beats every name longer than ${x.length} chars and the ${fmt(x.of-x.rank)} ${x.length}-char names ranked below it. It loses to every shorter name and to the ${fmt(x.rank-1)} ${x.length}-char names above it.`;
+  out.innerHTML=`<div class="panel">${head}
+    <div class="gpower"><b>${pctR(share)}</b><span>of the ${fmt(x.pool)} names in the game lose to it</span><div class="bar"><i style="width:${Math.max(share*100,.6)}%"></i></div></div>
+    <p class="gnote">${duelTxt}</p>
+    <div class="kv" style="margin-top:12px">
+     ${kv('Rank in duels',where)}${x.topPct===null?'':kv('Position',`Top ${pct(x.topPct)}`)}
+     ${kv('Score',rarityTxt(r))}${kv('INS price · sell-back',`${fmt(CFG.base[t])} · ${fmt(bb(t))} ITL`)}
+     ${kv('Badges',r.badges.filter(b=>b!=='Common').join(', ')||'—')}${kv('Status',status)}${packs}</div>
+    ${x.inPool&&!x.held&&!x.packs.length?'<p class="gnote">No pack can give this name at the moment.</p>':''}</div>`;
+}
 
 /* ---------- test tools (prototype only: the Test chip in the header opens this drawer) ---------- */
 function openDev(){renderDev();$('devscrim').classList.add('on')}
