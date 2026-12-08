@@ -461,6 +461,29 @@ async function flow() {
   await shot('17-odds');
   await click($.exact('Close'), 'Close odds');
   await waitFor(`!${$.sheetOn}`, 'odds sheet closes', 3000);
+  /* guide tab: the explanation is built from the core's own numbers, and the search box answers for any name typed into it */
+  await openTab('guide', 'Guide');
+  const guide = await ev(`({ sections: ${$.texts('#guideBody .sec h4')}, text: ${$.text('#guideBody')}, navTabs: document.querySelectorAll('.nav button').length, overflowX: document.documentElement.scrollWidth > window.innerWidth })`);
+  check('Guide: sections', guide.sections, ['The game in 5 steps', 'Packs and drop rates', 'Tiers and prices', 'Rarity score and grade', 'How a duel is decided', 'Upgrade', 'Battle and ITLG', 'Trophies and the season pool', 'Numbers worth knowing']);
+  truthy('Guide: states the payout, the fee, the season and the upgrade chances of the core', ['82.4%', '5%', '28 days', '30,000 ITLG', '54%', '45%', '18%', '15%', '+20', '-10'].every(x => guide.text.includes(x)), guide.text);
+  check('Guide: five tabs in the bottom bar, and the page does not scroll sideways', [guide.navTabs, guide.overflowX], [5, false]);
+  await click(`document.getElementById('gq')`, 'focus the search box');
+  await browser.send('Input.insertText', { text: '  Musk.itl ' });
+  await sleep(150);
+  const musk = await ev(`({ res: ${$.text('#gres')}, lookup: INS.lookup(S, 'musk') })`);
+  truthy('Guide search: a typed name (capitals, spaces and .itl forgiven) shows its tier, rank, share beaten and pack chance', musk.res.includes('musk.itl') && musk.res.includes(`#${musk.lookup.rank.toLocaleString('en-US')} of ${musk.lookup.of.toLocaleString('en-US')} 4-char names`) && musk.res.includes('Starter pack, one opening') && musk.res.includes('4 chars RUBY'), musk.res);
+  await shot('25-guide-search');
+  await ev(`(() => { const q = document.getElementById('gq'); q.value = 'no way!'; q.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+  check('Guide search: a bad name is refused in words', (await ev($.text('#gres'))).includes('only the letters a–z and the digits 0–9'), true);
+  await ev(`tryName('xqzt')`);
+  const common = await ev($.text('#gres'));
+  truthy('Guide search: a made-up name is Common, with no rank and no pack', common.includes('None, a Common name') && common.includes('Not sold in packs'), common);
+  await ev(`tryName('ab')`);
+  const short = await ev($.text('#gres'));
+  truthy('Guide search: a 2-character name is not in the game', short.includes('INS keeps 1 and 2 character names back'), short);
+  await ev(`(() => { const q = document.getElementById('gq'); q.value = ''; drawLookup(); })()`);
+  await ev(`window.scrollTo(0, 700)`); await sleep(150); await shot('26-guide-body');
+  await openTab('open', 'Packs');
   await click(`document.querySelector('#pks .pkb[data-pack="elite"]')`, 'select Elite pack');
   await sleep(200);
   const elite = await ev(`({ open1: ${byId('p1')}.textContent, open10: ${byId('p10')}.textContent, guarantee: ${byId('pkg')}.textContent, odds: ${$.texts('#odds > div')}, art: ${byId('pack')}.dataset.pack,
